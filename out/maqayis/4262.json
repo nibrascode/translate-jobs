@@ -11,7 +11,17 @@
   "page_to": 9
  },
  "ar": "الهاء والسين: أُصَيلٌ يدلُّ على أصواتٍ واختلاط، كالهَسِيس. وهَسَاهِسُ الجنِّ مثل هَثَاهِثِهم. وقولهم: راعٍ هَسْهاسٌ، من باب الإبدال، مثل قَسْقاس، إذا رَعى الغَنمَ اللَّيلَ كلَّه.",
- "az": "[هس] (هاء və sin): əsis (الهَسِيس) kimi səslərə və qarışıqlığa dəlalət edən kiçik bir kökdür. Və cinlərin həsahisi (هَسَاهِسُ الجنِّ) onların həthəhisinə (هَثَاهِثِهم) bənzər. Və onların: ra'in həshasun (راعٍ هَسْهاسٌ) demələri - qoyunları gecə boyu otarana qəsqas (قَسْقاس) deyildiyi kimi, əvəzetmə (إبدال) babındandır.",
+ "az": "[هس] Hə və sin: الهَسِيس (pıçıltı, gizli səs) kimi səslərə və qarışıqlığa dəlalət edən kiçik bir kökdür. هَسَاهِسُ الجنِّ (cinlərin pıçıltıları) onların هَثَاهِثِهم (həsahis kimi səsləri) kimidir. Onların راعٍ هَسْهاسٌ (gecə boyu otaran çoban) demələri isə قَسْقاس (qəsqas) kimi əvəzetmə (إبدال) babındandır; bu, qoyunları bütün gecə otardıqda deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:23.332Z"
+ "ts": "2026-10-26T01:04:23.332Z",
+ "prev_az": "[هس] (هاء və sin): əsis (الهَسِيس) kimi səslərə və qarışıqlığa dəlalət edən kiçik bir kökdür. Və cinlərin həsahisi (هَسَاهِسُ الجنِّ) onların həthəhisinə (هَثَاهِثِهم) bənzər. Və onların: ra'in həshasun (راعٍ هَسْهاسٌ) demələri - qoyunları gecə boyu otarana qəsqas (قَسْقاس) deyildiyi kimi, əvəzetmə (إبدال) babındandır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları ərəb əlifbası ilə yazılıb.",
+  "«الهَسِيس», «هَثَاهِثِهم», «راعٍ هَسْهاسٌ» və «قَسْقاس» ifadələrinin mənaları tərcümə edilməyib, transkripsiyada səhvlər var (məsələn, «əsis», «həthəhisinə»)."
+ ],
+ "review_ts": "2026-11-28T16:57:59.835Z"
 }

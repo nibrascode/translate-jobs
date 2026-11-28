@@ -11,7 +11,17 @@
   "page_to": 30
  },
  "ar": "الهاء والباء والعين: كلمة تدل على ضربٍ من المَشْى (٣).\nوهَبَع هبوعاً: مَشَى مَشْىَ حمارٍ بليد. ويقال هو مَدُّ العنُق فى المَشْى. والهُبَع: الفَصيل يُنْتَجُ حَمَارَّةَ القَيظ (٤)، سمِّى هُبَعاً لأنّه إذا مشى هَبَع، أى استعانَ بعُنُقه.",
- "az": "[هبع] (hə-bə-ə): Hə, ba və eyn: bir növ yerişə dəlalət edən kəlmədir (٣).\nهَبَع هبوعاً (həbəə hubu-an): səfeh bir eşşəyin yerişi ilə yeridi. Deyilir ki, bu, yerərkən boyunu uzatmaqdır. الهُبَع (əl-hübəə): qızmar yayın şaxtalı vaxtında doğulan dəvə balasıdır (fəsil), ona هُبَع (hübəə) deyilmişdir, çünki yerərkən boynunun köməyi ilə هَبَع (həbəə) edir, yəni boynunu uzatmış olur.",
+ "az": "[هبع] (hə-bə-ə): Hə, ba və eyn: bir növ yerişə dəlalət edən kəlmədir (٣).\nهَبَع هبوعاً (həbəə hubuən): səfeh bir eşşəyin yerişi ilə yeridi. Deyilir ki, bu, yeriyərkən boynunu uzatmaqdır. الهُبَع (əl-hubə): yayın ən qızmar vaxtında doğulan dəvə balasıdır (fəsil) (٤), ona هُبَع (hubə) deyilmişdir, çünki yeriyərkən هَبَع (həbəə) edir, yəni boynunun köməyindən istifadə edir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هبع] (hə-bə-ə): Hə, ba və eyn: bir növ yerişə dəlalət edən kəlmədir (٣).\nهَبَع هبوعاً (həbəə hubu-an): səfeh bir eşşəyin yerişi ilə yeridi. Deyilir ki, bu, yerərkən boyunu uzatmaqdır. الهُبَع (əl-hübəə): qızmar yayın şaxtalı vaxtında doğulan dəvə balasıdır (fəsil), ona هُبَع (hübəə) deyilmişdir, çünki yerərkən boynunun köməyi ilə هَبَع (həbəə) edir, yəni boynunu uzatmış olur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«حَمَارَّةَ القَيظ» ifadəsi «qızmar yayın şaxtalı vaxtında» kimi səhv tərcümə edilib (yayın ən isti, qızmar vaxtı deməkdir).",
+  "«yerərkən» və «boyunu» sözlərində orfoqrafik səhvlər var."
+ ],
+ "review_ts": "2026-11-28T17:00:25.078Z"
 }

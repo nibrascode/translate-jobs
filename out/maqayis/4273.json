@@ -11,7 +11,16 @@
   "page_to": 17
  },
  "ar": "الهاء والواو والتاء: قريبٌ من الذى قبلَه. يقولون:\nالهَوْتة (٣): الطَّريقُ إلى الماء. وصَبَّ اللّه عليه الهَوْنَةَ والمَوْتة، شتمٌ، قاله الخليل.",
- "az": "[هوت] الهاء والواو والتاء: قريبٌ من الذى قبلَه. يقولون: الهَوْتة (٣): الطَّريقُ إلى الماء. وصَبَّ اللّه عليه الهَوْنَةَ والمَوْتة، شتمٌ، قاله الخليل. (Hə, vav və ta hərfləri: əvvəlkindəki kimidir. Deyirlər: həvtə - suya gedən yol. Allah ona həvnə və mawtə töksün - söyüşdür, Xəlil belə demişdir).",
+ "az": "[هوت]\nالهاء والواو والتاء: قريبٌ من الذى قبلَه (Hə, vav və ta hərfləri: əvvəlkinə yaxındır). يقولون:\nالهَوْتة (٣): الطَّريقُ إلى الماء (Deyirlər: həvtə — suya gedən yoldur). وصَبَّ اللّه عليه الهَوْنَةَ والمَوْتة، شتمٌ، قاله الخليل (Allah ona həvnə və məvtə töksün — söyüşdür, Xəlil belə demişdir).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:47.136Z"
+ "ts": "2026-10-26T01:04:47.136Z",
+ "prev_az": "[هوت] الهاء والواو والتاء: قريبٌ من الذى قبلَه. يقولون: الهَوْتة (٣): الطَّريقُ إلى الماء. وصَبَّ اللّه عليه الهَوْنَةَ والمَوْتة، شتمٌ، قاله الخليل. (Hə, vav və ta hərfləri: əvvəlkindəki kimidir. Deyirlər: həvtə - suya gedən yol. Allah ona həvnə və mawtə töksün - söyüşdür, Xəlil belə demişdir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«المَوْتة» sözü Azərbaycan latın əlifbasında olmayan «w» hərfi ilə «mawtə» şəklində yazılmışdır."
+ ],
+ "review_ts": "2026-11-28T16:57:33.339Z"
 }

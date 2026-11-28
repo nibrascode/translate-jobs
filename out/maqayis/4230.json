@@ -11,7 +11,19 @@
   "page_to": 474
  },
  "ar": "النون والكاف والباء أصلٌ صحيح يدلُّ على مَيْل أو مَيَلٍ في الشَّيء. ونَكَب عن الشَّيء يَنكُبُ. قال اللّه تعالى: ﴿عَنِ اَلصِّراطِ لَناكِبُونَ (٢﴾. والنَّكباء: كلُّ ريح عَدلَتْ عن مَهبِّ الرِّياح الأربع. قال:\nلا تَعدِلَنّ أتَاوِيِّين تَضربُهُمْ … نَكباءُ صِرٌّ بأصحاب المُحِلاّتِ (٣)\nوالأنكَب: الذي كأنَّه يمشي في شِقّ. والمَنْكِبُ: مجتَمَع ما بين العَضُد والكَتِف، وهما مَنكِبان، لأنَّهما في الجانبين. والنَّكَبُ: داءٌ يأخذ الإبلَ في مناكبها فتَظلَعُ منه. والمَنْكِب: عَون العَرِيف، مشبَّه بمنكب الإنسان، كأنَّه يقوِّي أمرَ العَرِيف كما يتقوَّى بمَنكِبِه الإنسان.",
- "az": "[نكب] النون والكاف والباء (n, k, b) bir şeydə əyilməyə və ya meyl etməyə dəlalət edən səhih bir kökdür. «نَكَب عن الشَّيء يَنكُبُ» (şeydən uzaqlaşdı, yayınndı). Uca Allah buyurmuşdur: ﴿عَنِ اَلصِّراطِ لَناكِبُونَ﴾ (mənaca tərcümə: Yoldan sapmışlar). «النكباء» – dörd külək istiqamətindən meyl edən hər hansı bir külək. Şair demişdir: «لا تَعدِلَنّ أتَاوِيِّين تَضربُهُمْ … نَكباءُ صِرٌّ بأصحاب المُحِلاّتِ» (Məskunlaşanların sahiblərinə sərt və soyuq əsən sərt küləyin vurduğu yerli adamlara tərəf meyl etmə). «الأنكَب» – elə bil bir tərəfə əyilib yeriyən kəs. «المَنْكِب» – bazubənd ilə çiyin arasındakı birləşmə yeri, ikisi də «مَنكِبان» adlanır, çünki onlar iki tərəfdədir. «النَّكَب» – dəvələrin çiyinlərini tutan və nəticədə onların axsamasına səbəb olan bir xəstəlikdir. «المَنْكِب» – ərəfin (qəbilə başçısının) köməkçisidir, insanın çiyinlərinə bənzədilmişdir, elə bil ki, insan öz çiyinləri ilə gücləndiyi kimi o da başçının işini gücləndirir.",
+ "az": "[نكب] النون والكاف والباء (nun, kaf və ba) bir şeydə əyilməyə və ya meyl etməyə dəlalət edən səhih bir kökdür. «نَكَب عن الشَّيء يَنكُبُ» (şeydən uzaqlaşdı, yayındı). Uca Allah buyurmuşdur: ﴿عَنِ اَلصِّراطِ لَناكِبُونَ (٢﴾ (mənaca tərcümə: Yoldan sapmışlar). «النَّكباء» — dörd əsas küləyin əsdiyi istiqamətdən yayınan hər hansı bir küləkdir. Şair demişdir:\n«لا تَعدِلَنّ أتَاوِيِّين تَضربُهُمْ … نَكباءُ صِرٌّ بأصحاب المُحِلاّتِ» (٣) (Soyuq və sərt əsən çəp küləyin vurduğu qərib yolçuları məskunlaşmış ev sahibləri ilə eyni tutma).\n«الأنكَب» — sanki bir tərəfə əyilib yeriyən kəsdir. «المَنْكِبُ» — bazu ilə çiyin arasındakı birləşmə yeridir; ikisi «مَنكِبان» adlanır, çünki onlar iki tərəfdədir. «النَّكَبُ» — dəvələrin çiyinlərini tutan və nəticədə onların axsamasına səbəb olan bir xəstəlikdir. «المَنْكِب» — ərifin (qəbilə başçısının) köməkçisidir; insanın çiyninə bənzədilmişdir, sanki insan öz çiyni ilə gücləndiyi kimi, o da ərifin işini gücləndirir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:02:43.035Z"
+ "ts": "2026-10-26T01:02:43.035Z",
+ "prev_az": "[نكب] النون والكاف والباء (n, k, b) bir şeydə əyilməyə və ya meyl etməyə dəlalət edən səhih bir kökdür. «نَكَب عن الشَّيء يَنكُبُ» (şeydən uzaqlaşdı, yayınndı). Uca Allah buyurmuşdur: ﴿عَنِ اَلصِّراطِ لَناكِبُونَ﴾ (mənaca tərcümə: Yoldan sapmışlar). «النكباء» – dörd külək istiqamətindən meyl edən hər hansı bir külək. Şair demişdir: «لا تَعدِلَنّ أتَاوِيِّين تَضربُهُمْ … نَكباءُ صِرٌّ بأصحاب المُحِلاّتِ» (Məskunlaşanların sahiblərinə sərt və soyuq əsən sərt küləyin vurduğu yerli adamlara tərəf meyl etmə). «الأنكَب» – elə bil bir tərəfə əyilib yeriyən kəs. «المَنْكِب» – bazubənd ilə çiyin arasındakı birləşmə yeri, ikisi də «مَنكِبان» adlanır, çünki onlar iki tərəfdədir. «النَّكَب» – dəvələrin çiyinlərini tutan və nəticədə onların axsamasına səbəb olan bir xəstəlikdir. «المَنْكِب» – ərəfin (qəbilə başçısının) köməkçisidir, insanın çiyinlərinə bənzədilmişdir, elə bil ki, insan öz çiyinləri ilə gücləndiyi kimi o da başçının işini gücləndirir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Quran ayəsindəki (٢ və şeir beytinin sonundakı (٣) haşiyə rəqəmləri buraxılmışdır.",
+  "Şeir beyti yanlış tərcümə edilmişdir: «أتَاوِيِّين» yerli adamlar deyil, qərib/yadelli yolçular, «أصحاب المُحِلاّتِ» isə ev/məskən sahibləridir.",
+  "«العَضُد» sözü «bazubənd» deyil, «bazu» kimi tərcümə olunmalıdır.",
+  "«yayınndı» sözündə hərf səhvi var."
+ ],
+ "review_ts": "2026-11-28T16:52:39.111Z"
 }

@@ -11,7 +11,17 @@
   "page_to": 28
  },
  "ar": "الهاء والباء والجيم كلمةٌ تدلُّ على تورُّمٍ وثِقَل. وهَبِجت النّاقة هَبَجا: وَرِمَ ضَرعها. ولذلك يُقال للثقَّيل النَّفْس مُهَبَّج. وهَبَجَه بالعَصَا:\nضَرَبه. ومما شذَّ عن هذا الهَوْبَجة، وهى خَبْرَاءُ فى مكانٍ غير قَعِير، فلا يلبثُ ماؤها أن يَنْضُب.",
- "az": "[هبج] (hə-bə-cə): Hə, ba və cim şişkinliyə və ağırlığa dəlalət edən kəlmədir. هَبِجت النّاقة هَبَجا (həbicətin-naqətu həbəcan): dəvənin əmçəyi şişdi. Ona görə də nəfsi ağır olan adama مُهَبَّج (mühəbbəc) deyilir. وَهَبَجَه بالعَصَا (və həbəcəhu bil-əsə): onu əasa ilə vurdu. Bundan istisna olan الهَوْبَجَة (əl-həvbəcəh) kəlməsidir ki, o, dərindən olmayan yerdəki su yığnağıdır (xəbra), suyu tez çəkilir və quruyur.",
+ "az": "[هبج] (hə-bə-cə): Hə, ba və cim şişkinliyə və ağırlığa dəlalət edən kəlmədir. هَبِجت النّاقة هَبَجا (həbicətin-naqətu həbəcan): dəvənin əmçəyi şişdi. Ona görə də nəfsi ağır olan adama مُهَبَّج (mühəbbəc) deyilir. وهَبَجَه بالعَصَا (və həbəcəhu bil-əsa):\nonu əsa ilə vurdu. Bundan istisna olan الهَوْبَجة (əl-həvbəcə) kəlməsidir ki, o, dərin olmayan yerdəki su yığnağıdır (xəbra), suyu tez çəkilir və quruyur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هبج] (hə-bə-cə): Hə, ba və cim şişkinliyə və ağırlığa dəlalət edən kəlmədir. هَبِجت النّاقة هَبَجا (həbicətin-naqətu həbəcan): dəvənin əmçəyi şişdi. Ona görə də nəfsi ağır olan adama مُهَبَّج (mühəbbəc) deyilir. وَهَبَجَه بالعَصَا (və həbəcəhu bil-əsə): onu əasa ilə vurdu. Bundan istisna olan الهَوْبَجَة (əl-həvbəcəh) kəlməsidir ki, o, dərindən olmayan yerdəki su yığnağıdır (xəbra), suyu tez çəkilir və quruyur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«əasa» sözündə orfoqrafik səhv var.",
+  "«غير قَعِير» ifadəsi «dərindən olmayan» kimi səhv tərcümə edilib («dərin olmayan» olmalıdır)."
+ ],
+ "review_ts": "2026-11-28T17:00:25.076Z"
 }

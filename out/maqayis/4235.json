@@ -11,7 +11,18 @@
   "page_to": 476
  },
  "ar": "النون والكاف والراء أصلٌ صحيح يدلُّ على خلاف المعرفة التي يَسكُن إليها القَلب. ونَكِرَ الشَّيء وأنكَره: لم يَقْبَلْه قلبُه ولم يعترِفْ به لسانُه: قال:\nوأنكرَتْنِي وما كانَ الَّذِي نَكِرَتْ … مِنَ الحوادثِ إلاَّ الشَّيبَ والصَّلَعا (٣)\nوالباب كلُّه راجعٌ إلى هذا. فالنُّكْر: الدَّهْي. والنَّكْراء: الأمر الصعب الشَّديد. ونَكُرَ الأمرُ نَكَارةً. والإنكار: خِلاف الاعتراف. والتنكر:\nالتَّنقُّل من حالٍ تَسُرُّ (٤) إلى أخرى تُكْرَه. ويقولون لما يخرج من الحُوَلاءِ (٥) [من (٦)] دمٍ وما أشبهه: نَكِرَة.",
- "az": "[نكر] (inkar etmək, tanımamaq) Nun, kaf və ra qəlbin rahat olduğu tanıdışlığın ziddini göstərən səhih bir əsasdır. Bir şeyi نَكِرَ وأنكَره (tanımadı və inkar etdi): qəlbi onu qəbul etmədi və dili onu etiraf etmədi. Şair demişdir: Və məni inkar etdi, və hadisələrdən inkar etdiyi şeydən başqa ağarma və keçəllikdən başqa bir şey yox idi (٣). Və bütün bu fəsil buna qayıdır. النُّكْر (inkar olunan iş): dəhşət. Və النَّكْراء (çətin iş): çətin, ağır iş. Və iş نَكُرَ الأمرُ نَكَارةً (çətin və mürəkkəb oldu). Və الإنكار (inkar): etirafın ziddi. Və التنكر (şəxsiyyət dəyişdirmək, haldan hala düşmək): sevindirən bir haldan (٤) xoşagəlməz başqa bir hala keçmək. Və həvədən (٥) [və ya] qan və ona bənzər şeylərdən çıxan şeyə نَكِرَة (naməlum, yad) deyirlər [(٦)].",
+ "az": "[نكر] النون والكاف والراء (nun, kaf və ra) qəlbin rahatlıq tapdığı tanışlığın əksinə dəlalət edən səhih bir əsasdır. Bir şeyi «نَكِرَ» və «أنكَره» (tanımadı və inkar etdi) — qəlbi onu qəbul etmədi və dili onu etiraf etmədi. Şair demişdir:\n«وأنكرَتْنِي وما كانَ الَّذِي نَكِرَتْ … مِنَ الحوادثِ إلاَّ الشَّيبَ والصَّلَعا» (٣) (O məni tanımadı; halbuki hadisələrdən onun tanımadığı şey yalnız ağarmış saç və keçəllik idi).\nBütün bu bab buna qayıdır. «النُّكْر» — hiyləgərlik, fərasət (və ya böyük bəla). «النَّكْراء» — çətin, ağır işdir. İş «نَكُرَ الأمرُ نَكَارةً» (çətin və mürəkkəb oldu). «الإنكار» — etirafın əksidir. «التنكر» — sevindirən bir haldan (٤) xoşagəlməz başqa bir hala keçməkdir. Balalıq pərdəsindən (الحُوَلاءِ) (٥) [çıxan (٦)] qan və ona bənzər şeylərə «نَكِرَة» deyirlər.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:03:34.182Z"
+ "ts": "2026-10-26T01:03:34.182Z",
+ "prev_az": "[نكر] (inkar etmək, tanımamaq) Nun, kaf və ra qəlbin rahat olduğu tanıdışlığın ziddini göstərən səhih bir əsasdır. Bir şeyi نَكِرَ وأنكَره (tanımadı və inkar etdi): qəlbi onu qəbul etmədi və dili onu etiraf etmədi. Şair demişdir: Və məni inkar etdi, və hadisələrdən inkar etdiyi şeydən başqa ağarma və keçəllikdən başqa bir şey yox idi (٣). Və bütün bu fəsil buna qayıdır. النُّكْر (inkar olunan iş): dəhşət. Və النَّكْراء (çətin iş): çətin, ağır iş. Və iş نَكُرَ الأمرُ نَكَارةً (çətin və mürəkkəb oldu). Və الإنكار (inkar): etirafın ziddi. Və التنكر (şəxsiyyət dəyişdirmək, haldan hala düşmək): sevindirən bir haldan (٤) xoşagəlməz başqa bir hala keçmək. Və həvədən (٥) [və ya] qan və ona bənzər şeylərdən çıxan şeyə نَكِرَة (naməlum, yad) deyirlər [(٦)].",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin ərəbcə mətni tamamilə buraxılmış, tərcüməsi də məna baxımından pozulmuşdur.",
+  "«tanıdışlığın» sözü Azərbaycan dilində düzgün deyil («tanışlığın» olmalıdır).",
+  "«الحُوَلاءِ» sözü «həvə» kimi səhv verilmişdir (balalıq pərdəsi/cift deməkdir), «[من (٦)]» hissəsi isə səhvən «[və ya]» kimi tərcümə olunmuş və (٦) rəqəminin yeri dəyişdirilmişdir."
+ ],
+ "review_ts": "2026-11-28T16:52:39.113Z"
 }

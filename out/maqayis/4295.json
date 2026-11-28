@@ -11,7 +11,16 @@
   "page_to": 24
  },
  "ar": "الهاء والياء والطاء كلمتانِ: إحداهما [الهِيَاط (٤)]: الصِّياح:\nوالأخرى كلمةٌ حكاها الفَرّاء: تَهَايَطَ القومُ: اجتَمَعُوا لإصلاحِ ما بينَهُم.",
- "az": "[هيط] (Heyt): Hə, ya və ta iki sözdür: bunlardan biri الهِيَاط (əl-hiyat): qışqırıq-bağartı; diğəri isə Fərranın rəvayət etdiyi bir sözdür: تَهَايَطَ القومُ (təhayatə-l-qavmu): aralarındakı işi düzəltmək üçün toplandılar.",
+ "az": "[هيط] (Heyt): Hə, ya və ta iki sözdür: bunlardan biri [الهِيَاط (٤)] (əl-hiyat): qışqırıq-bağırtı;\ndiğəri isə Fərranın rəvayət etdiyi bir sözdür: تَهَايَطَ القومُ (təhayatə-l-qavmu): aralarındakı işi düzəltmək üçün toplandılar.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.936Z"
+ "ts": "2026-10-26T01:05:08.936Z",
+ "prev_az": "[هيط] (Heyt): Hə, ya və ta iki sözdür: bunlardan biri الهِيَاط (əl-hiyat): qışqırıq-bağartı; diğəri isə Fərranın rəvayət etdiyi bir sözdür: تَهَايَطَ القومُ (təhayatə-l-qavmu): aralarındakı işi düzəltmək üçün toplandılar.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Mətndəki (٤) haşiyə rəqəmi buraxılmış, «bağırtı» sözü səhvən «bağartı» kimi yazılmışdır."
+ ],
+ "review_ts": "2026-11-28T16:59:18.253Z"
 }

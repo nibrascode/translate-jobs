@@ -11,7 +11,18 @@
   "page_to": 34
  },
  "ar": "الهاء والتاء والميم ليس فى هذا الباب عندنا إلاَّ الهَيْثَم، يقال:\nهو فَرْخ العُقَاب. ويقال الهَيْثم: الكَثِيب الأحمر. وحكى عن ابن الأعرابى:\nهَثَم من مالِهِ، مثل قَسَم، وقد مَرّ وقال ابن دريد (١) الهَثم: دقُّ الشَّئِ حتى يَنسَحِق، وهشمتُه (٢) أَهْثِمه.",
- "az": "[هثم] (hə-sə-mə): Hə, ta və mim bu بابda bizdə yalnız الهَيْثَم (əl-heysəm) kəlməsi var, deyilir ki: o, qartal balasıdır. Həmçinin الهَيْثم (əl-heysəm): qırmızı təpədir. İbn əl-Ərəbidən rəvayət edilmişdir: هَثَم من مالِهِ (həsəmə min malihi), qəsamə (bölüşdürdü) kimidir, artıq keçmişdir. İbn Dürəyd demişdir (١): الهَثم (əl-həsm): bir şeyi əzilib toz halına gələnə qədər döyməkdir, və men اسے هشمتُه أَهْثِمه (həşəmtühu ahsimuhu) demişəm (٢).",
+ "az": "[هثم] Hə, ta və mim. Bu fəsildə bizdə yalnız الهَيْثَم (əl-heysəm) sözü vardır. Deyilir ki, o, qartal balasıdır. Həmçinin الهَيْثَم (əl-heysəm) qırmızı qum təpəsidir. İbn əl-Ərəbidən rəvayət edilmişdir: هَثَمَ مِنْ مَالِهِ (malından payladı), قَسَمَ (bölüşdürdü) kimidir, artıq keçmişdir. İbn Dürəyd demişdir (١): الهَثْم (əl-həsm) bir şeyi xurd-xəşil olana qədər döyməkdir; وهثمتُه أَهْثِمهُ (onu əzdim, əzirəm).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هثم] (hə-sə-mə): Hə, ta və mim bu بابda bizdə yalnız الهَيْثَم (əl-heysəm) kəlməsi var, deyilir ki: o, qartal balasıdır. Həmçinin الهَيْثم (əl-heysəm): qırmızı təpədir. İbn əl-Ərəbidən rəvayət edilmişdir: هَثَم من مالِهِ (həsəmə min malihi), qəsamə (bölüşdürdü) kimidir, artıq keçmişdir. İbn Dürəyd demişdir (١): الهَثم (əl-həsm): bir şeyi əzilib toz halına gələnə qədər döyməkdir, və men اسے هشمتُه أَهْثِمه (həşəmtühu ahsimuhu) demişəm (٢).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Mətndə yad dildən (Urdu dilindən) bura aid olmayan sözlər («və men اسے») düşmüşdür.",
+  "«babda» kimi Türkiyə türkcəsi sözü işlədilmişdir.",
+  "Mətnin formatı və latın transkripsiyaları düzgün verilməmişdir."
+ ],
+ "review_ts": "2026-11-28T17:43:43.234Z"
 }

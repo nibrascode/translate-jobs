@@ -11,7 +11,17 @@
   "page_to": 34
  },
  "ar": "الهاء والجيم والدال أُصَيْلٌ يدلُّ على ركودٍ فى مكان.\nيقال: هَجَد، إذا نامَ، هُجُوداً. والهاجد: النَّائم؛ وإن صلَّى ليلاً فهو متهجِّد، كأنَّه بصلاته تركَ الهجودَ عنه. وهذا قياسٌ مستعمَل، كما يقال رجلٌ آثم؛ فإذا كَرِهَ الإِثمَ وانتَفَى منه قيل متأثِّم. والعرب تقول: أَهْجَدَ البعيرُ: ألقَى جِرانَهُ بالأرض.",
- "az": "[هجد] الهاء والجيم والدال أُصَيْلٌ (kiçik bir kök) يدلُّ على ركودٍ فى مكان (bir yerdə sükunətə, hərəkətsizliyə dəlalət edir). يقال: هَجَد، إذا نامَ، هُجُوداً (yatdıqda «həcədə, hucudan» denilir). والهاجد: النَّائم (və əl-hacid: yatan şəxsdir); وإن صلَّى ليلاً فهو متهجِّد (əgər gecə namaz qılarsa, o, mütəhəcciddir), كأنَّه بصلاته تركَ الهجودَ عنه (sanki o, namazı ilə yuxunu özündən tərk etmişdir). وهذا قيasٌ مستعمَل (və bu, işlək bir qiyasdır), كما يقال رجلٌ آثم (necə ki, günahkar adam deyilir); فإذا كَرِهَ الإِثمَ وانتَفَى منه قيل متأثِّم (və əgər günahı sevməzsə və ondan uzaqlaşarsa, mütəəssim – günahdan çəkinən denilir). والعرب تقول: أَهْجَدَ البعيرُ: ألقَى جِرانَهُ بالأرض (Və ərəblər deyirlər: dəvə başını və sinəsini yerə qoydu).",
+ "az": "[هجد] Hə, cim və dal bir yerdə sükunətə, hərəkətsizliyə dəlalət edən kiçik bir kökdür.\nYatdıqda هَجَدَ ، هُجُودًا (yatdı, yatmaq) deyilir. الَهاجِد (yatan şəxsdir); əgər gecə namaz qılarsa, o, مُتَهَجِّد (təhəccüd qılan) adlanır, sanki o, namazı ilə yuxunu özündən uzaqlaşdırmışdır. Bu, işlək bir qiyasdır; necə ki, رجل آثم (günahkar adam) deyilir, günahı sevməyib ondan uzaqlaşdıqda isə متأثِّم (günahdan çəkinən) deyilir. Ərəblər deyirlər: أَهْجَدَ البَعِيرُ (dəvə sinəsini yerə qoyub yatdı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:57.623Z"
+ "ts": "2026-10-26T01:05:57.623Z",
+ "prev_az": "[هجد] الهاء والجيم والدال أُصَيْلٌ (kiçik bir kök) يدلُّ على ركودٍ فى مكان (bir yerdə sükunətə, hərəkətsizliyə dəlalət edir). يقال: هَجَد، إذا نامَ، هُجُوداً (yatdıqda «həcədə, hucudan» denilir). والهاجد: النَّائم (və əl-hacid: yatan şəxsdir); وإن صلَّى ليلاً فهو متهجِّد (əgər gecə namaz qılarsa, o, mütəhəcciddir), كأنَّه بصلاته تركَ الهجودَ عنه (sanki o, namazı ilə yuxunu özündən tərk etmişdir). وهذا قيasٌ مستعمَل (və bu, işlək bir qiyasdır), كما يقال رجلٌ آثم (necə ki, günahkar adam deyilir); فإذا كَرِهَ الإِثمَ وانتَفَى منه قيل متأثِّم (və əgər günahı sevməzsə və ondan uzaqlaşarsa, mütəəssim – günahdan çəkinən denilir). والعرب تقول: أَهْجَدَ البعيرُ: ألقَى جِرانَهُ بالأرض (Və ərəblər deyirlər: dəvə başını və sinəsini yerə qoydu).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Tərcümə mətni bütövlüklə ərəbcə orijinal cümlələrin arasına mötərizədə tərcümə yerləşdirilərək formatı pozulmuşdur.",
+  "«قيasٌ» kimi qarışıq hərfli təhrif olunmuş söz yazılmışdır."
+ ],
+ "review_ts": "2026-11-28T17:43:43.235Z"
 }

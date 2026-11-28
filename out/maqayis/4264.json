@@ -11,7 +11,19 @@
   "page_to": 10
  },
  "ar": "الهاء والصاد كلمةٌ تدلُّ على غَمْز الشَّئ. يقولون للذِّئب:\nهُصْهُص (١) وهَصْهَصْتُ (٢) الشئَ: غَمَزته. ويقولون، وما أدرى كيف هو: إنَّ الهاصَّةَ (٣): عَينُ الفِيل، وهو عندى مما يُسمَع.",
- "az": "[هص] (هاء və sad): bir şeyi sıxmağa (əzməyə) dəlalət edən bir kəlmədir. Canavara deyirlər: hushuş (هُصْهُص) və həshəştu əl-şey'ə (وهَصْهَصْتُ الشئَ): şeyi sıxdım. Və deyirlər – bunun necə olduğunu bilmirəm – ki, əl-hascah (الهاصَّة): filin gözüdür, bu da mənim yanımda eşidilən (qəbul olunan) şeylərdəndir.",
+ "az": "[هص] Hə və sad: bir şeyi sıxmağa (əzməyə) dəlalət edən bir kəlmədir. Canavara deyirlər:\nهُصْهُص (١) (hushus). هَصْهَصْتُ (٢) الشئَ (şeyi sıxdım). Və deyirlər – bunun necə olduğunu bilmirəm – ki, الهاصَّةَ (٣) (əl-hassə): filin gözüdür; mənim yanımda bu, sadəcə eşidilən şeylərdəndir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:23.333Z"
+ "ts": "2026-10-26T01:04:23.333Z",
+ "prev_az": "[هص] (هاء və sad): bir şeyi sıxmağa (əzməyə) dəlalət edən bir kəlmədir. Canavara deyirlər: hushuş (هُصْهُص) və həshəştu əl-şey'ə (وهَصْهَصْتُ الشئَ): şeyi sıxdım. Və deyirlər – bunun necə olduğunu bilmirəm – ki, əl-hascah (الهاصَّة): filin gözüdür, bu da mənim yanımda eşidilən (qəbul olunan) şeylərdəndir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları ərəb əlifbası ilə yazılıb.",
+  "Haşiyə rəqəmləri (١), (٢) və (٣) buraxılıb.",
+  "Ərəbcə sözlərin transkripsiyasında kobud səhvlər var («hushuş», «həshəştu», «əl-hascah»).",
+  "«مما يُسمَع» ifadəsinə əlavə «qəbul olunan» sözü artırılıb."
+ ],
+ "review_ts": "2026-11-28T16:57:59.836Z"
 }

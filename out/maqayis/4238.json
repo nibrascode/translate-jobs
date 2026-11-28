@@ -11,7 +11,17 @@
   "page_to": 477
  },
  "ar": "النون والكاف والشين كلمةٌ تدلُّ على الأَتْىِ على الشَّيء.\nيقال: أتَوا على عُشب فنكَشُوه. ويقولون: هو بحرٌ لا يُنكَش، كما يقولون:\nلا يُنزَف",
- "az": "[نكش] (eşmək, qazmaq) Nun, kaf və şin bir şeyin üzərinə gəlməyə (ona yetişməyə) dəlalət edən kəlmədir. Deyilir: أتَوا على عُشب فنكَشُوه (bir otlağa gəldilər və onu eşdilər). Və deyirlər: o, tükənməz bir dənizdir (بحرٌ لا يُنكَش), necə ki deyirlər: لا يُنزَف (tükənməz).",
+ "az": "[نكش] النون والكاف والشين (nun, kaf və şin) bir şeyi tamamilə tükətməyə (axırına çıxmağa) dəlalət edən bir kəlmədir.\nDeyilir: «أتَوا على عُشب فنكَشُوه» (otlağı tamamilə yeyib qurtardılar). Və deyirlər: «هو بحرٌ لا يُنكَش» (o, tükənməz bir dənizdir), necə ki deyirlər: «لا يُنزَف» (qurumaq bilməz, tükənməz).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:03:34.182Z"
+ "ts": "2026-10-26T01:03:34.182Z",
+ "prev_az": "[نكش] (eşmək, qazmaq) Nun, kaf və şin bir şeyin üzərinə gəlməyə (ona yetişməyə) dəlalət edən kəlmədir. Deyilir: أتَوا على عُشب فنكَشُوه (bir otlağa gəldilər və onu eşdilər). Və deyirlər: o, tükənməz bir dənizdir (بحرٌ لا يُنكَش), necə ki deyirlər: لا يُنزَف (tükənməz).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«الأَتْىِ على الشَّيء» ifadəsi «bir şeyin üzərinə gəlmək» deyil, «bir şeyi tamamilə tükətmək, axırına çıxmaq» mənasındadır.",
+  "«أتَوا على عُشب فنكَشُوه» cümləsi səhvən «otlağa gəldilər və onu eşdilər» kimi tərcümə olunmuşdur (doğrusu: «otlağı tamamilə yeyib qurtardılar»)."
+ ],
+ "review_ts": "2026-11-28T16:52:39.114Z"
 }

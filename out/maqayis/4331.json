@@ -11,7 +11,16 @@
   "page_to": 36
  },
  "ar": "الهاء والجيم والعين: كلمةٌ تدلُّ على نَوم وهَجَع هُجوعاً:\nنام ليلاً. ولقيتُه بعد هَجعةٍ.\nومما قِيسَ على هذا: رجلٌ هجع (٥)، أى أحمقُ مُستَنِيمٌ إلى كُلٍّ.",
- "az": "[هجع] الهاء والجيم والعين: كلمةٌ تدلُّ على نَوم (Hə, cim və ayn: yuxuya dəlalət edən bir kəlmədir) وهَجَع هُجوعاً: نام ليلاً (və həcəcə hucuen: gecə yatdı). ولقيتُه بعد هَجعةٍ (Və mən ona bir müddət yuxudan [gecənin bir hissəsindən] sonra rast gəldim). ومما قِيسَ على هذا: رجلٌ هجع (٥) (Və buna qiyas edilənlərdəndir: həcə - yuxulu adam), أى أحمقُ مُستَنِيمٌ إلى كُلٍّ (yəni hər kəsə inanan axmaq).",
+ "az": "[هجع] Hə, cim və ayn yuxuya dəlalət edən bir kəlmədir. هَجَعَ هُجُوعًا (gecə yatdı) deyilir. لَقِيتُهُ بَعْدَ هَجْعَةٍ (ona gecə yuxusunun bir vaxtından sonra rast gəldim) deyilir.\nBuna qiyas edilənlərdəndir: رَجُلٌ هَجَعٌ (yuxulu/avam adam), yəni hər kəsə inanan, aldanan axmaq.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:57.624Z"
+ "ts": "2026-10-26T01:05:57.624Z",
+ "prev_az": "[هجع] الهاء والجيم والعين: كلمةٌ تدلُّ على نَوم (Hə, cim və ayn: yuxuya dəlalət edən bir kəlmədir) وهَجَع هُجوعاً: نام ليلاً (və həcəcə hucuen: gecə yatdı). ولقيتُه بعد هَجعةٍ (Və mən ona bir müddət yuxudan [gecənin bir hissəsindən] sonra rast gəldim). ومما قِيسَ على هذا: رجلٌ هجع (٥) (Və buna qiyas edilənlərdəndir: həcə - yuxulu adam), أى أحمقُ مُستَنِيمٌ إلى كُلٍّ (yəni hər kəsə inanan axmaq).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Mətnin formatı pozulmuş, ərəbcə orijinal və latın transkripsiyaları tərcümə mətni ilə interaktiv şəkildə qarıştırılmışdır."
+ ],
+ "review_ts": "2026-11-28T17:43:43.236Z"
 }

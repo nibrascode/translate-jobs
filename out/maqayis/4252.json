@@ -11,7 +11,17 @@
   "page_to": 3
  },
  "ar": "الهاء والواو ليست من شرط اللُّغة (٢)، وهى من العربية، والأصل هاء ضُمّت إليه واوٌ. من العرب من يثقِّلها فيقول: هُوَّ (٣). ومنهم مَنْ يقول هُوْ (٤).",
- "az": "﷽\n«هو» (الهاء والواو): hə və vav hərfləri dilçilik şərtlərindən deyildir (٢), lakin ərəb dilində mövcuddur; əsli hə hərfi olub, ona vav hərfi qoşulmuşdur. Ərəblərdən onu təşdid edən vardır ki, هُوَّ (huvvə) deyirlər (٣). Onlardan هُوْ (huu) deyənlər də vardır (٤).",
+ "az": "[هو]\nHə və vav hərfləri dilin (kök) şərtlərindən deyildir (٢), lakin ərəb dilində mövcuddur; əsli hə hərfi olub, ona vav hərfi qoşulmuşdur. Ərəblərdən onu şəddəli (təşdidlə) oxuyub هُوَّ (huvvə) deyənlər vardır (٣). Onlardan هُوْ (hu) deyənlər də vardır (٤).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:03:59.927Z"
+ "ts": "2026-10-26T01:03:59.927Z",
+ "prev_az": "﷽\n«هو» (الهاء والواو): hə və vav hərfləri dilçilik şərtlərindən deyildir (٢), lakin ərəb dilində mövcuddur; əsli hə hərfi olub, ona vav hərfi qoşulmuşdur. Ərəblərdən onu təşdid edən vardır ki, هُوَّ (huvvə) deyirlər (٣). Onlardan هُوْ (huu) deyənlər də vardır (٤).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddənin əvvəlində AR-da olmayan «﷽» işarəsi artıq əlavə edilmişdir.",
+  "Maddə «[هو]» formatı ilə başlamalıdır."
+ ],
+ "review_ts": "2026-11-28T16:52:17.074Z"
 }

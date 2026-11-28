@@ -11,7 +11,18 @@
   "page_to": 9
  },
  "ar": "الهاء والشين: أصلٌ صحيحٌ يدلُّ على رَخاوةٍ وليِن. والرِّخْو اللَّيِّن هَشٌّ. ومنه رجل هشٌّ: طَلْق المُحيَّا، وقد هَشِشتَ (٢)، وذُو هَشَاش (٣).\nوالفرس الهَشُّ: الكثير العَرَق. وشَاةٌ هَشُوشٌ: ثَرَّةٌ (٤).\nومن الباب هَشَشْتُ الورقَ هشّاً: خبطتُه بعَصاً.",
- "az": "[هش] (هاء və şin): yumşaqlığa və zərifliyə dəlalət edən səhih bir kökdür. Yumşaq və zərif olan həşşdir (هَشٌّ). Buradandır: rajulun həşşun (رجل هشٌّ) – gülərüz adam, və sən həşiştə (قَدْ هَشِشتَ), və zu həşaş (وَذُو هَشَاش).\nƏl-fəris əl-həşş (الفرس الهَشُّ): tərliyi çox olan at. Və şatun həşuş (شَاةٌ هَشُوشٌ): südü bol olan qoyun (ثَرَّة).\nFəsildəndir: həşəştu əl-vərəqə həşşən (هَشَشْتُ الورقَ هشّاً): yarpaqları çubuqla döyüb tökdüm.",
+ "az": "[هش] Hə və şin: yumşaqlığa və zərifliyə dəlalət edən səhih bir kökdür. Yumşaq və zərif olan şey هَشٌّ (həşş) adlanır. Buradandır: رجل هشٌّ (gülərüz adam), وقد هَشِشتَ (٢) (artıq sən gülərüz oldun) və ذُو هَشَاش (٣) (gülərüz, şən olan).\nالفرس الهَشُّ (həşş at): təri çox olan atdır. شَاةٌ هَشُوشٌ (həşuş qoyun): ثَرَّةٌ (٤) (südü bol olan qoyun) deməkdir.\nBu fəsildəndir: هَشَشْتُ الورقَ هشّاً (Yarpaqları çubuqla döyüb tökdüm).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:23.332Z"
+ "ts": "2026-10-26T01:04:23.332Z",
+ "prev_az": "[هش] (هاء və şin): yumşaqlığa və zərifliyə dəlalət edən səhih bir kökdür. Yumşaq və zərif olan həşşdir (هَشٌّ). Buradandır: rajulun həşşun (رجل هشٌّ) – gülərüz adam, və sən həşiştə (قَدْ هَشِشتَ), və zu həşaş (وَذُو هَشَاش).\nƏl-fəris əl-həşş (الفرس الهَشُّ): tərliyi çox olan at. Və şatun həşuş (شَاةٌ هَشُوشٌ): südü bol olan qoyun (ثَرَّة).\nFəsildəndir: həşəştu əl-vərəqə həşşən (هَشَشْتُ الورقَ هشّاً): yarpaqları çubuqla döyüb tökdüm.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları ərəb əlifbası ilə yazılıb.",
+  "Haşiyə rəqəmləri (٢), (٣) və (٤) buraxılıb.",
+  "«وقد هَشِشتَ» və «وذُو هَشَاش» ifadələri tərcüməsiz qalıb, həmçinin AR mətnindəki «قَدْ» sözünə hərəkə əlavə edilib."
+ ],
+ "review_ts": "2026-11-28T16:57:59.835Z"
 }

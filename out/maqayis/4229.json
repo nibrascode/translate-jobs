@@ -11,7 +11,18 @@
   "page_to": 474
  },
  "ar": "النون والكاف والهاء كلمةٌ واحدة، وهي نَكْلَة الإنسان.\nواستَنكهْتُه: تشمَّمْتُ رِيحَ فمِه. ويقولون وما أدري كيف هو: إنّ النُّكَّهَ من الإبل: التي ذهبَتْ أصواتها من الضَّعف. قال:\nبعد اهتضامِ الراغِياتِ النُّكَّهِ (١)",
- "az": "[نكه] النون والكاف والهاء (n, k, h) tək bir kəlimədir, o da insanın ağız qoxusudur («نَكْلَة الإنسان» – xəta/qoxu mənasında). «استَنكهْتُه» – ağzının qoxusunu iylədim. Bilmirəm necədir, amma deyirlər ki, dəvələrdən «النُّكَّه» – zəiflikdən səsləri batmış dəvələrdir. Şair demişdir: «بعد اهتضامِ الراغِياتِ النُّكَّهِ» (Nalə çəkən, səsi batmış zəif dəvələrin əzilməsindən sonra).",
+ "az": "[نكه] النون والكاف والهاء (nun, kaf və hə) tək bir kəlmədir, o da نَكْلَة الإنسان (insanın ağız qoxusu) deməkdir.\n«استَنكهْتُه» — ağzının qoxusunu iylədim. Bilmirəm necədir, amma deyirlər ki, dəvələrdən «النُّكَّه» — zəiflikdən səsləri batmış dəvələrdir. Şair demişdir:\n«بعد اهتضامِ الراغِياتِ النُّكَّهِ» (١) (Böyürən, səsi batmış zəif dəvələrin əzilməsindən sonra).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:02:43.035Z"
+ "ts": "2026-10-26T01:02:43.035Z",
+ "prev_az": "[نكه] النون والكاف والهاء (n, k, h) tək bir kəlimədir, o da insanın ağız qoxusudur («نَكْلَة الإنسان» – xəta/qoxu mənasında). «استَنكهْتُه» – ağzının qoxusunu iylədim. Bilmirəm necədir, amma deyirlər ki, dəvələrdən «النُّكَّه» – zəiflikdən səsləri batmış dəvələrdir. Şair demişdir: «بعد اهتضامِ الراغِياتِ النُّكَّهِ» (Nalə çəkən, səsi batmış zəif dəvələrin əzilməsindən sonra).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin sonundakı (١) haşiyə rəqəmi buraxılmışdır.",
+  "«kəlimədir» sözü orfoqrafik baxımdan «kəlmədir» kimi yazılmalıdır.",
+  "«نَكْلَة الإنسان» ifadəsinin izahında əsas mənaya uyğun olmayan «xəta/qoxu mənasında» əlavəsi edilmişdir."
+ ],
+ "review_ts": "2026-11-28T16:52:39.111Z"
 }

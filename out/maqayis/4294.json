@@ -11,7 +11,17 @@
   "page_to": 24
  },
  "ar": "الهاء والياء والضاد كلمةٌ واحدةٌ تدلُّ على كَسرِ شئٍ، وما أشبَهَه. يقال: هاضَ عَظْمَه: كَسَرَه بعد الجَبْر. وكذا هِيضَ الإنسانُ: نُكِسَ فى مرضه بعد البُرْء. و\nفى حديث أبى بكر: «إنَّ هذا يَهِيضُك (٣)».",
- "az": "[هيض] (Heyd): Hə, ya və dad bir şeyin sınmasına və ona bənzər hallara dəlalət edən tək bir sözdür. Deyilir: هاضَ عَظْمَه (ha-a azməhu): sümüyünü sındırdı (qırılandan sonra). Həmçinin هِيضَ الإنسانُ (hi-azə-l-insanu): insan sağaldıqdan sonra xəstəliyi yenidən şiddətləndi. Əbu Bəkrin hədisində gəlmişdir:\n\n«إنَّ هذا يَهِيضُك (3)» (Şübhəsiz ki, bu sənin xəstəliyini qızışdıracaq/yenidən şiddətləndirəcək).",
+ "az": "[هيض] (Heyd): Hə, ya və dad bir şeyin sınmasına və ona bənzər hallara dəlalət edən tək bir sözdür. Deyilir: هاضَ عَظْمَه (hadə azməhu): sümüyünü bitişdikdən sonra yenidən sındırdı. Həmçinin هِيضَ الإنسانُ (hidə-l-insanu): insan sağaldıqdan sonra xəstəliyi yenidən qayıtdı.\nƏbu Bəkrin hədisində gəlmişdir: «إنَّ هذا يَهِيضُك (٣)» (Şübhəsiz ki, bu sənin xəstəliyini yenidən şiddətləndirəcək).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.936Z"
+ "ts": "2026-10-26T01:05:08.936Z",
+ "prev_az": "[هيض] (Heyd): Hə, ya və dad bir şeyin sınmasına və ona bənzər hallara dəlalət edən tək bir sözdür. Deyilir: هاضَ عَظْمَه (ha-a azməhu): sümüyünü sındırdı (qırılandan sonra). Həmçinin هِيضَ الإنسانُ (hi-azə-l-insanu): insan sağaldıqdan sonra xəstəliyi yenidən şiddətləndi. Əbu Bəkrin hədisində gəlmişdir:\n\n«إنَّ هذا يَهِيضُك (3)» (Şübhəsiz ki, bu sənin xəstəliyini qızışdıracaq/yenidən şiddətləndirəcək).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«الجَبْر» (bitişmə, sağalma) sözü yanlışlıqla «qırılandan sonra» kimi tərcümə edilmişdir.",
+  "Transkripsiyalarda pozulma var (ha-a, hi-azə) və (٣) haşiyə rəqəmi (3) şəklində yazılmışdır."
+ ],
+ "review_ts": "2026-11-28T16:59:18.252Z"
 }

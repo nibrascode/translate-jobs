@@ -11,7 +11,16 @@
   "page_to": 32
  },
  "ar": "الهاء والتاء والفاء: كلمة واحدة، هى الهَتْف: الصَّوت.\nوهَتَفت الحمامةُ: صوَّتَتْ تَهتِف. وقَوسٌ هَتَّافةٌ وهَتْفَى هُتافاً: ذاتُ صوت.\nقال الهذلىّ (٢):\nعَلَى عُجْسِ هَتَّافةِ المِذْرَوَي … نِ زَوْراءَ مضجَعةٍ فى الشِّمالِ",
- "az": "[هتف] (hə-tə-fə): Hə, ta və fa: tək kəlmədir, o da الهَتْف (əl-hətf): səsdir.\nهَتَفَت الحمامةُ (hətəfətin-həmamətu): göyərçin səs çıxardı, hətəf edir. قَوسٌ هَتَّافةٌ və هَتْفَى هُتافاً (qavsun həttafətun və hətfəh hütafan): səsi olan (güclü səs çıxaran yayın). Hüzəli demişdir (٢):\nعَلَى عُجْسِ هَتَّافةِ المِذْرَوَي … نِ زَوْراءَ مضجَعةٍ فى الشِّمالِ",
+ "az": "[هتف] Hə, ta və fa: tək kəlmədir, o da الهَتْف (səsdir).\nهَتَفَت الحمامةُ (göyərçin səs çıkardı, ötüşdü), تَهتِفُ. وقَوسٌ هَتَّافةٌ və هَتْفَى هُتافاً (güclü səs çıxaran yay). Hüzəli demişdir (٢):\nعَلَى عُجْسِ هَتَّافةِ المِذْرَوَي … نِ زَوْراءَ مضجَعةٍ فى الشِّمالِ\n(Mənası: İki ucu səs çıxaran, əyri, sol əldə tutulan yayın dəstəyi üzərində...).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هتف] (hə-tə-fə): Hə, ta və fa: tək kəlmədir, o da الهَتْف (əl-hətf): səsdir.\nهَتَفَت الحمامةُ (hətəfətin-həmamətu): göyərçin səs çıxardı, hətəf edir. قَوسٌ هَتَّافةٌ və هَتْفَى هُتافاً (qavsun həttafətun və hətfəh hütafan): səsi olan (güclü səs çıxaran yayın). Hüzəli demişdir (٢):\nعَلَى عُجْسِ هَتَّافةِ المِذْرَوَي … نِ زَوْراءَ مضجَعةٍ فى الشِّمالِ",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.5-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin Azərbaycan dilinə tərcüməsi verilməyib."
+ ],
+ "review_ts": "2026-11-28T17:30:34.715Z"
 }

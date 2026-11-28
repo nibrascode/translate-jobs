@@ -11,7 +11,16 @@
   "page_to": 24
  },
  "ar": "الهاء والياء والسين. يقولون: الهَيْسُ: السَّيْرُ. قال:\n* إحدَى لياليكِ فهِيِسى هِيسِى (٢) *",
- "az": "[هيس] (Heys): Hə, ya və sin. Deyirlər ki, الهَيْسُ (əl-heys): gediş, səyahət. Şair demişdir:\n\n* إحدَى لياليكِ فهِيِسى هِيسِى (2) *\n(Gecələrindən biri budur, gəz, hərəkət et!).",
+ "az": "[هيس] (Heys): Hə, ya və sin. Deyirlər ki, الهَيْسُ (əl-heys): yürüş, getmək. Şair demişdir:\n* إحدَى لياليكِ فهِيِسى هِيسِى (٢) * (Gecələrindən biridir, elə isə yeri, get!).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.936Z"
+ "ts": "2026-10-26T01:05:08.936Z",
+ "prev_az": "[هيس] (Heys): Hə, ya və sin. Deyirlər ki, الهَيْسُ (əl-heys): gediş, səyahət. Şair demişdir:\n\n* إحدَى لياليكِ فهِيِسى هِيسِى (2) *\n(Gecələrindən biri budur, gəz, hərəkət et!).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Haşiyə rəqəmi ərəb rəqəmi ilə (٢) deyil, (2) şəklində yazılmışdır."
+ ],
+ "review_ts": "2026-11-28T16:59:18.252Z"
 }

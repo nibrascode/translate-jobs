@@ -11,7 +11,17 @@
   "page_to": 475
  },
  "ar": "النون والكاف والحاء أصلٌ واحد، وهو البِضاع. ونَكَحَ يَنْكِحُ. وامرأةٌ ناكِحٌ في بني فلان، أي ذات زَوجٍ منهم. النِّكاح يكون العَقدَ دونَ الوطء. يقال نَكَحْتُ: تَزَوّجْتُ. وأنكَحْتُ غَيرِي.",
- "az": "[نكح] (nikah etmək, evlənmək) Nun, kaf və ha tək bir əsasdır, o da əlaqədir (البِضاع). (O,) نَكَحَ يَنْكِحُ (evləndi, evlənir). Bəni Fulan qəbiləsindən olan vəfat etmiş və ya ərə getmiş qadına «امرأةٌ ناكِحٌ» (o tayfadan ərə gedən qadın) deyilir, yəni onların arasında əri olar. Nikah — yaxınlıq (وطء) olmadan bağlanan əqd (müqavilə) olur. Deyilir ki, نَكَحْتُ (evləndim): təsəvvüf etdim (evləndim) və وأنكَحْتُ غَيرِي (başqasını evləndirdim).",
+ "az": "[نكح] النون والكاف والحاء (nun, kaf və ha) tək bir əsasdır, o da «البِضاع» (cinsi yaxınlıq) deməkdir. «نَكَحَ يَنْكِحُ» (evləndi, evlənir). «وامرأةٌ ناكِحٌ في بني فلان» (filan qəbilədə ərə getmiş qadın) — yəni onların arasında əri olan qadındır. «النِّكاح» (nikah) — yaxınlıq olmadan da əqd (müqavilə) olur. Deyilir ki: «نَكَحْتُ» — evləndim, «وأنكَحْتُ غَيرِي» — başqasını evləndirdim.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:03:34.181Z"
+ "ts": "2026-10-26T01:03:34.181Z",
+ "prev_az": "[نكح] (nikah etmək, evlənmək) Nun, kaf və ha tək bir əsasdır, o da əlaqədir (البِضاع). (O,) نَكَحَ يَنْكِحُ (evləndi, evlənir). Bəni Fulan qəbiləsindən olan vəfat etmiş və ya ərə getmiş qadına «امرأةٌ ناكِحٌ» (o tayfadan ərə gedən qadın) deyilir, yəni onların arasında əri olar. Nikah — yaxınlıq (وطء) olmadan bağlanan əqd (müqavilə) olur. Deyilir ki, نَكَحْتُ (evləndim): təsəvvüf etdim (evləndim) və وأنكَحْتُ غَيرِي (başqasını evləndirdim).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«وآمرأةٌ ناكِحٌ» izahına ərəbcə mətndə olmayan «vəfat etmiş» ifadəsi uydurulub əlavə edilmişdir.",
+  "«تَزَوّجْتُ» sözü «evləndim» əvəzinə səhvən «təsəvvüf etdim» kimi tərcümə olunmuşdur."
+ ],
+ "review_ts": "2026-11-28T16:52:39.112Z"
 }

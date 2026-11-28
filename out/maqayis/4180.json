@@ -11,9 +11,18 @@
   "page_to": 451
  },
  "ar": "النون والعين والضاد. يقولون: النُّعْض: نبت (٢).",
- "az": "«نعض» (nəəd): Nun, eyn və dad hərfləridir. Deyirlər ki, «النُّعْض» (nuəd) – bir bitkidir.",
+ "az": "[نعض]\nالنون والعين والضاد (nun, eyn və dad). Deyirlər ki, النُّعْض (nuəd) – bir bitkidir (٢).",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:01:16.219Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«نعض» (nəəd): Nun, eyn və dad hərfləridir. Deyirlər ki, «النُّعْض» (nuəd) – bir bitkidir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [نعض] formatında deyil, «نعض» şəklində verilib.",
+  "(٢) haşiyə rəqəmi buraxılıb."
+ ],
+ "review_ts": "2026-11-28T16:51:35.170Z"
 }

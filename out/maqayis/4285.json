@@ -11,7 +11,18 @@
   "page_to": 21
  },
  "ar": "الهاء والواو والنون أُصَيلٌ يدلُّ على سكون أو سكينة (٢) أو ذلّ. من ذلك الهَوْن: السَّكينة والوَقار. قال اللّه سبحانه: ﴿يَمْشُونَ عَلَى اَلْأَرْضِ هَوْناً﴾. والهُون: الهَوان. قال ﷿: ﴿أَيُمْسِكُهُ عَلى هُونٍ﴾.\nوالهَاوُون، لِلذى يُدقُّ به عربىٌّ صحيح، كأنّه فاعول من الهَوْن.",
- "az": "[هون] (Hon): Hə, vav və nun: sükunətə, aramlığa və ya zillətə dəlalət edən kiçik bir kökdür. Bunlardan biri: الْهَوْن (əl-həvn): aramlıq və ləyaqət. Uca Allah buyurmuşdur: ﴿يَمْشُونَ عَلَى اَلْأَرْضِ هَوْناً﴾ (mənaca tərcümə: Onlar yer üzündə təmkinlə – aramla gəzişərlər). Və الْهُون (əl-hun): zillət. Uca Allah buyurmuşdur: ﴿أَيُمْسِكُهُ عَلَى هُونٍ﴾ (mənaca tərcümə: Onu zillət içində saxlasın?).\n\nÜzərində bir şey döyülən الْهَاوُون (əl-havun – həvəngdəstə) əsl ərəb sözüdür, sanki «هَوْن» (həvn) sözündən «فَاعُول» (fail) vəznindədir.",
+ "az": "[هون] (Hon): Hə, vav və nun sükunətə, aramlığa (٢) və ya zillətə dəlalət edən kiçik bir kökdür. Bunlardan biri الهَوْن (əl-həvn): aramlıq və ləyaqət. Uca Allah buyurmuşdur: ﴿يَمْشُونَ عَلَى اَلْأَرْضِ هَوْناً﴾ (mənaca tərcümə: Onlar yer üzündə təmkinlə – aramla gəzişərlər). الهُون (əl-hun) isə zillətdir. Uca Allah buyurmuşdur: ﴿أَيُمْسِكُهُ عَلى هُونٍ﴾ (mənaca tərcümə: Onu zillət içindəmi saxlasın?).\nÖzü ilə bir şey döyülən الهَاوُون (əl-havun – həvəngdəstə) əsl ərəb sözüdür, sanki «الهَوْن» (əl-həvn) sözündən «فاعول» (faul) vəznindədir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.936Z"
+ "ts": "2026-10-26T01:05:08.936Z",
+ "prev_az": "[هون] (Hon): Hə, vav və nun: sükunətə, aramlığa və ya zillətə dəlalət edən kiçik bir kökdür. Bunlardan biri: الْهَوْن (əl-həvn): aramlıq və ləyaqət. Uca Allah buyurmuşdur: ﴿يَمْشُونَ عَلَى اَلْأَرْضِ هَوْناً﴾ (mənaca tərcümə: Onlar yer üzündə təmkinlə – aramla gəzişərlər). Və الْهُون (əl-hun): zillət. Uca Allah buyurmuşdur: ﴿أَيُمْسِكُهُ عَلَى هُونٍ﴾ (mənaca tərcümə: Onu zillət içində saxlasın?).\n\nÜzərində bir şey döyülən الْهَاوُون (əl-havun – həvəngdəstə) əsl ərəb sözüdür, sanki «هَوْن» (həvn) sözündən «فَاعُول» (fail) vəznindədir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Mətndəki (٢) haşiyə rəqəmi buraxılmışdır.",
+  "«فَاعُول» vəzninin oxunuşu səhvən «fail» kimi yazılmışdır.",
+  "Ərəbcə sitatlarda AR-da olmayan hərəkə dəyişiklikləri edilmişdir."
+ ],
+ "review_ts": "2026-11-28T16:59:18.250Z"
 }

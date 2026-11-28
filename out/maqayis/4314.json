@@ -11,7 +11,17 @@
   "page_to": 30
  },
  "ar": "الهاء والباء والطاء: كلمةٌ تدلُّ على انحدار. وهَبَط هُبوطاً.\nالهَبُوط: الحُدور. وهَبَطتُ أنا وهَبَطْتُ غَيرِى، وهَبَط المرضُ لحمَ العَليل.\nوالهَبِيط: الضَّامر من الإبل.",
- "az": "[هبط] (hə-bə-tə): Hə, ba və ta: enməyə dəlalət edən kəlmədir. هَبَط هُبوطاً (həbəcə hubutan).\nالهَبُوط (əl-həbut): aşağı enməkdir. هَبَطتُ أنا və هَبَطْتُ غَيرِى (həbatü ana və həbatü ğayri), xəstənin əti (çəkisi) xəstəlikdən azaldı.\nالهَبِيط (əl-həbit): arıqlamış, cılızlaşmış dəvə.",
+ "az": "[هبط] (hə-bə-tə): Hə, ba və ta: enməyə dəlalət edən kəlmədir. هَبَط هُبوطاً (həbətə hubutan).\nالهَبُوط (əl-həbut): aşağı enişdir. وهَبَطتُ أنا وهَبَطْتُ غَيرِى (və həbəttu ənə və həbəttu ğayri): mən özüm endim və başqasını endirdim; وهَبَط المرضُ لحمَ العَليل (və həbətəl-məradu ləhməl-əlil): xəstəlik xəstənin ətini azaltdı.\nالهَبِيط (əl-həbit): arıqlamış, cılızlaşmış dəvədir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هبط] (hə-bə-tə): Hə, ba və ta: enməyə dəlalət edən kəlmədir. هَبَط هُبوطاً (həbəcə hubutan).\nالهَبُوط (əl-həbut): aşağı enməkdir. هَبَطتُ أنا və هَبَطْتُ غَيرِى (həbatü ana və həbatü ğayri), xəstənin əti (çəkisi) xəstəlikdən azaldı.\nالهَبِيط (əl-həbit): arıqlamış, cılızlaşmış dəvə.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«هَبَط هُبوطاً» ifadəsinin transkripsiyası «həbəcə hubutan» kimi səhv yazılıb.",
+  "«وهَبَطتُ أنا وهَبَطْتُ غَيرِى» cümləsinin tərcüməsi buraxılıb."
+ ],
+ "review_ts": "2026-11-28T17:00:25.078Z"
 }

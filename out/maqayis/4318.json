@@ -11,7 +11,18 @@
   "page_to": 31
  },
  "ar": "الهاء والباء والحرف المعتلّ: كلمةٌ تدلُّ على غَبَرة ورقَّة فيها.\nمنه الهَبْوة: الغَبَرة. وهبا الغُبارُ يَهبو فهو هابٍ: سَطع. والهَبَاء: دُقَاق التُّراب.\nقال:\nتَرَوَّد منا بينَ أُذْناهُ ضَربةً … دعَتْه إلى هابِى الترابِ عقِيم (٤)\nوهَبَا الرَّمادُ: اختَلَطَ بالتُّراب وهَمَد. والشَّئُ المنبثُّ الذى راه فى ضوء الشئ: هَباءٌ.",
- "az": "[هبو] (hə-bu-və): Hə, ba və uzadılan hərf: tozlanmaya və onda olan zəifliyə dəlalət edən kəlmədir.\nOndan الهَبْوة (əl-həbvəh): toz. هبا الغُبارُ يَهبو فهو هابٍ (həba əl-ğubaru yahbu fəhuva habin): toz qopdu, qalxdı. الهَبَاء (əl-həba): xırda toz. Şair demişdir:\nتَرَوَّد منا بينَ أُذْناهُ ضَربةً … دعَتْه إلى هابِى الترابِ عقِيم (٤)\n(Mənası: Bizdən onun iki qulağı arasında bir zərbə istədi ki… onu sonsuz və uçuşan tozun yanına çağırdı).\nهَبَا الرَّمادُ (həba əl-ramad): kül torpaqla qarışdı və sönüldü. Bir şeyin işıqda görünən səpələnmiş zərrəcikləri هَبَاء (həba) adlanır.",
+ "az": "[هبو] Hə, ba və illət hərfi: tozlanmaya və onda olan zəifliyə dəlalət edən kəlmədir.\nOndan الهَبْوة (toz). هبا الغُبارُ يَهبو فهو هابٍ (toz qopdu, qalxdı). الهَبَاء (xırda toz). Şair demişdir:\nتَرَوَّد منا بينَ أُذْناهُ ضَربةً … دعَتْه إلى هابِى الترابِ عقِيم (٤)\n(Mənası: Bizdən iki qulağı arasına məhvedici bir zərbə istədi ki, o zərbə onu qalxan tozun yanına çağırdı).\nهَبَا الرَّمادُ (kül torpaqla qarışdı və söndü). Bir şeyin işığında görünən səpələnmiş zərrəcikləri الهَبَاء adlanır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هبو] (hə-bu-və): Hə, ba və uzadılan hərf: tozlanmaya və onda olan zəifliyə dəlalət edən kəlmədir.\nOndan الهَبْوة (əl-həbvəh): toz. هبا الغُبارُ يَهبو فهو هابٍ (həba əl-ğubaru yahbu fəhuva habin): toz qopdu, qalxdı. الهَبَاء (əl-həba): xırda toz. Şair demişdir:\nتَرَوَّد منا بينَ أُذْناهُ ضَربةً … دعَتْه إلى هابِى الترابِ عقِيم (٤)\n(Mənası: Bizdən onun iki qulağı arasında bir zərbə istədi ki… onu sonsuz və uçuşan tozun yanına çağırdı).\nهَبَا الرَّمادُ (həba əl-ramad): kül torpaqla qarışdı və sönüldü. Bir şeyin işıqda görünən səpələnmiş zərrəcikləri هَبَاء (həba) adlanır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.5-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الحرف المعتلّ» ifadəsi illət hərfi kimi tərcümə olunmalıdır.",
+  "Şeirdəki «عقيم» (məhvedici) sifəti yanlış olaraq tozla əlaqələndirilib.",
+  "«sönüldü» felində qrammatik səhv var."
+ ],
+ "review_ts": "2026-11-28T17:30:34.714Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 36
  },
  "ar": "الهاء والجيم والسين: كلمةٌ واحدة. يقال هَجَسَ الشَّئُ فى النَّفْس: وَقَعَ. وقال أبو بكر (٤): الهَجْس: النَّبْأَة تَسمعها ولا تَفْقَهُها.",
- "az": "[هجس] الهاء والجيم والسين: كلمةٌ واحدة (Hə, cim və sin: tək bir kəlmədir). يقال هَجَسَ الشَّئُ فى النَّفْس: وَقَعَ (Deyilir: həcəsə əş-şəyü fi-n-nəfs – şey nəfsə gəldi, düşdü). وقال أبو بكر (٤): الهَجْس: النَّبْأَة تَسمعها ولا تَفْقَهُها (Və Əbu Bəkr dedi: əl-həcs: eşitdiyin, lakin anlamadığın səsdir/xəbərdir).",
+ "az": "[هجس] Hə, cim və sin bir kəlmədir. Deyilir: هَجَسَ الشَّيْءُ فِي النَّفْسِ (şey qəlbə batdı, ürəyə damdı). Əbu Bəkr demişdir (٤): الهَجْس (əl-həcs) eşitdiyin, lakin nə olduğunu anlamadığın gizli səsdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:57.624Z"
+ "ts": "2026-10-26T01:05:57.624Z",
+ "prev_az": "[هجس] الهاء والجيم والسين: كلمةٌ واحدة (Hə, cim və sin: tək bir kəlmədir). يقال هَجَسَ الشَّئُ فى النَّفْس: وَقَعَ (Deyilir: həcəsə əş-şəyü fi-n-nəfs – şey nəfsə gəldi, düşdü). وقال أبو بكر (٤): الهَجْس: النَّبْأَة تَسمعها ولا تَفْقَهُها (Və Əbu Bəkr dedi: əl-həcs: eşitdiyin, lakin anlamadığın səsdir/xəbərdir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Tərcümə mətni ərəbcə cümlələr və mötərizələrlə qarışıq şəkildə yazılaraq format pozulmuşdur."
+ ],
+ "review_ts": "2026-11-28T17:43:43.235Z"
 }

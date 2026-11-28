@@ -11,7 +11,16 @@
   "page_to": 33
  },
  "ar": "الهاء والتاء والميم: كلمةٌ تدلُّ على كسرِ شئ. يقال: هَتَمْتُ الشَّئَ والهُتَامة: ما تهتَّمَ من شئ. والهَتْمُ: كَسْر الثَّنَايا من أصلها؛ ورجلٌ أهتَم.",
- "az": "[هتم] (hə-tə-mə): Hə, ta və mim: bir şeyin qırılmasına dəlalət edən kəlmədir. Deyilir: هَتَمْتُ الشَّئَ (hətamtü əş-şəyə). الهُتَامَة (əl-hutaməh): bir şeydən qırılıb tökülən qırıntılardır. الهَتْم (əl-hatm): ön dişlərin kökündən qırılmasıdır; kişi ise أهْتَم (əhtəm) adlanır.",
+ "az": "[هتم] Hə, ta və mim: bir şeyin qırılmasına dəlalət edən kəlmədir. Deyilir: هَتَمْتُ الشَّئَ (şeyi qırdım). الهُتَامَة (bir şeydən qırılıb tökülən qırıntılardır). والهَتْمُ (ön dişlərin kökündən qırılmasıdır); kişi isə أهْتَم (ön dişləri qırılmış) adlanır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هتم] (hə-tə-mə): Hə, ta və mim: bir şeyin qırılmasına dəlalət edən kəlmədir. Deyilir: هَتَمْتُ الشَّئَ (hətamtü əş-şəyə). الهُتَامَة (əl-hutaməh): bir şeydən qırılıb tökülən qırıntılardır. الهَتْم (əl-hatm): ön dişlərin kökündən qırılmasıdır; kişi ise أهْتَم (əhtəm) adlanır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.5-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«هَتَمْتُ الشَّئَ» ifadəsinin Azərbaycan dilində mənası verilməyib."
+ ],
+ "review_ts": "2026-11-28T17:30:34.716Z"
 }

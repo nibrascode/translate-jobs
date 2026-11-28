@@ -11,7 +11,16 @@
   "page_to": 33
  },
  "ar": "الهاء والتاء والنون كلمةٌ واحدة. هَتَنَتِ السَّماء هَتْناً وهُتُوناً، مثل هتلَتْ.",
- "az": "[هتن] (hə-tə-nə): Hə, ta və nun tək kəlmədir. هَتَنَتِ السَّماء هَتْناً və هُتُوناً (hətənətis-səməhu hətnən və hutunan), هتلَت (hətolət) kimidir.",
+ "az": "[هتن] Hə, ta və nun tək kəlmədir. هَتَنَتِ السَّماء هَتْناً وهُتُوناً (səma leysan yağdırdı), هَتَلَتْ kimidir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هتن] (hə-tə-nə): Hə, ta və nun tək kəlmədir. هَتَنَتِ السَّماء هَتْناً və هُتُوناً (hətənətis-səməhu hətnən və hutunan), هتلَت (hətolət) kimidir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.5-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«هَتَنَتِ السَّماء هَتْناً وهُتُوناً» cümləsinin Azərbaycan dilinə tərcüməsi unutulub."
+ ],
+ "review_ts": "2026-11-28T17:30:34.716Z"
 }

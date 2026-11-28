@@ -14,6 +14,10 @@
  "az": "[نعط] (ن، ع، ط). Deyirlər ki, ناعِط (naəit) — Həmdan qəbiləsindən bir tayfadır.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:01:38.996Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-28T16:51:35.170Z"
 }

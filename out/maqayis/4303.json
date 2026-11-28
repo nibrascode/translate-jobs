@@ -11,7 +11,19 @@
   "page_to": 27
  },
  "ar": "الهاء والألف والميم أصلٌ صحيح يدلُّ على عُلُوٍّ فى بعض الأعضاء، ثم يستعار. فالهامة: الرَّأْس، والجمع هامٌ وهامات. وسيِّد * القومِ: هامةٌ، على معنى التَّشبيه. وأمَّا الهامَة فى الطَّير فليست فى الحقيقة طيرا، إنما هو شئٌ كما كانت العرب تقوله، كانوا يقولون: إنّ رُوحَ القَتيل الذى لا يُدرَك بثأره تَصِيرُ هامةً فتَزْقُو تقول: اسقونى، اسقُونى! فإذا أُدْرِكَ بثأره طارت وهو الذى أراده جريرٌ بقوله:\nومِنَّا الذى أبْلَى صُدَىَّ بنَ مالكٍ … ونَفَّرَ طيراً عن جُعَادة وُقَّعا (١)\nيقول: [قَتَل (٢)] قاتلَه فنَفَّرَ الهامة عن قبره.",
- "az": "[هام] (həm-ə-m): Həmzə, əlif və mim bəzi üzvlərdə ucalığa dəlalət edən səhih kökdür, sonra məcazi işlənir. فَالهَامَة (əh-həməh): baş, cəmi هام (ham) və هَامات (hamat) gəlir. Qövmün * səddi * başçısı da bənzətmə mənasında هَامَة (haməh) adlanır. Quşlara gəldikdə, هَامَة (haməh) həqiqətdə quş deyil, sadəcə ərəblərin dediyi kimi bir şeydir; deyərdilər ki, qisası alınmadan öldürülənin ruhu هَامَة (haməh) olub qayıdar, nərə çəkib deyərdi: «Məni suvarın, məni suvarın!». Qisası alınanda isə uçub gedərdi. Cəririn aşağıdakı beytində qəsd etdiyi də budur:\nوَمِنَّا الَّذِي أَبْلَى صُدَىَّ بنَ مالِكٍ … وَنَفَّرَ طَيْراً عَنْ جُعَادَةَ وُقَّعَا (١)\n(Mənasından: Bizdən odur ki, Südaye ibn Maliki imtahana çəkdi… və Cuadənin üzərinə qonan quşları qaçırdı).\nDemək istəyir ki, [öldürdü (٢)] onun qatilini və bununla da məzarının üzərindəki هَامَة (haməh) quşunu qaçırdı.",
+ "az": "[هام] Hə, əlif və mim bəzi üzvlərdə ucalığa dəlalət edən səhih kökdür, sonra məcazi işlənir. الهَامَة (baş), cəmi هام və هَامات gəlir. Qövmün başçısı da bənzətmə mənasında هَامَة (hamə) adlanır. Quşlara gəldikdə, الهامَة həqiqətdə quş deyil, sadəcə ərəblərin dediyi kimi bir şeydir; deyərdilər ki, qisası alınmadan öldürülənin ruhu هامة (hamə quşu)na çevrilər və səs çıxarıb deyərdi: «Məni suvarın, məni suvarın!». Qisası alınanda isə uçub gedərdi. Cəririn bu sözündə qəsd etdiyi də budur: ومِنَّا الذى أبْلَى صُدَىَّ بنَ مالكٍ … ونَفَّرَ طيراً عن جُعَادة وُقَّعا (١) (Bizdən odur ki, Süday ibn Maliki məhv etdi… və Cuadənin üzərinə qonan quşları qaçırdı). Demək istəyir ki, [قَتَل (٢) (öldürdü)] onun qatilini və bununla da məzarının üzərindəki الهامة (hamə quşu)nu qaçırdı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هام] (həm-ə-m): Həmzə, əlif və mim bəzi üzvlərdə ucalığa dəlalət edən səhih kökdür, sonra məcazi işlənir. فَالهَامَة (əh-həməh): baş, cəmi هام (ham) və هَامات (hamat) gəlir. Qövmün * səddi * başçısı da bənzətmə mənasında هَامَة (haməh) adlanır. Quşlara gəldikdə, هَامَة (haməh) həqiqətdə quş deyil, sadəcə ərəblərin dediyi kimi bir şeydir; deyərdilər ki, qisası alınmadan öldürülənin ruhu هَامَة (haməh) olub qayıdar, nərə çəkib deyərdi: «Məni suvarın, məni suvarın!». Qisası alınanda isə uçub gedərdi. Cəririn aşağıdakı beytində qəsd etdiyi də budur:\nوَمِنَّا الَّذِي أَبْلَى صُدَىَّ بنَ مالِكٍ … وَنَفَّرَ طَيْراً عَنْ جُعَادَةَ وُقَّعَا (١)\n(Mənasından: Bizdən odur ki, Südaye ibn Maliki imtahana çəkdi… və Cuadənin üzərinə qonan quşları qaçırdı).\nDemək istəyir ki, [öldürdü (٢)] onun qatilini və bununla da məzarının üzərindəki هَامَة (haməh) quşunu qaçırdı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«الهاء» hərfi səhvən «Həmzə» kimi tərcümə edilib.",
+  "Mətndə AR-da olmayan uydurma «* səddi *» ifadəsi əlavə edilib.",
+  "«تَصِيرُ هامةً فتَزْقُو» ifadəsi «haməh olub qayıdar, nərə çəkib deyərdi» kimi yanlış tərcümə olunub.",
+  "Şeir beytindəki «أبْلَى» feli və beytin ərəbcə yazılışındakı hərəkələr AR-dan fərqlənir."
+ ],
+ "review_ts": "2026-11-28T16:59:52.113Z"
 }

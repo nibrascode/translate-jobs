@@ -11,7 +11,16 @@
   "page_to": 17
  },
  "ar": "الهاء والواو والجيم: كلمةٌ تدلُّ على تسرُّعٍ وتعسُّف.\nيقولون: الأهوج: الرَّجُل المتسرِّع. والهوجاء: النَّاقة السريعة، كأنَّ بها هَوَجا.\nوالهوجاء: الرِّيح التى تَقلَع البُيوت. وقال أبو بكر (٤): وقد تَهُبُّ فى وجهٍ واحد هبوباً متدارِكا. ويقولون: الهاجَةُ: الضِّفدِعة.",
- "az": "[هوج] الهاء والواو والجيم: كلمةٌ تدلُّ على تسرُّعٍ وتعسُّف. يقولون: الأهوج: الرَّجُل المتسرِّع. والهوجاء: النَّاقة السريعة، كأنَّ بها هَوَجا. والهوجاء: الرِّيح التى تَقلَع البُيوت. وقال أبو بكر (٤): وقد تَهُبُّ فى وجهٍ واحد هبوباً متدارِكا. ويقولون: الهاجَةُ: الضِّفدِعة. (Hə, vav və cim hərfləri: tələskənliyə və özbaşınalığa dəlalət edən kəlmə. Deyirlər: əhvəc - tələsik kişi. Hüvca - sürətli dəvə, sanki onda həvac var. Hüvca - evləri qoparan külək. Əbu Bəkr demişdir: o, bəzən bir istiqamətdə ardıcıl əsir. Deyirlər: hajə - qurbağa).",
+ "az": "[هوج]\nالهاء والواو والجيم: كلمةٌ تدلُّ على تسرُّعٍ وتعسُّف (Hə, vav və cim hərfləri: tələskənliyə və özbaşınalığa dəlalət edən kəlmədir).\nيقولون: الأهوج: الرَّجُل المتسرِّع (Deyirlər: əhvəc — tələskən kişidir). والهوجاء: النَّاقة السريعة، كأنَّ بها هَوَجا (Həvca — sürətli dişi dəvədir, sanki onda həvəc vardır).\nوالهوجاء: الرِّيح التى تَقلَع البُيوت (Həvca — evləri yerindən qoparan küləkdir). وقال أبو بكر (٤): وقد تَهُبُّ فى وجهٍ واحد هبوباً متدارِكا (Əbu Bəkr demişdir: o, bəzən bir istiqamətdə ardıcıl olaraq əsir). ويقولون: الهاجَةُ: الضِّفدِعة (Deyirlər: hacə — qurbağadır).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:47.136Z"
+ "ts": "2026-10-26T01:04:47.136Z",
+ "prev_az": "[هوج] الهاء والواو والجيم: كلمةٌ تدلُّ على تسرُّعٍ وتعسُّف. يقولون: الأهوج: الرَّجُل المتسرِّع. والهوجاء: النَّاقة السريعة، كأنَّ بها هَوَجا. والهوجاء: الرِّيح التى تَقلَع البُيوت. وقال أبو بكر (٤): وقد تَهُبُّ فى وجهٍ واحد هبوباً متدارِكا. ويقولون: الهاجَةُ: الضِّفدِعة. (Hə, vav və cim hərfləri: tələskənliyə və özbaşınalığa dəlalət edən kəlmə. Deyirlər: əhvəc - tələsik kişi. Hüvca - sürətli dəvə, sanki onda həvac var. Hüvca - evləri qoparan külək. Əbu Bəkr demişdir: o, bəzən bir istiqamətdə ardıcıl əsir. Deyirlər: hajə - qurbağa).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«الهوجاء» sözü səhvən «hüvca», «الهاجَةُ» sözü isə Azərbaycan latın əlifbasına uyğun olmayan «hajə» şəklində yazılmışdır."
+ ],
+ "review_ts": "2026-11-28T16:57:33.339Z"
 }

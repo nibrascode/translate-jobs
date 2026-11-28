@@ -11,7 +11,18 @@
   "page_to": 28
  },
  "ar": "الهاء والباء والتاء كلمةٌ تدلُّ على ضَربِ متتابع. وهُبِتَ الرَّجل يُهْبَتُ. وفلانٌ مهبوتٌ، أى لا عقلَ له، ثمَّ سمِّى الجبانُ الضَّعيف هَبيتاً، كأنه قد هُبِتَ. قال طَرَفة:\nفالهَبِيتُ لا فؤادَ له … والثبيتُ ثَبْتُهُ فَهَمُه (١)",
- "az": "[هبت] (hə-bə-tə): Hə, ba və ta ardıcıl vurmağa dəlalət edən kəlmədir. هُبِتَ الرَّجل يُهْبَتُ (hübita ər-racü lü yühbətu) – kişi əzilərək döyüldü. فلانٌ مهبوتٌ (fəlanün məhbutün) – yəni, ağlı yoxdur. Sonra zəif, qorxaq adam هَبِit (həbit) adlandırılmışdır, elə bil o döyülüb əzilmidi. Tərəfə demişdir:\nفَالهَبِيتُ لَا فُؤَادَ لَهُ … وَالثَّبِيتُ ثَبْتُهُ فَهَمُهُ (١)\n(Mənası: Qorxaq və zəifin qəlbi yoxdur, səbatlı isə öz yerində sabit və anlayışlıdır).",
+ "az": "[هبت] Hə, ba və ta ardıcıl vurmağa dəlalət edən kəlmədir. هُبِتَ الرَّجل يُهْبَتُ (kişi əzilərək döyüldü). فلانٌ مهبوتٌ (filankəs məhbutdur, yəni ağlı yoxdur). Sonra qorxaq, zəif adam هَبِيت (həbit) adlandırılmışdır, sanki o döyülüb əzilmişdir. Tərəfə demişdir: فالهَبِيتُ لا فؤادَ له … والثبيتُ ثَبْتُهُ فَهَمُه (١) (Qorxağın qəlbi yoxdur, səbatlının dayağı isə onun anlayışıdır).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هبت] (hə-bə-tə): Hə, ba və ta ardıcıl vurmağa dəlalət edən kəlmədir. هُبِتَ الرَّجل يُهْبَتُ (hübita ər-racü lü yühbətu) – kişi əzilərək döyüldü. فلانٌ مهبوتٌ (fəlanün məhbutün) – yəni, ağlı yoxdur. Sonra zəif, qorxaq adam هَبِit (həbit) adlandırılmışdır, elə bil o döyülüb əzilmidi. Tərəfə demişdir:\nفَالهَبِيتُ لَا فُؤَادَ لَهُ … وَالثَّبِيتُ ثَبْتُهُ فَهَمُهُ (١)\n(Mənası: Qorxaq və zəifin qəlbi yoxdur, səbatlı isə öz yerində sabit və anlayışlıdır).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«هَبِيت» sözü «هَبِit» şəklində qarışıq şriftlə yazılıb və «əzilmişdi» sözü «əzilmidi» kimi pozulub.",
+  "Şeir beytinin ərəbcə yazılışında AR-dan fərqli olaraq əlavə hərəkələr qoyulub.",
+  "Beytin ikinci misrası («والثبيتُ ثَبْتُهُ فَهَمُه») qeyri-dəqiq tərcümə edilib."
+ ],
+ "review_ts": "2026-11-28T16:59:52.113Z"
 }

@@ -11,7 +11,17 @@
   "page_to": 29
  },
  "ar": "الهاء والباء والشين: كلمةٌ واحدة. يقال هو يَتهَبَّش، أىْ بتكسَّب. والهُبَاشَة: الكَسْب. قال:\nلولا هُباشاتٌ من التَّهبِيش … لِصِبْيَةٍ كأفْرُخ العُشوشِ (٥)\nوهو يتهَبَّش لأهلِه.",
- "az": "[هبş] (hə-bə-şə): Hə, ba və şin: tək kəlmədir. Deyilir ki, o, يَتهَبَّş (yətəhəbbəş), yəni qazanc əldə etməyə çalışır. الهُبَاشَة (əl-hubaşəh): qazancdır. Şair demişdir:\nلولا هُباشاتٌ من التَّهبِيش … لِصِبْيَةٍ كأفْرُخ العُشوشِ (٥)\n(Mənası: Yuvadakı cücələr kimi balalar üçün qazancqırıntıları olmasaydı…). O, ailəsi üçün qazanc dalısındadır.",
+ "az": "[هبش] (hə-bə-şə): Hə, ba və şin: tək kəlmədir. Deyilir ki, o, يَتهَبَّش (yətəhəbbəş), yəni qazanc əldə etməyə çalışır. الهُبَاشَة (əl-hubaşə): qazancdır. Şair demişdir:\nلولا هُباشاتٌ من التَّهبِيش … لِصِبْيَةٍ كأفْرُخ العُشوشِ (٥)\n(Mənası: Yuvadakı cücələr kimi balalar üçün qazanc qırıntıları olmasaydı…).\nO, ailəsi üçün qazanc axtarışındadır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هبş] (hə-bə-şə): Hə, ba və şin: tək kəlmədir. Deyilir ki, o, يَتهَبَّş (yətəhəbbəş), yəni qazanc əldə etməyə çalışır. الهُبَاشَة (əl-hubaşəh): qazancdır. Şair demişdir:\nلولا هُباشاتٌ من التَّهبِيش … لِصِبْيَةٍ كأفْرُخ العُشوشِ (٥)\n(Mənası: Yuvadakı cücələr kimi balalar üçün qazancqırıntıları olmasaydı…). O, ailəsi üçün qazanc dalısındadır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«[هبş]» və «يَتهَبَّş» sözlərində ərəb hərfinin yerinə latın «ş» hərfi yazılıb.",
+  "«qazancqırıntıları» sözü bitişik yazılıb."
+ ],
+ "review_ts": "2026-11-28T17:00:25.077Z"
 }

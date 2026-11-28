@@ -11,7 +11,17 @@
   "page_to": 33
  },
  "ar": "الهاء والتاء والحرف المعتلّ. يقولون: المُهاتاةُ كالمعاطاة. يقال:\nهاتِ، أى أعْطِ، فتقول: ما أُهاتِيكَ، أى لا أُعْطِيك.\n***\nفإذا هُمِز تغير المعنى. تقول تَهَتَّأَ الثّوب: خَلُق، وهى هذه وحدها. قال أبو بكر:\nوهتأ الشّئَ يهتأ، إذا كَسَرَهُ وطْئاً برجله.",
- "az": "[هتى] (hə-tə-yə): Hə, ta və uzadılan hərf. Deyirlər ki, المُهاتاةُ (əl-muhatah) məəratah (qarşılıqlı vermək) kimidir. Deyilir: هاتِ (hati), yəni ver, sən də deyirsən: ما أُهاتِيكَ (ma uhatikə), yəni sənə vermirəm.\n***\nƏgər həmzələnsə, məna dəyişər. Deyirsən: تَهَتَّأَ الثّوب (təhəttə əs-suvbu): köhnəldi, təkcə bu mənadadır. Əbu Bəkr demişdir:\nوَهتأ الشّئَ يهتأ (vəhətə əş-şəyə yahtəu): ayağı ilə basaraq onu qırdı.",
+ "az": "[هتى] Hə, ta və illətli hərf. Deyirlər ki, المُهاتاةُ (əl-muhatah) المعاطاة (verilmə, qarşılıqlı vermək) kimidir. Deyilir: هاتِ (ver!), sən də deyirsən: ما أُهاتِيكَ (sənə vermirəm).\n***\nƏgər həmzələnsə, məna dəyişər. Deyirsən: تَهَتَّأَ الثَّوْبُ (paltar köhnəldi), təkcə bu mənadadır. Əbu Bəkr demişdir: هتأ الشيء يهتأ (bir şeyi ayağı ilə basaraq qırdı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:32.216Z"
+ "ts": "2026-10-26T01:05:32.216Z",
+ "prev_az": "[هتى] (hə-tə-yə): Hə, ta və uzadılan hərf. Deyirlər ki, المُهاتاةُ (əl-muhatah) məəratah (qarşılıqlı vermək) kimidir. Deyilir: هاتِ (hati), yəni ver, sən də deyirsən: ما أُهاتِيكَ (ma uhatikə), yəni sənə vermirəm.\n***\nƏgər həmzələnsə, məna dəyişər. Deyirsən: تَهَتَّأَ الثّوب (təhəttə əs-suvbu): köhnəldi, təkcə bu mənadadır. Əbu Bəkr demişdir:\nوَهتأ الشّئَ يهتأ (vəhətə əş-şəyə yahtəu): ayağı ilə basaraq onu qırdı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Mətndə tərcümə yerinə latın transkripsiyaları və ərəbcə mətningüzəran təkrarlanması yazılmışdır.",
+  "İllətli hərf «uzadılan hərf» kimi yanlış tərcümə edilmiş, «məəratah» kimi təhrif olunmuş ifadə işlədilmişdir."
+ ],
+ "review_ts": "2026-11-28T17:43:43.234Z"
 }
