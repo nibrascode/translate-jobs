@@ -11,7 +11,16 @@
   "page_to": 126
  },
  "ar": "الواو والغين والفاء ثلاثُ كلمات.\nالوَغْف: سُرعة العَدْو، ويقال هو الإيغاف، وأوْغَفَ يُوغِفُ.\nوالثانية الوغْف، يقال: ضَعفُ البَصَر.\nوالثالثة: الوَغْف: قطعةُ أَدَمٍ، يُشَدُّ على بَطن التَّيس لئلا يَنْزُوَ.",
- "az": "[وغف] الواو والغين والفاء: üç sözdür. الوَغْف (əl-vəğf): sürətli qaçış, həmçinin buna İğaf - إيغاف deyilir, أوْغَفَ يُوغِفُ (qaçdı, qaçır). İkincisi الوَغْف (əl-vəğf): görmə zəifliyi. Üçüncüsü: الوَغْف (əl-vəğf): təkənin dişi ilə cütləşməməsi üçün qarnına bağlanan dəri parçasından ibarət örtükdür.",
+ "az": "[وغف] الواو والغين والفاء: üç sözdür.\nالوَغْف: sürətli qaçış, buna الإيغاف da deyilir; أوْغَفَ يُوغِفُ (sürətlə qaçdı/sürətlə sürdü).\nİkincisi الوَغْف, deyilir: görmə zəifliyi.\nÜçüncüsü: الوَغْف: təkənin sıçramaması (cütləşməməsi) üçün qarnına bağlanan dəri parçasıdır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.842Z"
+ "ts": "2026-10-26T01:11:00.842Z",
+ "prev_az": "[وغف] الواو والغين والفاء: üç sözdür. الوَغْف (əl-vəğf): sürətli qaçış, həmçinin buna İğaf - إيغاف deyilir, أوْغَفَ يُوغِفُ (qaçdı, qaçır). İkincisi الوَغْف (əl-vəğf): görmə zəifliyi. Üçüncüsü: الوَغْف (əl-vəğf): təkənin dişi ilə cütləşməməsi üçün qarnına bağlanan dəri parçasından ibarət örtükdür.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«يقال» sözü ixtisar olunmuş və ərəbcə mətn sırası pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:59:42.891Z"
 }

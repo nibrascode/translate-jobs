@@ -11,7 +11,18 @@
   "page_to": 66
  },
  "ar": "الهاء والميم والشين: أصلٌ يدلُّ على سرعةِ عملٍ أو كلام.\nيقولون: الهَمِش (٤): السّريع العَمَلِ بأصابِعِه. وامرأةٌ هَمَشَى الحديثِ، إذا تسرَّعَتْ فيه. قال:\nأيَّام زينب لا خفيفٌ حِلْمُها … هَمَشَى الحديثِ ولا رَوَادٌ سَلْفَعُ\nوالهَمْش: حلبٌ بسَرعة. والهَمش: الصَّوتِ والجَلَبة.",
- "az": "«همش» (həməş): Hə, mim və şin hərfləri işdə və ya sözdə sürətə dəlalət edən bir əsldir. Deyirlər ki: الهَمِش (əl-həmiç) — barmaqları ilə işi sürətli görən kəsdir. وامرأةٌ هَمَشَى الحديثِ (həməşi-əl-hədis qadın) — söhbətdə tələsən qadındır. Şair demişdir: أيَّام زينب لا خفيفٌ حِلْمُها … هَمَشَى الحديثِ ولا رَوَادٌ سَلْفَعُ (Zeynəbin günləri; nə onun təmkinli ağlı yüngüldür, nə həmişə danışan həmişə danışandır, nə də həyasız vəzir). والهَمْش (əl-həmq) — sürətlə sağım etməkdir. والهَمش (əl-həmq) — səs və hay-küydür.",
+ "az": "[همش] Hə, mim və şin: işdə və ya sözdə sürətə dəlalət edən bir əsldir.\nDeyirlər ki: الهَمِش (əl-həmiş) (٤): barmaqları ilə işi sürətli görən kəsdir. وامرأةٌ هَمَشَى الحديثِ: danışığında tələsən qadındır. Şair demişdir:\nأيَّام زينب لا خفيفٌ حِلْمُها … هَمَشَى الحديثِ ولا رَوَادٌ سَلْفَعُ\n(O zamanlar ki Zeynəbin nə ağlı-təmkinliyi yüngül idi, nə danışığında tələsən idi, nə də o, çox gəzən, həyasız bir qadın idi).\nوالهَمْش (əl-həmş): sürətlə sağmaqdır. والهَمش (əl-həmş): səs və küy-haraydır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«همش» (həməş): Hə, mim və şin hərfləri işdə və ya sözdə sürətə dəlalət edən bir əsldir. Deyirlər ki: الهَمِش (əl-həmiç) — barmaqları ilə işi sürətli görən kəsdir. وامرأةٌ هَمَشَى الحديثِ (həməşi-əl-hədis qadın) — söhbətdə tələsən qadındır. Şair demişdir: أيَّام زينب لا خفيفٌ حِلْمُها … هَمَشَى الحديثِ ولا رَوَادٌ سَلْفَعُ (Zeynəbin günləri; nə onun təmkinli ağlı yüngüldür, nə həmişə danışan həmişə danışandır, nə də həyasız vəzir). والهَمْش (əl-həmq) — sürətlə sağım etməkdir. والهَمش (əl-həmq) — səs və hay-küydür.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الهَمِش» sözünün transkripsiyası «əl-həmiç» yazılmışdır.",
+  "Beytin tərcüməsi tamamilə təhrif edilmişdir («həmişə danışan», «vəzir» kimi uydurma sözlər işlədilmişdir).",
+  "«والهَمْش» sözü hər iki yerdə «əl-həmq» kimi yanlış yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:23:35.312Z"
 }

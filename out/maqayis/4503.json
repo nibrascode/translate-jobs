@@ -11,7 +11,17 @@
   "page_to": 96
  },
  "ar": "الواو والدال والعين: أصلٌ واحد يدلُّ على التَّرْك والتَّخْلِية.\nوَدَعَه: تركه، ومنه دَعْ. ويُنشد:\nليت شِعْرى عنْ خليلى ما الَّذِى … غالَهُ فى الحبِّ حَتَّى وَدعَهْ (١)\nومنه وَدَّعْتُه توديعاً. ومنه الدَّعَة: الخَفْض، كأنَّه أمرٌ يترك معه ما يُنْصِب.\nورجلٌ مُتَّدِعٌ: صاحب راحة، وقد نالَ الشّئَ وادِعاً مِنْ غير تكلُّف. والوَديع:\nالرّجُل الساكن. والمُوادَعَة: المصالحَة والمتاركة. [و] وَدَّعْتُ الثَّوبَ فى صِوانِهِ، والثَّوب مِيدَعٌ.",
- "az": "[ودع] (və-də-ə): Vov, dal və eyn hərfləri tərk və buraxmağa dəlalət edən tək bir əsasdır. وَدَعَه (vədə‘ahu) – onu tərk etdi, dَعْ (də‘) sözü də bundandır. Şeirdə oxunur: ليت شِعْرى عنْ خليلى ما الَّذِى … غالَهُ فى الحبِّ حَتَّى وَدعَهْ (١) (ləytə şi‘ri ‘an xalili məlləzi... ğələhu fil-ḥubbi ḥattə vədə‘ah) – Kaş biləydim dostum barədə məhəbbətdə onu nə məhv etdi ki, tərk etdi. وَدَّعْتُه توديعاً (vəddə‘tuhu təvdi‘an) də bundandır. الدَّعَة (əd-də‘əh) – rahatlıq, insanı yoran şeyin tərk olunduğu hal kimi. رجل مُتَّدِعٌ (raculun muttadi‘un) – rahatlıq sahibi, zəhmət çəkmədən vəadicən (وادِعاً) olaraq şeyə nail olmuşdur. الوَدِيع (əl-vədiu) – sakit adam. المُوادَعَة (əl-muvadə‘ah) – sülh bağlamaq və tərk etmək. [و] وَدَّعْتُ الثَّوبَ فى صِوانِهِ (vəddə‘tuş-səvbə fi ṣivānihi) – paltarı qutusuna qoydum, və səvbün midəun (والثَّوب مِيدَعٌ).",
+ "az": "[ودع]\n\nالواو والدال والعين (vav, dal və ayn): tərk etməyə və buraxıb boşlamağa dəlalət edən bir əsasdır.\n\nوَدَعَه (onu tərk etdi, buraxdı), دَعْ (burax, əl çək) sözü də bundandır. Şeirdə deyilir:\n\nليت شِعْرى عنْ خليلى ما الَّذِى … غالَهُ فى الحبِّ حَتَّى وَدعَهْ (١)\n\n(«Kaş biləydim dostum barədə: sevgidə onu nə məhv etdi ki, nəhayət onu tərk etdi?»).\n\nوَدَّعْتُه توديعاً (onunla vidalaşdım) ifadəsi də bundandır. الدَّعَة (rahatlıq, asudəlik) sözü də buradandır; sanki insanı yoran şeylərin tərk edildiyi bir haldır.\n\nرجلٌ مُتَّدِعٌ: rahatlıq sahibi olan adamdır; və o, bir şeyə heç bir zəhmət çəkmədən وادِعاً (rahatlıqla) nail olmuşdur. الوَديع: sakit adamdır. المُوادَعَة: barışmaq və bir-birini buraxmaq (qarşılıqlı döyüşü dayandırmaqdır). وَدَّعْتُ الثَّوبَ فى صِوانِهِ (paltarı qoruyucu qutusuna/sandığına qoydum), والثَّوب مِيدَعٌ (paltar isə qorunandır).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ودع] (və-də-ə): Vov, dal və eyn hərfləri tərk və buraxmağa dəlalət edən tək bir əsasdır. وَدَعَه (vədə‘ahu) – onu tərk etdi, dَعْ (də‘) sözü də bundandır. Şeirdə oxunur: ليت شِعْرى عنْ خليلى ما الَّذِى … غالَهُ فى الحبِّ حَتَّى وَدعَهْ (١) (ləytə şi‘ri ‘an xalili məlləzi... ğələhu fil-ḥubbi ḥattə vədə‘ah) – Kaş biləydim dostum barədə məhəbbətdə onu nə məhv etdi ki, tərk etdi. وَدَّعْتُه توديعاً (vəddə‘tuhu təvdi‘an) də bundandır. الدَّعَة (əd-də‘əh) – rahatlıq, insanı yoran şeyin tərk olunduğu hal kimi. رجل مُتَّدِعٌ (raculun muttadi‘un) – rahatlıq sahibi, zəhmət çəkmədən vəadicən (وادِعاً) olaraq şeyə nail olmuşdur. الوَدِيع (əl-vədiu) – sakit adam. المُوادَعَة (əl-muvadə‘ah) – sülh bağlamaq və tərk etmək. [و] وَدَّعْتُ الثَّوبَ فى صِوانِهِ (vəddə‘tuş-səvbə fi ṣivānihi) – paltarı qutusuna qoydum, və səvbün midəun (والثَّوب مِيدَعٌ).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«والثَّوب مِيدَعٌ» cümləsi tərcüməsiz qalıb.",
+  "Şeir beytinin tərcüməsində qüsur var və abzas bölgüsü qorunmayıb."
+ ],
+ "review_ts": "2026-11-29T01:44:24.256Z"
 }

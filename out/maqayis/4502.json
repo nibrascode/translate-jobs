@@ -11,7 +11,18 @@
   "page_to": 95
  },
  "ar": "الواو والدال والصاد. يقولون: ودَصَ إلىَّ بكلامٍ:\nألقاه ولم يتمَّه.",
- "az": "[ودص] (və-də-sə): Vov, dal və sad. Deyirlər: ودَصَ إلىَّ بكلامٍ (vədəqə iləyyə bi-kələmin) – onu atdı, lakin tamamlamadı.",
+ "az": "[ودص]\nالواو والدال والصاد (vav, dal və sad). Deyirlər: ودَصَ إلىَّ بكلامٍ: mənə söz atdı (dedi), lakin onu tamamlamadı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ودص] (və-də-sə): Vov, dal və sad. Deyirlər: ودَصَ إلىَّ بكلامٍ (vədəqə iləyyə bi-kələmin) – onu atdı, lakin tamamlamadı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adı qeyri-standart verilmişdir («vov»)",
+  "Transkripsiyada kobud səhv buraxılmışdır (sad əvəzinə qaf yazılaraq «vədəqə» qeyd edilmişdir)",
+  "Format və abzas pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:42:45.968Z"
 }

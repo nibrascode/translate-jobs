@@ -11,7 +11,18 @@
   "page_to": 19
  },
  "ar": "الهاء والواو والعين: كلمتان: الهَوْع: سُوء الحِرص.\nيقال رجلٌ هَاعٌ.\nوالكلمة الأخرى: الهُوَاع: القَئ. يقال: هَاعَ يَهُوع وتَهَوَّع. قال الخليل:\nلأُهَوِّعَنَّه ما أَكَل، أى لأستخرِجَنَّ من حَلْقِه ما أكَلَ",
- "az": "[هوع] الهاء والواو والعين: كلمتان: الهَوْع: سُوء الحِرص. يقال رجلٌ هَاعٌ. والكُلْمَة الأخرى: الهُوَاع: القَئ. يقال: هَاعَ يَهُوع وتَهَوَّع. قال الخليل: لأُهَوِّعَنَّه ما أَكَل، أى لأستخرِجَنَّ من حَلْقِه ما أكَلَ (Hə, vav və əyn hərfləri: iki kəlmədir: Həvc - pis tamahkarlıq. Həun kişi deyilir. Digər kəlmə: Hüvac - qusmaq. Deyilir: həbə, yahubu və təhəvvəə. Xəlil dedi: yediyini onun boğazından çıxaracağam, yəni yediyini boğazından xaric edəcəyəm).",
+ "az": "[هوع]\nHə, vav və ayn: iki kəlmədir: الهَوْع (həv): pis tamahkarlıq.\nرجلٌ هَاعٌ (tamahkar kişi) deyilir.\nDigər kəlmə: الهُوَاع (hüva): qusmaq. Deyilir: هَاعَ يَهُوع وتَهَوَّع (haə yəhuu və təhəvvəə). Xəlil demişdir:\nلأُهَوِّعَنَّه ما أَكَل (yediyini mütləq ona qusduracağam), yəni لأستخرِجَنَّ من حَلْقِه ما أكَلَ (yediyini onun boğazından çıxaracağam).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:47.136Z"
+ "ts": "2026-10-26T01:04:47.136Z",
+ "prev_az": "[هوع] الهاء والواو والعين: كلمتان: الهَوْع: سُوء الحِرص. يقال رجلٌ هَاعٌ. والكُلْمَة الأخرى: الهُوَاع: القَئ. يقال: هَاعَ يَهُوع وتَهَوَّع. قال الخليل: لأُهَوِّعَنَّه ما أَكَل، أى لأستخرِجَنَّ من حَلْقِه ما أكَلَ (Hə, vav və əyn hərfləri: iki kəlmədir: Həvc - pis tamahkarlıq. Həun kişi deyilir. Digər kəlmə: Hüvac - qusmaq. Deyilir: həbə, yahubu və təhəvvəə. Xəlil dedi: yediyini onun boğazından çıxaracağam, yəni yediyini boğazından xaric edəcəyəm).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddənin əvvəlində bütün ərəbcə mətn olduğu kimi verilib, tərcümə isə sonda mötərizəyə salınıb.",
+  "هَاعَ يَهُوع feli 'həbə, yahubu' kimi səhv transkripsiya edilib.",
+  "Baş sözlər və لأُهَوِّعَنَّه ما أَكَل ifadəsi ərəb qrafikası ilə verilməyib, abzas bölgüsü qorunmayıb."
+ ],
+ "review_ts": "2026-11-29T01:14:15.927Z"
 }

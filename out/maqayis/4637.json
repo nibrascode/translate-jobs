@@ -11,7 +11,17 @@
   "page_to": 139
  },
  "ar": "الواو والكاف والزاء بناءٌ صحيح؛ يقال وكَزَه: طعَنَه. ووكَزه:\nضَربه بجُمْع كفِّه (١). [و] وَكَزَه: دَفَعه.",
- "az": "[وكز] الواو والكاف والزاء بناءٌ صحيح؛ يقال وكَزَه: طعَنَه (vəva, kaf və zay səhih binadır; deyilir: vəkəzəhu: onu vurdu). ووكَزه: ضَربه بجُمْع كفِّه (١) (və vəkəzəhu: onu yumruğu ilə vurdu). [و] وَكَزَه: دَفَعه (və vəkəzəhu: onu itələdi).",
+ "az": "[وكز] Vav, kaf və za səhih bir kökdür; deyilir: وَكَزَهُ (onu sancdı). وَوَكَزَهُ (əlinin yumruğu ilə vurdu) (١). [وَ]وَكَزَهُ (onu itələdi).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:51.702Z"
+ "ts": "2026-10-26T01:11:51.702Z",
+ "prev_az": "[وكز] الواو والكاف والزاء بناءٌ صحيح؛ يقال وكَزَه: طعَنَه (vəva, kaf və zay səhih binadır; deyilir: vəkəzəhu: onu vurdu). ووكَزه: ضَربه بجُمْع كفِّه (١) (və vəkəzəhu: onu yumruğu ilə vurdu). [و] وَكَزَه: دَفَعه (və vəkəzəhu: onu itələdi).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«طعَنَه» sözü «onu vurdu» kimi yanlış tərcümə edilmişdir (doğrusu: sancdı).",
+  "Mətndə ərəb qrafikalı sözlər əvəzinə latın transliterasiyaları qarışıq şəkildə yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T02:02:16.079Z"
 }

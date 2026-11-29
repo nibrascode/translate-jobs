@@ -11,7 +11,17 @@
   "page_to": 105
  },
  "ar": "الواو والراء والخاء: كلمةٌ واحدة. يقال: وَرِخَ العجينُ وَرَخاً (٢): استرخَى. وأوْرَخْتُه أنا إيراخاً؛ والاسم الوَرِيخة. وأمَّا توريخ الكتاب وتأريخُه فما نحسبها (٣) عربية.",
- "az": "«ورخ» (vərx). الواو والراء والخاء: كلمةٌ واحدة (tək kəlmədir). يقال (deyilir): وَرِخَ العجينُ وَرَخاً (٢) (vərixəl-əcinü vərhən): استرخَى (yumşaldı, boşaldı). وأوْرَخْتُه أنا إيراخاً (və mən onu eyraxan övəxtüm); والاسم الوَرِيخة (və ad əl-vərixədir). وأمَّا توريخ الكتاب وتأريخُه (amma kitabın təvrixi və təarixinə gəldikdə) فما نحسبها (٣) عربية (biz onları ərəb hesab etmirik).",
+ "az": "[ورخ] Vav, ra və xa: tək bir kəlmədir. Deyilir: وَرِخَ العجينُ وَرَخاً (xəmir boşaldı, yumşaldı) (٢): استرخَى (boşaldı). وأوْرَخْتُه أنا إيراخاً (mən onu boşaltdım/yumşaltdım); isim forması isə الوَرِيخة (əl-vərixa – duru, boş xəmir) kəlməsidir. Kitabın توريخ və تأريخ edilməsinə (tarixlənməsinə) gəlincə, biz bunu ərəb mənşəli hesab etmirik (٣).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:09:51.521Z"
+ "ts": "2026-10-26T01:09:51.521Z",
+ "prev_az": "«ورخ» (vərx). الواو والراء والخاء: كلمةٌ واحدة (tək kəlmədir). يقال (deyilir): وَرِخَ العجينُ وَرَخاً (٢) (vərixəl-əcinü vərhən): استرخَى (yumşaldı, boşaldı). وأوْرَخْتُه أنا إيراخاً (və mən onu eyraxan övəxtüm); والاسم الوَرِيخة (və ad əl-vərixədir). وأمَّا توريخ الكتاب وتأريخُه (amma kitabın təvrixi və təarixinə gəldikdə) فما نحسبها (٣) عربية (biz onları ərəb hesab etmirik).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«eyraxan övəxtüm» şəklində təhrif olunmuş və mənası anlaşılmayan sözlər yazılmışdır («وأوْرَخْتُه أنا إيراخاً» tərcüməsiz qalmışdır).",
+  "«وَرَخاً» sözünün transkripsiyası «vərhən» kimi səhv yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:54:29.988Z"
 }

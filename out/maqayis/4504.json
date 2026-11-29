@@ -11,7 +11,16 @@
   "page_to": 96
  },
  "ar": "الواو والدال والفاء. يقولون: الوَدْفة (٢): الروضة الخضراء. ووَدَف الشّحمُ: ذابَ وسال.",
- "az": "[ودف] (və-də-fə): Vov, dal və fa. Deyirlər: الوَدْفة (٢) (əl-vədfəh) – yaşıl çəmən. ووَدَف الشّحمُ (vədəfəş-şahmu) – əriyib axdı.",
+ "az": "[ودف]\n\nالواو والدال والفاء (vav, dal və fa). Deyirlər: الوَدْفة (٢): yaşıl bağça/çəmənlikdir. ووَدَف الشّحمُ: piy əridi və axdı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ودف] (və-də-fə): Vov, dal və fa. Deyirlər: الوَدْفة (٢) (əl-vədfəh) – yaşıl çəmən. ووَدَف الشّحمُ (vədəfəş-şahmu) – əriyib axdı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«ووَدَف الشّحمُ» cümləsində «əş-şəhm» (piy) sözü tərcümədə buraxılıb."
+ ],
+ "review_ts": "2026-11-29T01:44:24.257Z"
 }

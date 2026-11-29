@@ -11,7 +11,17 @@
   "page_to": 148
  },
  "ar": "الواو والهاء والصاد: كلماتٌ متقاربة، وهى الوهص:\nشِدَّة الوطْءِ للشَّئ (٢) بالقَدَم. يقال: وَهَصَ يَهِصُ. ورجلٌ موهوصُ الخَلْق:\nتَداخَلَتْ عِظامُه. ووَهَصْتُ الشَّئَ: كسَرتُه.",
- "az": "[وهص] الواو والهاء والصاد (v-h-ص): yaxın mənalı sözlərdir, onlar da vəhsdir: bir şeyin üzərinə ayaqla şiddətlə basmaq (2). Deyilir: وَهَصَ يَهِصُ (basdı, basar). وَرجلٌ مَوْهُوصُ الخَلْق (Süm патоlqiyası bir-birinə keçmiş, bədən quruluşu qarışıq olan kişi). وَوَهَصْتُ الشَّئَ (Mən əşyanı sındırdım).",
+ "az": "[وهص] الواو والهاء والصاد (v-h-s): yaxın mənalı sözlərdir, onlar da vəhsdir: bir şeyin üzərinə ayaqla şiddətlə basmaq (٢). Deyilir: وَهَصَ يَهِصُ (basdı, basar). ورجلٌ موهوصُ الخَلْق (sümükləri bir-birinə keçmiş, bədən quruluşu sıxlaşmış kişi). ووَهَصْتُ الشَّئَ (mən əşyanı sındırdım).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.328Z"
+ "ts": "2026-10-26T01:12:40.328Z",
+ "prev_az": "[وهص] الواو والهاء والصاد (v-h-ص): yaxın mənalı sözlərdir, onlar da vəhsdir: bir şeyin üzərinə ayaqla şiddətlə basmaq (2). Deyilir: وَهَصَ يَهِصُ (basdı, basar). وَرجلٌ مَوْهُوصُ الخَلْق (Süm патоlqiyası bir-birinə keçmiş, bədən quruluşu qarışıq olan kişi). وَوَهَصْتُ الشَّئَ (Mən əşyanı sındırdım).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Tərcümə mətni pozulmuşdur («патоlqiyası» kimi kiril/düzgün olmayan simvollar var).",
+  "Mötərizədə hərf transkripsiyası yerinə ərəb hərfinin özü («ص») yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T02:03:20.772Z"
 }

@@ -13,5 +13,10 @@
  "ar": "الواو والطاء والشين]: كلمتانِ إن صَحَّتا. يقولون:\nضربُوه فما وَطشَ إليهم (١)، أى لم يدفع عن نَفْسه.\nوالأخرى: وَطِّشْ لى شيئاً أذْكُره، معناه افْتَحْ.",
  "az": "[وطش] الواو والطاء والشين: əgər səhihdirsə, iki sözdür. Deyirlər: ضربُوه فما وَطشَ إليهم (Ona vurdular, lakin o, özünü müdafiə etmədi) (١), yəni özünü qoruya bilmədi. Digəri: وَطِّشْ لى شيئاً أذْكُره (Mənə bir şey aç ki, onu xatırlayım), mənası aç deməkdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.841Z"
+ "ts": "2026-10-26T01:11:00.841Z",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:58:40.028Z"
 }

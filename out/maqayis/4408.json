@@ -11,7 +11,17 @@
   "page_to": 63
  },
  "ar": "الهاء والميم والنون ليس بشئ. فأمّا المُهيمِن، وهو الشاهد فليس من هذا، إنَّما هو من باب أمن (٥)، والهاء مبدلة من همزة.",
- "az": "«همن» (həmən): Hə, mim və nun hərfləri heç bir şey deyildir. المُهيمِن (əl-muheymin) sözünə gəldikdə, o da şahid deməkdir, bu kökdən deyil, əksinə, أمن (əminə) بابından (bölməsindən) gəlir (٥), hə hərfi isə həmzənin əvəzinə gətirilmişdir.",
+ "az": "[همن] (hə-mə-nə): Hə, mim və nun hərfləri heç bir şey deyildir. «المُهيمِن» (əl-muheymin) sözünə gəldikdə, o da şahid deməkdir; bu kökdən deyil, əksinə, «أمن» (əminə) babından gəlir (٥), hə hərfi isə həmzədən əvəzlənmişdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.298Z"
+ "ts": "2026-10-26T01:07:26.298Z",
+ "prev_az": "«همن» (həmən): Hə, mim və nun hərfləri heç bir şey deyildir. المُهيمِن (əl-muheymin) sözünə gəldikdə, o da şahid deməkdir, bu kökdən deyil, əksinə, أمن (əminə) بابından (bölməsindən) gəlir (٥), hə hərfi isə həmzənin əvəzinə gətirilmişdir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [همن] formatında deyil, «همن» şəklində verilmişdir.",
+  "Mətndə «babından» sözü ərəb qrafikası ilə «بابından» şəklində qarışdırılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:21:21.690Z"
 }

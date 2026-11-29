@@ -11,7 +11,16 @@
   "page_to": 149
  },
  "ar": "الواو والهاء والقاف: كلمتان. إحداهما الوَهَق، وأظنُّه فارسيًّا معرَّباً.\nوالأخرى عربيّة صحيحة، وهى المُوَاهَقة: مَدُّ الأعناقِ فى السَّير. ويقال:\nتَوَاهَقَت الرِّكاب. أمّا قولهم تَوَهَّقَ الحَصَى، إذا اشتدَّ حَرُّه، فهو من باب الإبدال، إنَّما هو تَوهَّج. وأنشد:\n* حتَّى إذا حَامِى الحَصَى تَوهَّقا (١) *",
- "az": "[وهق] الواو والهاء والقاف (v-h-q): iki sözdür. Biri الوَهَق (əl-vəhəq) — ipdir, zənnimcə fars dilindən ərəbiləşdirilmişdir. Digəri isə səhih ərəb sözüdür, o da المُوَاهَقة (əl-muvəhəqə): gedişdə boyunları uzatmaqdır. Deyilir: تَوَاهَقَت الرِّكاب (Dəvə dəstələri boyunlarını uzatdılar). Amma onların تَوَهَّقَ الحَصَى (çınqıl daşları qızdı) sözünə gəldikdə, bu, hərflərin əvəzlənməsi qapısındandır, əslində isə تَوهَّج (təvəhhəcə — alovlandı) olmalıdır. Şair şeir söyləmişdir: * حتَّى إذا حَامِى الحَصَى تَوهَّقا (1) * (Hətta çınqılların qızmarı od saçanadək).",
+ "az": "[وهق] الواو والهاء والقاف (v-h-q): iki sözdür. Biri الوَهَق (əl-vəhəq) — ipdir, zənnimcə fars dilindən ərəbiləşdirilmişdir. Digəri isə səhih ərəb sözüdür, o da المُوَاهَقة (əl-muvəhəqə): gedişdə boyunları uzatmaqdır. Deyilir: تَوَاهَقَت الرِّكاب (minik dəvələri gedişdə boyunlarını uzatdılar). Amma onların تَوهَّقَ الحَصَى (çınqıl daşlarının hərarəti şiddətləndi) sözünə gəldikdə, bu, hərflərin əvəzlənməsi babındandır, əslində isə تَوهَّجَ (təvəhhəcə — alovlandı) sözüdür. Şair şeirində demişdir:\n* حتَّى إذا حَامِى الحَصَى تَوهَّقا (١) *\n(Hətta çınqıl daşlarının qızmarı şiddətlənənədək).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.328Z"
+ "ts": "2026-10-26T01:12:40.328Z",
+ "prev_az": "[وهق] الواو والهاء والقاف (v-h-q): iki sözdür. Biri الوَهَق (əl-vəhəq) — ipdir, zənnimcə fars dilindən ərəbiləşdirilmişdir. Digəri isə səhih ərəb sözüdür, o da المُوَاهَقة (əl-muvəhəqə): gedişdə boyunları uzatmaqdır. Deyilir: تَوَاهَقَت الرِّكاب (Dəvə dəstələri boyunlarını uzatdılar). Amma onların تَوَهَّقَ الحَصَى (çınqıl daşları qızdı) sözünə gəldikdə, bu, hərflərin əvəzlənməsi qapısındandır, əslində isə تَوهَّج (təvəhhəcə — alovlandı) olmalıdır. Şair şeir söyləmişdir: * حتَّى إذا حَامِى الحَصَى تَوهَّقا (1) * (Hətta çınqılların qızmarı od saçanadək).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Ərəbcə mətni bütövlüklə tərcümə olunmamış, cümlə ərəb qrafikası ilə saxlanılmışdır."
+ ],
+ "review_ts": "2026-11-29T02:03:20.773Z"
 }

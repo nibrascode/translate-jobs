@@ -11,7 +11,16 @@
   "page_to": 147
  },
  "ar": "الواو والهاء والدال: كلمةٌ واحدة، وهى الوَهْدة: المكان المطمئِنّ، والجمع وِهاد.",
- "az": "[وهd] الواو والهاء والدال (v-h-d): tək bir sözdür, o da الوَهْدَة (əl-vəhdə): alçaq, basıq yer; cəmi وِهاد (vihad).",
+ "az": "[وهد] الواو والهاء والدال (v-h-d): tək bir sözdür, o da الوَهْدَة (əl-vəhdə): alçaq, çuxur yer; cəmi وِهاد (vihad).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.328Z"
+ "ts": "2026-10-26T01:12:40.328Z",
+ "prev_az": "[وهd] الواو والهاء والدال (v-h-d): tək bir sözdür, o da الوَهْدَة (əl-vəhdə): alçaq, basıq yer; cəmi وِهاد (vihad).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Kök başlığında ərəb hərfi əvəzinə latın d hərfi («[وهd]») yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T02:03:20.771Z"
 }

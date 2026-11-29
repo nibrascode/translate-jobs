@@ -11,7 +11,18 @@
   "page_to": 19
  },
  "ar": "الهاء والواو والسين: كلمةٌ تدلُّ على طَوَفَانٍ ومَجئٍ وذَهاب فى مثلِ الحَيرة. فالهَوْس: الطَّوَفَانُ؛ وكلُّ طلبٍ فى جُرأة هَوْس ويقال أسَدٌ هَوَّاس. وباتَت [الإبلُ (٣)] اللَّيلَ تَهُوس: تَسرِى.\nومن المحمول على هذا الهَوْس: شِدّة الأكل. يقال: أكُولٌ (٤) هَوَّاس.\nومن الباب ناقَةٌ هَوِسَةٌ: ضعيفة، وهى إذا كانت كذا حارت. ومنه قولهم به هَوَسٌ.",
- "az": "[هوس] الهاء والواو والسين: كلمةٌ تدلُّ على طَوَفَانٍ ومَجئٍ وذَهاب فى مثلِ الحَيرة. فالهَوْس: الطَّوَفَانُ؛ وكلُّ طلبٍ فى جُرأة هَوْس ويقال أسَدٌ هَوَّاس. وباتَت [الإبلُ (٣)] اللَّيلَ تَهُوس: تَسرِى. ومن المحمول على هذا الهَوْس: شِدّة الأكل. يقال: أكُولٌ (٤) هَوَّاس. ومن الباب ناقَةٌ هَوِسَةٌ: ضعيفة، وهى إذا كانت كذا حارت. ومنه قولهم به هَوَسٌ. (Hə, vav və sin hərfləri: heyrət kimi təvaf etməyə, gəlib-getməyə dəlalət edən kəlmə. Həvs - təvaf etməkdir; cəsarətdə olan hər bir tələb həvsdir, həvvas aslan deyilir. Dəvələr gecə boyu həvs etdi: səfər etdi. Bu həvsə daşınanlardandır: yeməyin şiddəti. Deyilir: akul həvvas. Babdandır: həvisə dəvə - zəif dəvə, o belə olanda çaşqınlıq içində olur. Ondandır ki, onda həvəs var deyirlər).",
+ "az": "[هوس]\nHə, vav və sin: heyrət kimi dolaşmağa, gəlib-getməyə dəlalət edən kəlmədir. الهَوْس (həvs): dolaşmaqdır; cəsarətlə olan hər bir tələb هَوْس (həvs) adlanır və أسَدٌ هَوَّاس (həvvas aslan) deyilir. وباتَت [الإبلُ (٣)] اللَّيلَ تَهُوس (dəvələr gecə boyu həvs etdi): gecə yol getdi.\nBuna həml olunan mənalardandır الهَوْس (həvs): yeməyin şiddəti. Deyilir: أكُولٌ (٤) هَوَّاس (çox yeyən, qarınqulu).\nBabdandır: ناقَةٌ هَوِسَةٌ (həvisə dişi dəvə): zəif dəvə, o belə olanda çaşqınlıq içində olur. Ondandır ki, به هَوَسٌ (onda həvəs var) deyirlər.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:47.136Z"
+ "ts": "2026-10-26T01:04:47.136Z",
+ "prev_az": "[هوس] الهاء والواو والسين: كلمةٌ تدلُّ على طَوَفَانٍ ومَجئٍ وذَهاب فى مثلِ الحَيرة. فالهَوْس: الطَّوَفَانُ؛ وكلُّ طلبٍ فى جُرأة هَوْس ويقال أسَدٌ هَوَّاس. وباتَت [الإبلُ (٣)] اللَّيلَ تَهُوس: تَسرِى. ومن المحمول على هذا الهَوْس: شِدّة الأكل. يقال: أكُولٌ (٤) هَوَّاس. ومن الباب ناقَةٌ هَوِسَةٌ: ضعيفة، وهى إذا كانت كذا حارت. ومنه قولهم به هَوَسٌ. (Hə, vav və sin hərfləri: heyrət kimi təvaf etməyə, gəlib-getməyə dəlalət edən kəlmə. Həvs - təvaf etməkdir; cəsarətdə olan hər bir tələb həvsdir, həvvas aslan deyilir. Dəvələr gecə boyu həvs etdi: səfər etdi. Bu həvsə daşınanlardandır: yeməyin şiddəti. Deyilir: akul həvvas. Babdandır: həvisə dəvə - zəif dəvə, o belə olanda çaşqınlıq içində olur. Ondandır ki, onda həvəs var deyirlər).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddənin əvvəlində bütün ərəbcə mətn olduğu kimi verilib, tərcümə isə sonda mötərizəyə salınıb.",
+  "Haşiyə rəqəmləri (٣), (٤) və abzas bölgüsü qorunmayıb, baş sözlər ərəb qrafikası ilə verilməyib.",
+  "طَوَفَانٍ (dolaşmaq) 'təvaf etmək', تَسرِى (gecə yol getmək) isə 'səfər etmək' kimi qeyri-dəqiq tərcümə edilib."
+ ],
+ "review_ts": "2026-11-29T01:14:15.926Z"
 }

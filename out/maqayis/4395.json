@@ -13,5 +13,10 @@
  "ar": "الهاء والكاف واللام يدلُّ على إشرافٍ وعُلُوٍّ. منه الهَيْكَل:\nالفَرَسُ الطَّويل. قال:\nوقد أغدُو بِطرفٍ هَي … كَلٍ ذى مَيْعَة سَكْبِ (٢)",
  "az": "[هكل] (hə-kə-lə): Hə, kaf və lam hərfləri ucalığa və yüksəkdə olmağa dəlalət edir. Bunlardan biri «الهَيْكَل» (əl-həykəl) — uzun atdır. Şair demişdir: وقد أغدُو بِطرفٍ هَي … كَلٍ ذى مَيْعَة سَكْبِ (Mən tez-tez hünərli, uzun, qızğın və sürətli çapılan atla səhərə çıxıram).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:18:58.973Z"
 }

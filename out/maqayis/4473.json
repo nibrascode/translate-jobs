@@ -11,7 +11,18 @@
   "page_to": 86
  },
  "ar": "الواو والثاء والباء يدلُّ فى لُغة العرب على الظَّفْر، إلاَّ فى لغاتٍ من لُغات حِمْير فإنَّه بخلاف هذا. ووَثَب من مكانه: طَفَر. وفى لغةِ حمير يقولون لمن قَعَدَ: قد وَثَب. وإذا أَمَروا بالقُعُودِ فالواثِبُ. ويقولون للملِك إذا قَعَدَ ولم يَغْزُ: المَوْثَبان (١). ويقولون: وَثَّبَه وِسادةً: ألقاها له ليَقعُدَ عليها.",
- "az": "[وثب] (və-sa-ba) ərəb dilində sıçramağa dəlalət edir, lakin Həmmir dilindən başqa dillərdə bu fərqlidir. «وَثَب من مكانه» (yerindən sıçradı) — tullandı. Həmmir dilində isə oturana «قد وَثَب» (oturdu) deyirlər. Əgər oturmağı əmr etsələr, «الواثِبُ» (oturmuş şəxs) deyərlər. Oturduğu və qazavat etmədiyi zaman hökmdara «المَوْثَبان» (məvsəban) (١) deyirlər. Deyirlər: «وَثَّبَه وِسادةً» (ona yastıq atdı ki, üzərində otursun) — oturması üçün ona yastıq atdı.",
+ "az": "[وثب] الواو والثاء والباء (vav, sa və ba) ərəb dilində sıçrayıb tullanmağa dəlalət edir; yalnız Himyər ləhcələrinin bəzilərində bu, fərqlidir. «وَثَب من مكانه» (yerindən sıçradı): طَفَر (tullandı, hoppandı). Himyər dilində isə oturana «قد وَثَب» (oturdu) deyirlər. Əgər oturmağı əmr etsələr: «الواثِبُ» (otur!) deyərlər. Oturduğu və döyüşə çıxmadığı zaman hökmdara «المَوْثَبان» (əl-Məvsəbən) (١) deyirlər. Deyirlər: «وَثَّبَه وِسادةً»: üzərində oturması üçün ona yastıq atdı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وثب] (və-sa-ba) ərəb dilində sıçramağa dəlalət edir, lakin Həmmir dilindən başqa dillərdə bu fərqlidir. «وَثَب من مكانه» (yerindən sıçradı) — tullandı. Həmmir dilində isə oturana «قد وَثَب» (oturdu) deyirlər. Əgər oturmağı əmr etsələr, «الواثِبُ» (oturmuş şəxs) deyərlər. Oturduğu və qazavat etmədiyi zaman hökmdara «المَوْثَبان» (məvsəban) (١) deyirlər. Deyirlər: «وَثَّبَه وِسادةً» (ona yastıq atdı ki, üzərində otursun) — oturması üçün ona yastıq atdı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«Həmmir» təhrif olunub («Himyər» olmalıdır).",
+  "«Həmmir dilindən başqa dillərdə bu fərqlidir» cümləsi ərəbcə mətnin («إلا فى لغات من لغات حمير فإنّه بخلاف هذا») əksinə tərcümə edilib; əksinə, yalnız Himyər ləhcələrinin bəzilərində bu məna fərqlidir.",
+  "«الواثب» əmr forması olduğu halda «oturmuş şəxs» kimi tərcümə olunub."
+ ],
+ "review_ts": "2026-11-29T01:39:09.706Z"
 }

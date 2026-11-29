@@ -11,7 +11,17 @@
   "page_to": 133
  },
  "ar": "الواو والقاف والطاء: كلمةٌ تدلُّ على وَقْعِ شئٍ بشئٍ.\nووَقَط الدِّيكُ الدّجاجَةَ: سَفِدَها. ويقال: أصابَتْنا سماءٌ فوَقَطَت الأرضَ، كأنها وقَعَتْ بها، وذلك المكان الذى يَسْتَنْقِع فيه الماءُ وَقْطٌ، ووَقيط.",
- "az": "[وقط] الواو والقاف والطاء: كلمةٌ تدلُّ على وَقْعِ شئٍ بشئٍ (bir şeyin digər bir şeyin üzərinə düşməsinə dəlalət edən kəlmə). ووَقَط الدِّيكُ الدّجاجَةَ: سَفِدَها (xoruz tənəkəni cütləşdirdi). ويقال: أصابَتْنا سماءٌ فوَقَطَت الأرضَ (deyilir ki, bizə göydən yağış yağdı və yeri döydü), كأنها وقَعَتْ بها (elə bil ki, onun üzərinə düşdü), وذلك المكان الذى يَسْتَنْقِع فيه الماءُ وَقْطٌ (və suyun gölməçə kimi yığıldığı o yer vəqtun), ووَقيط (və vəqitdir).",
+ "az": "[وقط] (vəqət) — الواو والقاف والطاء: كلمةٌ تدلُّ على وَقْعِ شئٍ بشئٍ (vav, qaf və ta: bir şeyin digər bir şeyin üzərinə düşməsinə dəlalət edən kəlmədir). ووَقَط الدِّيكُ الدّجاجَةَ: سَفِدَها (xoruz toyuqla cütləşdi). ويقال: أصابَتْنا سماءٌ فوَقَطَت الأرضَ (Deyilir: bizə göydən yağış yağdı və yeri döydü), كأنها وقَعَتْ بها (sanki onun üzərinə düşdü), وذلك المكان الذى يَسْتَنْقِع فيه الماءُ وَقْطٌ، ووَقيط (suyun gölməçə kimi yığıldığı o yer vəqt və vəqit adlanır).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:51.702Z"
+ "ts": "2026-10-26T01:11:51.702Z",
+ "prev_az": "[وقط] الواو والقاف والطاء: كلمةٌ تدلُّ على وَقْعِ شئٍ بشئٍ (bir şeyin digər bir şeyin üzərinə düşməsinə dəlalət edən kəlmə). ووَقَط الدِّيكُ الدّجاجَةَ: سَفِدَها (xoruz tənəkəni cütləşdirdi). ويقال: أصابَتْنا سماءٌ فوَقَطَت الأرضَ (deyilir ki, bizə göydən yağış yağdı və yeri döydü), كأنها وقَعَتْ بها (elə bil ki, onun üzərinə düşdü), وذلك المكان الذى يَسْتَنْقِع فيه الماءُ وَقْطٌ (və suyun gölməçə kimi yığıldığı o yer vəqtun), ووَقيط (və vəqitdir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الدَّجاجَةَ» (toyuq) sözü yanlış olaraq «tənəkə» kimi tərcümə edilib.",
+  "Baş sözün formatı qaydaya uyğun daxil edilməyib."
+ ],
+ "review_ts": "2026-11-29T02:01:25.962Z"
 }

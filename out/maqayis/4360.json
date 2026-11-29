@@ -11,7 +11,18 @@
   "page_to": 48
  },
  "ar": "الهاء والراء والميم كلمتان: إحداهما الهَرَم: كِبَر السّنّ. ويقال:\nالهَرِمَة: اللّبُؤَة (٥). وابن هِرْمَةَ: آخِرُ ولَدِ الرّجل. والأخرى الهُرْمانُ: العَقْل.",
- "az": "«هرم» — الهاء والراء والميم (hə, ra və mim) iki kəlmədir: Biri الهَرَم (həram) — qocalıq. Deyilir: الهَرِمَة (hərimə) — dişi şir. İbn Hirmə isə adamın sonbeşiyidir. Digəri isə الهُرْمانُ (hurman) — ağıldır.",
+ "az": "[هرم] Hə, ra və mim iki kəlmədir: biri الهَرَم (hərəm) — qocalıq. Deyilir:\nالهَرِمَة (hərimə) — اللّبُؤَة (٥) (dişi şir). ابن هِرْمَةَ (İbn Hirmə) isə adamın sonbeşiyidir. Digəri isə الهُرْمانُ (hurman) — ağıldır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:39.865Z"
+ "ts": "2026-10-26T01:06:39.865Z",
+ "prev_az": "«هرم» — الهاء والراء والميم (hə, ra və mim) iki kəlmədir: Biri الهَرَم (həram) — qocalıq. Deyilir: الهَرِمَة (hərimə) — dişi şir. İbn Hirmə isə adamın sonbeşiyidir. Digəri isə الهُرْمانُ (hurman) — ağıldır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə «[هرم]» formatında başlamalıdır.",
+  "«الهَرَم» sözü «həram» kimi səhv oxunub, «ابن هِرْمَةَ» ifadəsinin ərəb qrafikası buraxılıb.",
+  "«(٥)» haşiyə rəqəmi buraxılıb."
+ ],
+ "review_ts": "2026-11-29T01:17:02.427Z"
 }

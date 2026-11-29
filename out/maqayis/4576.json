@@ -11,7 +11,16 @@
   "page_to": 120
  },
  "ar": "الواو والطاء والنون: كلمةُ صحيحة. فالوَطَن: مَحَلُّ الإنسان.\nوأوطان الغَنَم: مَرَابضها (٣). وأَوْطَنْتُ الأرضَ: اتَّخَذتُها وَطَناً. والمِيطانُ: الغابة (٤).",
- "az": "[وطن] (Vətən): الواو والطاء والنون (vav, tə və nun): səhih bir kəlmədir. Vətən — insanın yaşadığı yerdir. Qoyunların vətənləri (أوطان الغَنَم) — onların yatacaq yerləridir. أَوْطَنْتُ الأرضَ (övtəntul-ərdə): onu vətən etdim. Mitan (المِيطانُ) — meşə.",
+ "az": "[وطن]\nالواو والطاء والنون (vav, ta və nun): səhih bir kəlmədir. فالوَطَن (vətən) — insanın məskunlaşdığı yerdir.\nوأوطان الغَنَم: qoyunların yatacaq yerləridir (٣). وأَوْطَنْتُ الأرضَ: o torpağı vətən tutdum. والمِيطانُ: meşəlik, qamışlıq (٤).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:41.230Z"
+ "ts": "2026-10-26T01:10:41.230Z",
+ "prev_az": "[وطن] (Vətən): الواو والطاء والنون (vav, tə və nun): səhih bir kəlmədir. Vətən — insanın yaşadığı yerdir. Qoyunların vətənləri (أوطان الغَنَم) — onların yatacaq yerləridir. أَوْطَنْتُ الأرضَ (övtəntul-ərdə): onu vətən etdim. Mitan (المِيطانُ) — meşə.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "(٣) və (٤) haşiyə nömrələri buraxılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:59:24.902Z"
 }

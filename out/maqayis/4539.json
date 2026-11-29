@@ -11,7 +11,18 @@
   "page_to": 109
  },
  "ar": "الواو والسين والعين: كلمةٌ تدلُّ على خلافِ الضِّيق والعُسْر.\nيقال وَسُعَ الشَّئُ واتَّسَعَ. والوُسْع: الغِنَى. واللّه الواسعُ أى الغنىّ. والوُسْع:\nالجِدَةُ والطّاقة. وهو يُنفِق على قدر وُسْعِه. وقال تعالى فى السَّعة: ﴿لِيُنْفِقْ ذُو سَعَةٍ مِنْ سَعَتِهِ﴾. وأوْسَعَ الرّجُل: كان ذا سَعَة. والفَرسُ الذَّريعُ الخَطْو:\nوَسَاعٌ.",
- "az": "«وسع» الواو والسين والعين (vav, sin və eyn): dar və çətin olmamağa (genişliyə) dəlalət edən kəlmədir. Deyilir: وَسُعَ الشَّئُ واتَّسَعَ (vəsüə əş-şəyü vəttəsəcə - şey genişləndi). الوُسْع (əl-vüsn) - sərvət, var-dövlət. Allah isə الواسع (əl-vasi) - yəni varlıdır. الوُسْع (əl-vüsn) - imkan və taqətdir. O, öz imkanına görə xərcləyir. Genişlik barəsində Uca Allah buyurmuşdur: mənaca tərcümə: ﴿لِيُنْفِقْ ذُو سَعَةٍ مِنْ سَعَتِهِ﴾ (Qoy imkanı olan öz imkanından xərcləsin). Və asudə olan kimsə üçün أوْسَعَ الرّجُلُ (əvsə’ə ər-racüle) - gen-bolluqda oldu, deyilər. Addımları sürətli olan at isə وَسَاعٌ (vəsəun) adlanır.",
+ "az": "[وسع]\nالواو والسين والعين (vav, sin və ayn): darlığın və çətinliyin əksinə dəlalət edən bir kəlmədir.\nDeyilir: وَسُعَ الشَّئُ واتَّسَعَ (şey genişləndi). والوُسْع: zənginlik, genişlikdir. Allah təala da الواسع-dir, yəni lütfü və ehsanı geniş olandır, zəngindir. والوُسْع həmçinin imkan və taqətdir: və o, öz imkanı daxilində xərcləyir. Genişlik barəsində Uca Allah buyurmuşdur: ﴿لِيُنْفِقْ ذُو سَعَةٍ مِنْ سَعَتِهِ﴾ (mənaca tərcümə: «İmkanı olan öz imkanına görə xərcləsin»). Geniş imkana sahib olduqda أوْسَعَ الرّجُل deyilir. Addımları geniş və sürətli olan ata isə وَسَاعٌ deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:16.608Z"
+ "ts": "2026-10-26T01:10:16.608Z",
+ "prev_az": "«وسع» الواو والسين والعين (vav, sin və eyn): dar və çətin olmamağa (genişliyə) dəlalət edən kəlmədir. Deyilir: وَسُعَ الشَّئُ واتَّسَعَ (vəsüə əş-şəyü vəttəsəcə - şey genişləndi). الوُسْع (əl-vüsn) - sərvət, var-dövlət. Allah isə الواسع (əl-vasi) - yəni varlıdır. الوُسْع (əl-vüsn) - imkan və taqətdir. O, öz imkanına görə xərcləyir. Genişlik barəsində Uca Allah buyurmuşdur: mənaca tərcümə: ﴿لِيُنْفِقْ ذُو سَعَةٍ مِنْ سَعَتِهِ﴾ (Qoy imkanı olan öz imkanından xərcləsin). Və asudə olan kimsə üçün أوْسَعَ الرّجُلُ (əvsə’ə ər-racüle) - gen-bolluqda oldu, deyilər. Addımları sürətli olan at isə وَسَاعٌ (vəsəun) adlanır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Transliterasiyalarda kobud səhvlər var («əl-vüsn», «vəttəsəcə»).",
+  "Allahın «الواسع» adı səhv tərcümə edilib.",
+  "Quran ayəsi qaydaya uyğun formatlanmayıb."
+ ],
+ "review_ts": "2026-11-29T01:54:22.753Z"
 }

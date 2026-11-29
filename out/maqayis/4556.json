@@ -11,7 +11,16 @@
   "page_to": 114
  },
  "ar": "الواو والشين والباء: كلمة. يقال: أوباشٌ من النَّاس وأوشَاب (٢).",
- "az": "«وشب» الواو والشين والباء (vav, şin və ba): bir kəlmədir. Deyilir: أوباشٌ من النَّاس və أوشَابٌ (əvbāşun min ən-nāsi və əvşābun) - insanların alçaq təbəqəsi, sürüntüsü.",
+ "az": "[وشب]\nالواو والشين والباء (vav, şin və ba): bir kəlmədir. Deyilir: أوباشٌ من النَّاس وأوشَاب (٢) (insanların qarışıq kütləsi, müxtəlif yerlərdən yığılmış qaragüruhu).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:16.608Z"
+ "ts": "2026-10-26T01:10:16.608Z",
+ "prev_az": "«وشب» الواو والشين والباء (vav, şin və ba): bir kəlmədir. Deyilir: أوباشٌ من النَّاس və أوشَابٌ (əvbāşun min ən-nāsi və əvşābun) - insanların alçaq təbəqəsi, sürüntüsü.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "أوشاب sözünün mənası qarışıq kütlə, müxtəlif yerlərdən yığılmış qarışıq insan dəstəsidir («alçaq təbəqəsi, sürüntüsü» kobud və qeyri-dəqiqdir)."
+ ],
+ "review_ts": "2026-11-29T01:57:18.477Z"
 }

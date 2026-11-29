@@ -11,7 +11,16 @@
   "page_to": 84
  },
  "ar": "الواو والتاء والنون: كلمةٌ تدل على ثَباتٍ ومُلازَمة.\nوَاتَنَ الأمرَ: لازَمَه. وماءٌ واتِنٌ: دائم. ومنه الوَتين: عرقٌ ملازمٌ للقَلْبِ يَسقِيه.\nباب الواو والثاءِ وما يثلثهما",
- "az": "[وتن] (və-ta-nun): Sabitliyə və bağlılığa dəlalət edən sözdür. «وَاتَنَ الأمرَ» (işə davamlı oldu) — ona bağlandı. «ماءٌ واتِنٌ» (daimi su) — axarı kəsilməyən. Buradan «الوَتين» (vətin - şah damar) — ürəyə bitişik olub onu suvaran damardır.və səh və onlardan sonrakı hərflər fəsli.",
+ "az": "[وتن]\n(Vav, ta və nun): Sabitliyə və ayrılmazlığa (bağlılığa) dəlalət edən sözdür.\n«وَاتَنَ الأمرَ»: işə davamlı oldu (ondan ayrılmadı). «ماءٌ واتِنٌ»: daimi (axarı kəsilməyən) su. Buradan da «الوَتين» (şah damar): ürəyə bitişik olub onu sulayan damardır.\n\nVav, sa və bu ikisindən sonra gələn üçüncü hərf babı",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وتن] (və-ta-nun): Sabitliyə və bağlılığa dəlalət edən sözdür. «وَاتَنَ الأمرَ» (işə davamlı oldu) — ona bağlandı. «ماءٌ واتِنٌ» (daimi su) — axarı kəsilməyən. Buradan «الوَتين» (vətin - şah damar) — ürəyə bitişik olub onu suvaran damardır.və səh və onlardan sonrakı hərflər fəsli.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«باب الواو والثاءِ وما يثلثهما» fəsil başlığı mətndən ayrılmayıb və «və səh və onlardan sonrakı hərflər fəsli» şəklində təhrif olunub."
+ ],
+ "review_ts": "2026-11-29T01:38:44.611Z"
 }

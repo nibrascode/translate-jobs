@@ -11,7 +11,18 @@
   "page_to": 59
  },
  "ar": "الهاء والكاف والراء كلمتان: الهَكْر: العَجَب. قال:\n* فاعجَبْ لذلكَ رَيْبَ دَهرٍ وَاهْكَرِ (٣) *\nقال الخليل: تقول هَكْراً لَكَ.\nوالكلمة الأخرى: * اعتراءُ النُّعاس. قال: وهَكِر الرّجُل: اعتراه نُعاس وكَلَّ، واستَرخَتْ عِظامُه ومَفاصِلُه.",
- "az": "[هكر] (hə-كَ-ra): Hə, kaf və ra iki kəlmədir: «الهَكْر» (əl-həkr) — təəccüb. Şair demişdir: * فاعجَبْ لذلكَ رَيْبَ دَهرٍ وَاهْكَرِ * (Zəmanənin gərdişinə və bu təəccüblü işə təəccüb et!). Xəlil demişdir: «هَكْراً لَكَ» (həkrən ləkə) deyirsən. Digər kəlmə: * موروq yuxunun gəlməsi. Şair demişdir: «وهَكِر الرّجُل» (və həkirar-racülü) — kişiyə yuxululuq və yorğunluq gəldi, sümükləri və oynaqları boşaldı.",
+ "az": "[هكر] (hə-kə-ra): Hə, kaf və ra iki kəlmədir: «الهَكْر» (əl-həkr) — təəccüb. Şair demişdir:\\n* فاعجَبْ لذلكَ رَيْبَ دَهرٍ وَاهْكَرِ (٣) * (Zəmanənin o gərdişinə təəccüb et və heyrətlən!).\\nXəlil demişdir: «هَكْراً لَكَ» (həkrən ləkə — sənə təəccüb olsun) deyirsən.\\nDigər kəlmə: yuxululuğun basmasıdır. Deyilmişdir: «وهَكِر الرّجُل» (və həkirər-racülü) — kişiyə yuxululuq və yorğunluq gəldi, sümükləri və oynaqları boşaldı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هكر] (hə-كَ-ra): Hə, kaf və ra iki kəlmədir: «الهَكْر» (əl-həkr) — təəccüb. Şair demişdir: * فاعجَبْ لذلكَ رَيْبَ دَهرٍ وَاهْكَرِ * (Zəmanənin gərdişinə və bu təəccüblü işə təəccüb et!). Xəlil demişdir: «هَكْراً لَكَ» (həkrən ləkə) deyirsən. Digər kəlmə: * موروq yuxunun gəlməsi. Şair demişdir: «وهَكِر الرّجُل» (və həkirar-racülü) — kişiyə yuxululuq və yorğunluq gəldi, sümükləri və oynaqları boşaldı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Kökün oxunuşunda ərəb hərfi qarışıb («hə-كَ-ra»).",
+  "«موروq yuxunun gəlməsi» hissəsində mətn pozulub.",
+  "«قال» sözü şairə aid edilib, halbuki burada ümumi dilçilik izahı verilir."
+ ],
+ "review_ts": "2026-11-29T01:18:58.973Z"
 }

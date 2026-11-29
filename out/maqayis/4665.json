@@ -11,7 +11,16 @@
   "page_to": 147
  },
  "ar": "الواو والهاء والجيم: كلمةٌ واحدة، وهى الوَهَج: حَرُّ النَّار وتوَقُّدُها. ويُستعار ذلك فيقال: تَوهَّجَ * الجوهرُ: تلألأ. وتوهَّجَتْ رائحةُ الطِّيب ووَهَج الطِّيب: أرَجُه ورائحتُه. وسراجٌ وَهَّاجٌ: وَقّادٌ. وكذلك نَجْمٌ وَهَّاج.",
- "az": "[وهج] الواو والهاء والجيم (v-h-j): tək bir sözdür, o da الوَهَج (əl-vəhəc): odun hərarəti və alovlanmasıdır. Bu, məcazi olaraq da işlədilir, belə ki, deyilir: تَوَهَّجَ الجوهرُ (Cəvahirat parıldadı). وَتَوَهَّجَتْ رائحةُ الطِّيب وَوَهَج الطِّيب (Ətrin qoxusu yayıldı və ətrin alovu: onun ətri və qoxusu). وَسراجٌ وَهَّاجٌ (çox yanan, şölələnən lampa). Həmçinin نَجْمٌ وَهَّاج (parıldayan ulduz).",
+ "az": "[وهج] الواو والهاء والجيم (v-h-j): tək bir sözdür, o da الوَهَج (əl-vəhəc): odun hərarəti və alovlanmasıdır. Bu, məcazi olaraq da işlədilir, belə ki, deyilir: تَوهَّجَ الجوهرُ (cəvahirat parıldadı). وتوهَّجَتْ رائحةُ الطِّيب (ətrin qoxusu yayıldı) və وَهَج الطِّيب: onun xoş qoxusu və ətridir. وسِراجٌ وَهَّاجٌ (yandıran, şölələnən lampa). Həmçinin نَجْمٌ وَهَّاج (parlaq ulduz).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.328Z"
+ "ts": "2026-10-26T01:12:40.328Z",
+ "prev_az": "[وهج] الواو والهاء والجيم (v-h-j): tək bir sözdür, o da الوَهَج (əl-vəhəc): odun hərarəti və alovlanmasıdır. Bu, məcazi olaraq da işlədilir, belə ki, deyilir: تَوَهَّجَ الجوهرُ (Cəvahirat parıldadı). وَتَوَهَّجَتْ رائحةُ الطِّيب وَوَهَج الطِّيب (Ətrin qoxusu yayıldı və ətrin alovu: onun ətri və qoxusu). وَسراجٌ وَهَّاجٌ (çox yanan, şölələnən lampa). Həmçinin نَجْمٌ وَهَّاج (parıldayan ulduz).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«وَهَج الطِّيب» ifadəsi «ətrin alovu» kimi yanlış tərcümə edilmişdir; buradakı «وهج» sözü ətrin alovlanması yox, onun xoş qoxusu mənasındadır."
+ ],
+ "review_ts": "2026-11-29T02:03:20.771Z"
 }

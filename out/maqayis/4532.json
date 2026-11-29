@@ -11,7 +11,17 @@
   "page_to": 106
  },
  "ar": "الواو والزاء والغين، ليس فيه إلاّ الوزَغَة (٢): العَظَاية.\nويقال للرِّجال الضِّعاف أوزاغ.",
- "az": "«وزغ» (vəzəğ). الواو والزاء والغين, ليس فيه إلاّ الوزَغَة (vəzəğədən başqa onda bir şey yoxdur): العَظَاية (kəsirtkə). ويقال للرِّجال الضِّعاف أوزاغ (və zəif kişilərə əvzağ deyilir).",
+ "az": "[وزغ]\nالواو والزاء والغين (vav, zey və ğayn): bu kökdə yalnız الوزَغَة (kərtənkələ) vardır ki, bu da العَظَاية (kərtənkələ növü) deməkdir.\nZəif kişilərə də أوزاغ deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:09:51.521Z"
+ "ts": "2026-10-26T01:09:51.521Z",
+ "prev_az": "«وزغ» (vəzəğ). الواو والزاء والغين, ليس فيه إلاّ الوزَغَة (vəzəğədən başqa onda bir şey yoxdur): العَظَاية (kəsirtkə). ويقال للرِّجال الضِّعاف أوزاغ (və zəif kişilərə əvzağ deyilir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları tərcümə edilməyib.",
+  "«العَظَاية» sözü «kərtənkələ» kimi tərcümə olunmalıdır."
+ ],
+ "review_ts": "2026-11-29T01:54:22.751Z"
 }

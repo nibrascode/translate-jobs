@@ -11,7 +11,16 @@
   "page_to": 154
  },
  "ar": "الياء والباء والسين: أصلٌ صحيح يدلُّ على جفاف. يقال:\nيَبِس الشّئُ يَيْبِس ويَيْبِس. واليَبْس: يابس النَّبت. قال ابن السِّكِّيت:\nهو جمع يابس. واليَبَس بفتح الباء: المكان يفارقه الهاء فيَيْبَس. ويقال يَبِسَتِ الأرضُ: ذَهَبَ ماؤها ونَداها؛ وأيْبَسَتْ: كَثُر يَبْسها. وقال الشَّيبانىّ: امرأة يَبَسٌ، إذا لم تَنَلْ خَيراً. قال:\n* إلى عجوزٍ شَنَّة الوجهِ يَبَسْ (٢) *\nويَبِيس الماء: العَرَقُ إذا يَبِس. والأيْبَسانِ: مالا لحمَ عليه من السَّاق والكَعْب.",
- "az": "[يبس] Ya, Ba və Sin: quruluğa dəlalət edən səhih bir əsldir. Deyilir: يَبِسَ الشَّئُ يَيْبَسُ وَيَيْبِسُ (Əşya qurudu, quruyar). وَالْيَبْسُ (əl-yəbs): quru bitki. İbn əs-Sikkit demişdir: Bu, yabis (quru) sözünün cəmi mənasındadır. وَالْيَبَسُ (əl-yəbəs) — fəth ilə: havanın təsirindən suyunun çəkilib quruduğu yer. Deyilir: يَبِسَتِ الْأَرْضُ (Yer qurudu) — suyu və rütubəti getdi; وَأَيْبَسَتِ (və əybəsət) — quruluğu çoxaldı. Şeybani demişdir: امْرَأَةٌ يَبَسٌ (quru qadın) — xeyir görməyən qadın. Şair demişdir: * إِلَى عَجُوزٍ شَنَّةِ الْوَجْهِ يَبَسْ (2) * (Üzü qırışmış, quru bir qocaya tərəf). وَيَبِيسُ الْمَاءِ (suyun yebisi): qurumuş tərdir. وَالْأَيْبَسَانِ (əl-əybəsan): əti olmayan baldır və aşıq sümüyüdür.",
+ "az": "[يبس] Ya, Ba və Sin: quruluğa dəlalət edən səhih bir əsldir. Deyilir: يَبِس الشّئُ يَيْبِس ويَيْبِس. واليَبْس: quru bitki. İbn əs-Sikkit demişdir: Bu, yabis (quru) sözünün cəmidir. واليَبَس — fəth ilə: rütubəti tərk edib quran yer. Deyilir: يَبِسَتِ الأرضُ (Yer qurudu) — suyu və rütubəti getdi; və وأيْبَسَتْ — quruluğu çoxaldı. Şeybani demişdir: امرأة يَبَسٌ — özündən heç bir xeyir gəlməyən qadın. Şair demişdir:\n* إلى عجوزٍ شَنَّة الوجهِ يَبَسْ (٢) *\n(Üzü qırışmış, faydasız qarıya tərəf).\nويَبِيس الماء: qurumuş tərdir. والأيْبَسانِ: baldırın və aşıq sümüyünün ətsiz hissəsidir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.329Z"
+ "ts": "2026-10-26T01:12:40.329Z",
+ "prev_az": "[يبس] Ya, Ba və Sin: quruluğa dəlalət edən səhih bir əsldir. Deyilir: يَبِسَ الشَّئُ يَيْبَسُ وَيَيْبِسُ (Əşya qurudu, quruyar). وَالْيَبْسُ (əl-yəbs): quru bitki. İbn əs-Sikkit demişdir: Bu, yabis (quru) sözünün cəmi mənasındadır. وَالْيَبَسُ (əl-yəbəs) — fəth ilə: havanın təsirindən suyunun çəkilib quruduğu yer. Deyilir: يَبِسَتِ الْأَرْضُ (Yer qurudu) — suyu və rütubəti getdi; وَأَيْبَسَتِ (və əybəsət) — quruluğu çoxaldı. Şeybani demişdir: امْرَأَةٌ يَبَسٌ (quru qadın) — xeyir görməyən qadın. Şair demişdir: * إِلَى عَجُوزٍ شَنَّةِ الْوَجْهِ يَبَسْ (2) * (Üzü qırışmış, quru bir qocaya tərəf). وَيَبِيسُ الْمَاءِ (suyun yebisi): qurumuş tərdir. وَالْأَيْبَسَانِ (əl-əybəsan): əti olmayan baldır və aşıq sümüyüdür.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«إذا لم تَنَلْ خَيراً» ifadəsi yanlış tərcümə olunub (xeyir görməyən yox, özündən xeyir gəlməyən)."
+ ],
+ "review_ts": "2026-11-29T02:03:55.594Z"
 }

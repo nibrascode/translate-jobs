@@ -13,5 +13,10 @@
  "ar": "الواو والتاء والغين: كلمةٌ تدلُّ على إثمِ وَبليَّة. فالوَتَغ:\nالإثم. وأوْتغَه: ألقاه فى بَليَّة. ووتِغَ وَتَغاً: هلَكَ. وأوتَغَه: أهلكه.",
  "az": "[وتغ] (və-ta-ğyn): Günah və bəlaya dəlalət edən sözdür. «الوَتَغ» (vətəğ) — günah. «وأوْتغَه» (onu bəlaya saldı) — onu bəlaya atdı. «وتِغَ وَتَغاً» (günah işlətdi / həlak oldu) — həlak oldu. «وأوتَغَه» (onu həlak etdi) — onu məhv etdi.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:38:44.611Z"
 }

@@ -11,7 +11,18 @@
   "page_to": 66
  },
  "ar": "الهاء والميم والسين يدلُّ على خَفاءِ صَوتٍ وحِسٍّ. منه الهَمْس: الصَّوت الخفِىّ. وهَمْسُ الأقدام أخَفَى ما يكونُ من وطءِ القدَم.\nوأمَّا قولهُم الهَمَّاس: الأسَد الشَّديد، فمِنْ هذا عندنا أيضاً، لأنّه إنَّما يُراد به هَمْسُه إمَّا فى وَطْئه وإمَّا فى عَضِّه. قال:\n* عادتُه خَبْطٌ وعضٌّ هَمّاسْ (٣) *",
- "az": "«همس» (həməs): Hə, mim və sin hərfləri səsin və səsin xırıltısının gizli olmasına dəlalət edir. Bunlardan biri الهَمْس (əl-həms) — gizli səsdir. وهَمْسُ الأقدام (ayaq səsləri) — ayaq basmağın ən gizli olanıdır. Onların الهَمَّاس (əl-həmmas) — şiddətli aslan sözünə gəldikdə, bu da bizə görə məhz bundandır, çünki bundan məqsəd ya onun addım atarkən, ya da dişləyərkən etdiyi gizli səsdir. Şair demişdir: * عادتُه خَبْطٌ وعضٌّ هَمّاسْ (٣) * (Onun adəti dayamaq və həmmas dişləməkdir).",
+ "az": "[همس] Hə, mim və sin: səsin və xışıltının (hiss edilən zəif səsin) gizli olmasına dəlalət edir. الهَمْس: gizli səsdir. وهَمْسُ الأقدام: ayaq basmağın ən gizli olanıdır.\nOnların الهَمَّاس: şiddətli aslan sözünə gəldikdə, bizə görə bu da bundandır; çünki bununla ya addım atarkən, ya da dişləyərkən onun çıxardığı gizli səs nəzərdə tutulur. Şair demişdir:\n* عادتُه خَبْطٌ وعضٌّ هَمّاسْ (٣) *\n(Onun adəti pəncələmək və səssizcə dişləməkdir).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«همس» (həməs): Hə, mim və sin hərfləri səsin və səsin xırıltısının gizli olmasına dəlalət edir. Bunlardan biri الهَمْس (əl-həms) — gizli səsdir. وهَمْسُ الأقدام (ayaq səsləri) — ayaq basmağın ən gizli olanıdır. Onların الهَمَّاس (əl-həmmas) — şiddətli aslan sözünə gəldikdə, bu da bizə görə məhz bundandır, çünki bundan məqsəd ya onun addım atarkən, ya da dişləyərkən etdiyi gizli səsdir. Şair demişdir: * عادتُه خَبْطٌ وعضٌّ هَمّاسْ (٣) * (Onun adəti dayamaq və həmmas dişləməkdir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«حِسٍّ» kəlməsi «səsin xırıltısı» deyil, «gizli səs, xışıltı, pıçıltı» deməkdir.",
+  "Şeirdəki «خَبْطٌ» (pəncələmək, tapdalamaq) sözü «dayamaq» kimi yanlış tərcümə edilmişdir.",
+  "«هَمّاسْ» sözü tərcüməsiz saxlanılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:23:35.312Z"
 }

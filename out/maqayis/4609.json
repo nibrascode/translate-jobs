@@ -11,7 +11,17 @@
   "page_to": 129
  },
  "ar": "الواو والفاء والدال: أصلٌ صحيح يدلُّ على إشراف وطُلوع.\nمنه الوَافد: القَوم يَفِدُون. والوَفْد: ذِرْوَة الْحَبل (٢) من الرَّمل المُشرِف.\nوالوَافِد من الإبل: ما يَسبِقُ سائِرَها. والإيفاد: الإسراع. والوافدانِ: هما عظمانِ ناشِزان من الخَدَّين عند المَضْغ. وإذا هَرِمَ الإنسانُ غارَ وافِدهُ. قال الأعشى:\nرأتْ رجلاً غائرَ الوافدَ يْ … نِ مُخْتلفَ اللَّوْنِ أعْشَى ضَرِيرا (٣)\nوأَوْفَدَ على الشَّئ وأوْفَى: أشرَفَ.",
- "az": "[وفد] (vəfd) — الواو والفاء والدال: أصلٌ صحيح يدلُّ على إشراف وطُلوع (vav, fa və dəl: ucalmağa və parıldamağa dəlalət edən səhih bir əsóldur). منه الوَافد: القَوم يَفِدُون (vafid — gələn qövm bundandır). والوَفْد: ذِرْوَة الْحَبل (٢) من الرَّمل المُشرِف (vəfd — uca qum təpəsinin zirvəsidir). والوافِد من الإبل: ما يَسبِقُ سائِرَها (dəvələrdən vəfid — digərlərini qabaqlayandır). والإيفاد: الإسراع (ifad — tələsməkdir). والوافدانِ: هما عظمانِ ناشِزان من الخَدَّين عند المَضْغ (vafidan — çeynəyərkən yanaqlardan çıxan iki uca sümükdür). وإذا هَرِمَ الإنسانُ غارَ وافِدهُ (İnsan qocalanda onun vafidi batar). قال الأعشى (Əşa dedi): / رأتْ رجلاً غائرَ الوافدَ يْ … نِ مُخْتلفَ اللَّوْنِ أعْشَى ضَرِيرا (٣) (Gördü ki, bir kişidir, iki vafidi batmış, rəngi dəyişmiş, çəp və kor idi). وأَوْفَدَ على الشَّئ وأوْفَى: أشرَفَ (ovfədə ələş-şey və ovfa — ucaldı).",
+ "az": "[وفد]\nvav, fa və dal: ucalmağa və yüksəlməyə (doğmağa) dəlalət edən səhih bir kökdür.\nالوَافد: [bir yerə] gələn heyət/qövm bundandır. والوَفْد: uca qum təpəsinin zirvəsidir (٢). والوَافِد من الإبل: digər dəvələri qabaqlayan dəvədir. والإيفاد: tələsməkdir. والوافدانِ: çeynəyərkən yanaqlardan qabaran iki sümükdür. İnsan qocalanda onun vafidi batar. Əl-Əşa demişdir:\nرأتْ رجلاً غائرَ الوافدَ يْ … نِ مُخْتلفَ اللَّوْنِ أعْشَى ضَرِيرا (٣)\n(Gördü ki, iki yanaq sümüyü batmış, rəngi dəyişmiş, gecə korluğu olan, kor bir kişidir).\nوأَوْفَدَ على الشَّئ və أوْفَى: bir şeyin üzərinə ucaldı deməkdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وفد] (vəfd) — الواو والفاء والدال: أصلٌ صحيح يدلُّ على إشراف وطُلوع (vav, fa və dəl: ucalmağa və parıldamağa dəlalət edən səhih bir əsóldur). منه الوَافد: القَوم يَفِدُون (vafid — gələn qövm bundandır). والوَفْد: ذِرْوَة الْحَبل (٢) من الرَّمل المُشرِف (vəfd — uca qum təpəsinin zirvəsidir). والوافِد من الإبل: ما يَسبِقُ سائِرَها (dəvələrdən vəfid — digərlərini qabaqlayandır). والإيفاد: الإسراع (ifad — tələsməkdir). والوافدانِ: هما عظمانِ ناشِزان من الخَدَّين عند المَضْغ (vafidan — çeynəyərkən yanaqlardan çıxan iki uca sümükdür). وإذا هَرِمَ الإنسانُ غارَ وافِدهُ (İnsan qocalanda onun vafidi batar). قال الأعشى (Əşa dedi): / رأتْ رجلاً غائرَ الوافدَ يْ … نِ مُخْتلفَ اللَّوْنِ أعْشَى ضَرِيرا (٣) (Gördü ki, bir kişidir, iki vafidi batmış, rəngi dəyişmiş, çəp və kor idi). وأَوْفَدَ على الشَّئ وأوْفَى: أشرَفَ (ovfədə ələş-şey və ovfa — ucaldı).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«طُلوع» sözü «parıldamağa» kimi yanlış tərcümə olunub.",
+  "Bütün ərəbcə cümlələr tərcümə mətni içərisində lüzumsuz olaraq təkrar olunub və format pozulub."
+ ],
+ "review_ts": "2026-11-29T02:00:21.219Z"
 }

@@ -13,5 +13,10 @@
  "ar": "الواو والثاء والقاف كلمةٌ تدلُّ على عَقْدٍ وإحكام. ووثَّقْت الشّئَ: أحكَمْتُه. ونافةٌ موثَّقَة الخَلْق والمِيثاق: العَهدُ المُحكَم. وهو ثِقَةٌ.\nوقد وَثِقْتُ به.",
  "az": "[وثق] (və-sa-qaf) bağlamağa və möhkəmlətməyə dəlalət edən sözdür. «وثَّقْت الشّئَ» (şeyi möhkəmlatdim) — onu bərkitdim. «ناقةٌ موثَّقَة الخَلْق» (xilqəti möhkəm dişi dəvə) və «المِيثاق» (misaq) — möhkəm əhd. O, «ثِقَةٌ» (etibarlıdır). Mən «وثِقْتُ به» (ona güvəndim).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:38:44.612Z"
 }

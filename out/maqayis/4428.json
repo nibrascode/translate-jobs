@@ -11,7 +11,18 @@
   "page_to": 70
  },
  "ar": "الهاء والنون والقاف. حكى ابنُ دريد (٣): الهَنَق: شبه الضَّجَرِ يعترِى الإنسان. وأنشد:\n* أهنَقَنى اليومَ وَفَوْق الإهْناقْ (١) *",
- "az": "«هنق» (hənəq): Hə, nun və qaf hərfləri. İbn Dürid rəvayət etmişdir (٣): الهَنَق (əl-hənəq) — insana gələn sıxıntıya bənzər bir haldır. O, bu beytini oxumuşdur: * أهنَقَنى اليومَ وَفَوْق الإهْناقْ (١) * (Bu gün o məni hənəq etdi və hənəqin də ötesinə keçdi).",
+ "az": "[هنق]\nالهاء والنون والقاف (hə, nun və qaf). İbn Dureyd rəvayət etmişdir (٣): الهَنَق (əl-hənəq): insana üz verən bir növ sıxıntı, təngəgəlmədir. O, bu beyti oxumuşdur:\n* أهنَقَنى اليومَ وَفَوْق الإهْناقْ (١) *\n(«Bu gün o məni sıxıntıya saldı və sıxıntıdan da betər hala qoydu»).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«هنق» (hənəq): Hə, nun və qaf hərfləri. İbn Dürid rəvayət etmişdir (٣): الهَنَق (əl-hənəq) — insana gələn sıxıntıya bənzər bir haldır. O, bu beytini oxumuşdur: * أهنَقَنى اليومَ وَفَوْق الإهْناقْ (١) * (Bu gün o məni hənəq etdi və hənəqin də ötesinə keçdi).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Başlıq formatı qaydaya uyğun deyil («[هنق]» ilə başlamalıdır).",
+  "«ötesinə keçdi» Türkiyə türkcəsidir («daha da artığını etdi / bundan da artıq sıxıntıya saldı» olmalıdır).",
+  "Abzas bölgüsü pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:23:58.001Z"
 }

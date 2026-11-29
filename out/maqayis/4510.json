@@ -11,7 +11,17 @@
   "page_to": 98
  },
  "ar": "الواو والدال والجيم: * كلمة واحدة: الوَدَجَانِ: عِرْقانِ فى الأخدَعَين. ثم يشبَّه بذلك، فيقال للأخوين: وَدَجانِ. قال:\nفقُبِّحْتُما من وافِدَينِ اصطُفيتُما … ومن وَدَجَىْ حَربٍ تَلَقَّحُ حائلِ (٣)\nوَوَدَجْتُ بين القَوم: أصلحتُ بينهم، مأخوذٌ من الودَجين، أى اتَّفَقوا كاتِّفاق الوَدَجَيْن.",
- "az": "[ودج] (və-də-cə): Vov, dal və cim hərfləri: * Tək bir söz: الوَدَجَانِ (əl-vədəcāni) – boyundakı iki şah damar. Sonra buna bənzadılaraq iki qardaşa vədəcani (وَدَجانِ) deyilir. Şair demişdir: فقُبِّحْتُما من وافِدَينِ اصطُفيتُما … ومن وَدَجَىْ حَربٍ تَلَقَّحُ حائلِ (٣) (fə-qubbiḥtumə min vəfidəyni iṣṭufiytumə... və min vədəcəy ḥarbin təlaqqahu ḥailin). وَوَدَجْتُ بين القَوم (vəvədəctu beynəl-qavmi) – qövmün arasını düzəltdim, iki şah damardan götürülmüşdür, yəni iki şah damarın uyğunluğu kimi razılaşdılar.",
+ "az": "[ودج]\n\nالواو والدال والجيم (vav, dal və cim): tək bir sözdür: الوَدَجَانِ: boyunun iki yanındakı şah damarlardır. Sonra buna bənzədilərək iki doğma qardaşa da وَدَجانِ deyilir. Şair demişdir:\n\nفقُبِّحْتُما من وافِدَينِ اصطُفيتُما … ومن وَدَجَىْ حَربٍ تَلَقَّحُ حائلِ (٣)\n\n(«Seçilmiş o iki elçi olaraq necə də çirkin oldunuz! Və qızışmış, qısır qalan bir müharibənin iki şah damarı kimi necə də qınağa layiqsiniz!»).\n\nوَوَدَجْتُ بين القَوم: camaatın arasını barışdırdım, düzəltdim; bu, iki şah damardan götürülmüşdür, yəni iki şah damarın bir-birinə uyğunlaşması kimi onlar da razılaşdılar.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ودج] (və-də-cə): Vov, dal və cim hərfləri: * Tək bir söz: الوَدَجَانِ (əl-vədəcāni) – boyundakı iki şah damar. Sonra buna bənzadılaraq iki qardaşa vədəcani (وَدَجانِ) deyilir. Şair demişdir: فقُبِّحْتُما من وافِدَينِ اصطُفيتُما … ومن وَدَجَىْ حَربٍ تَلَقَّحُ حائلِ (٣) (fə-qubbiḥtumə min vəfidəyni iṣṭufiytumə... və min vədəcəy ḥarbin təlaqqahu ḥailin). وَوَدَجْتُ بين القَوم (vəvədəctu beynəl-qavmi) – qövmün arasını düzəltdim, iki şah damardan götürülmüşdür, yəni iki şah damarın uyğunluğu kimi razılaşdılar.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beyti tərcüməsiz buraxılıb.",
+  "Ərəb hərflərinin adları düzəldilməlidir."
+ ],
+ "review_ts": "2026-11-29T01:44:24.258Z"
 }

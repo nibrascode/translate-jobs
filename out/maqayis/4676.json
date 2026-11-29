@@ -11,7 +11,16 @@
   "page_to": 151
  },
  "ar": "الياء والباء كلمة واحدة * وهى اليَبَابُ، إتْباع للخراب، وربَّما أفردُوها فقالوا:\nأخْبَرَتْ عن فِعالهِ الأرضُ واسْتَنْ … طَقَ منها اليَبَابَ والمعمورا",
- "az": "[يب] Ya və Ba tək bir sözdür * o da الْيَبَابُ (əl-yəbab) olub, xarabalığın təkiididir (qafiyə uyğunluğu). Bəzən onu tək işlədərək demişlər: أخْبَرَتْ عن فِعالهِ الأرضُ واسْتَنْ … طَقَ منها اليَبَابَ والمعمورا (Yer onun əməllərindən xəbər verdi və xaraba ilə abad yerdən onun barəsində danışdırdı).",
+ "az": "[يب] Ya və Ba tək bir sözdür * o da اليَبَابُ olub, «əl-xarab» (xaraba) sözünün təbiiyyətidir (mənada ardınca gələn oxşar sözdür). Bəzən onu tək işlədərək demişlər:\nأخْبَرَتْ عن فِعالهِ الأرضُ واسْتَنْ … طَقَ منها اليَبَابَ والمعمورا\n(Yer onun əməllərindən xəbər verdi və xaraba ilə abad yeri onun barəsində danışdırdı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.328Z"
+ "ts": "2026-10-26T01:12:40.328Z",
+ "prev_az": "[يب] Ya və Ba tək bir sözdür * o da الْيَبَابُ (əl-yəbab) olub, xarabalığın təkiididir (qafiyə uyğunluğu). Bəzən onu tək işlədərək demişlər: أخْبَرَتْ عن فِعالهِ الأرضُ واسْتَنْ … طَقَ منها اليَبَابَ والمعمورا (Yer onun əməllərindən xəbər verdi və xaraba ilə abad yerdən onun barəsində danışdırdı).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«إتباع» dilçilik termini yanlış olaraq «təkiid» kimi tərcümə olunub və imla səhvi edilib."
+ ],
+ "review_ts": "2026-11-29T02:03:55.592Z"
 }

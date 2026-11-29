@@ -11,7 +11,18 @@
   "page_to": 106
  },
  "ar": "الواو والزاء والفاء. يقال وَزَفَ الرّجُل: أَسْرَعَ فى المَشْى.\nوقرئت: «فَأَقْبَلُوا إلَيْهِ يَزِفُونَ (٣)» مخفَّفة.",
- "az": "«وزف» (vəzəf). الواو والزاء والفاء. يقال وَزَفَ الرّجُل (vəzəfər-racüli): أَسْرَعَ فى المَشْى (gedişdə tələsik addımladı). وقرئت (və oxundu): «فَأَقْبَلُوا إلَيْهِ يَزِفُونَ (٣)» مخفَّفة («və tələsik olaraq ona tərəf gəldilər» - xəfif şəkildə).",
+ "az": "[وزف]\nالواو والزاء والفاء (vav, zey və fa). Deyilir: وَزَفَ الرّجُل (kişi yerişdə tələsdi): أَسْرَعَ فى المَشْى (yerişi sürətləndirdi).\n«فَأَقْبَلُوا إلَيْهِ يَزِفُونَ (٣)» (mənaca tərcümə: «Ona tərəf yüyürərək gəldilər») ayəsi də [«يَزِفُونَ» sözü] xəfif şəkildə [təxflə] oxunmuşdur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:09:51.521Z"
+ "ts": "2026-10-26T01:09:51.521Z",
+ "prev_az": "«وزف» (vəzəf). الواو والزاء والفاء. يقال وَزَفَ الرّجُل (vəzəfər-racüli): أَسْرَعَ فى المَشْى (gedişdə tələsik addımladı). وقرئت (və oxundu): «فَأَقْبَلُوا إلَيْهِ يَزِفُونَ (٣)» مخفَّفة («və tələsik olaraq ona tərəf gəldilər» - xəfif şəkildə).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları tərcümə edilməyib.",
+  "«وَزَفَ الرّجُل» ifadəsində transliterasiya səhvi var.",
+  "Quran ayəsi tələb olunan qaydaya uyğun verilməyib («ərəb mətni + mənaca tərcümə:...»)."
+ ],
+ "review_ts": "2026-11-29T01:54:22.751Z"
 }

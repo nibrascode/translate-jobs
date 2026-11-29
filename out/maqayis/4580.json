@@ -11,7 +11,18 @@
   "page_to": 121
  },
  "ar": "الواو والطاء والدال: أصلٌ واحد، وهو أن تُثَبِّتَ شيئاً بِوَطْئِك حتَّى يتصلَّب. ووَطَدْتُه أَطِدُه إلى الأرض، على معنى الاستعارة، إذا أهانه (٣). والمِيطَدَة: خشَبةٌ يُوطَد بها المكان حتَّى يَصْلُب. ويقال الأَثَافىّ القِدر:\nالوطائد. والطَّادِى فى شعر القَطامىّ، فى قوله:\n* تَقَضَّى [بَوَاقِى] دَيْنِها الطَّادِى (٤) *\n: الواطد، وهو مقلوبٌ وعادته (٥) طادِيَّةٌ: قديمة.",
- "az": "[وطد] الواو والطاء والدال: tək bir əsasdır, o da bir şeyi ayağınla basaraq möhkəmlədib bərkitməkdir. Və وَطَدْتُه أَطِدُه (Mən onu ayaq altına alıb möhkəmlətdim), məcazi mənada təhqir etdiyi zaman işlədilir (٣). Və المِيطَدَة (əl-mitədə): yerin bərkiməsi üçün üzərində döyəclənən taxtadır. Deyirlər ki, qazanın ayaqları — وطائد (vətaid) olandır. Qətaminin şeirindəki الطَّادِى (ət-tadi): * تَقَضَّى [بَوَاقِى] دَيْنِها الطَّادِى (٤) * — bərkidən deməkdir, bu tərsə çevrilmiş sözdür (٥), onun adəti طادِيَّةٌ (tadiyyə) yəni qədimdir.",
+ "az": "[وطد]\nالواو والطاء والدال (vav, ta və dal): tək bir əsasdır; o da bir şeyi bərkiyənə qədər ayağınla basıb möhkəmlətməyindir. Məcazi mənada kimisə xar etdikdə ووَطَدْتُه أَطِدُه إلى الأرض (onu yerə yapışdırdım/alçaltdım) deyilir (٣). والمِيطَدَة: yerin bərkiməsi üçün torpağın döyüldüyü ağac alətdir. Qazanın ocaq daşlarına (الأَثَافىّ) da الوطائد deyilir. Əl-Qətaminin şeirində keçən الطَّادِى sözü:\n* تَقَضَّى [بَوَاقِى] دَيْنِها الطَّادِى (٤) *\nالواطد (möhkəm, sabit) mənasındadır; bu, qəlib dəyişikliyinə (mətəteza) uğramış sözdür və (عادته (٥) طادِيَّةٌ) ifadəsi «onun köhnə, qədim adəti» deməkdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.841Z"
+ "ts": "2026-10-26T01:11:00.841Z",
+ "prev_az": "[وطد] الواو والطاء والدال: tək bir əsasdır, o da bir şeyi ayağınla basaraq möhkəmlədib bərkitməkdir. Və وَطَدْتُه أَطِدُه (Mən onu ayaq altına alıb möhkəmlətdim), məcazi mənada təhqir etdiyi zaman işlədilir (٣). Və المِيطَدَة (əl-mitədə): yerin bərkiməsi üçün üzərində döyəclənən taxtadır. Deyirlər ki, qazanın ayaqları — وطائد (vətaid) olandır. Qətaminin şeirindəki الطَّادِى (ət-tadi): * تَقَضَّى [بَوَاقِى] دَيْنِها الطَّادِى (٤) * — bərkidən deməkdir, bu tərsə çevrilmiş sözdür (٥), onun adəti طادِيَّةٌ (tadiyyə) yəni qədimdir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«إلى الأرض» sözü buraxılmışdır.",
+  "«الأَثَافىّ» sözünün mənası («ocaq daşları») qeyd edilməmişdir.",
+  "Cümlələrin mənası təhrif olunmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:59:24.903Z"
 }

@@ -11,7 +11,17 @@
   "page_to": 85
  },
  "ar": "الواو والثاء والجيم يدلُّ على اكتنازٍ. ووَثُجَ الفَرسُ وَثَاجةً:\nاكتنَزَ لحمُه، وهو وَثيجٌ. واستَوْثَجَ نَبْتُ الأرضِ: عَلِقَ بعضُه بعضاً. وأرضٌ مُؤتِثجةٌ (١): كثيرة الكلأ.",
- "az": "[وثج] (və-sa-ca) ətlənməyə dəlalət edir. «وَثُجَ الفَرسُ وَثَاجةً» (atın əti bərkidi) — əti bərkidi, o, «وَثيجٌ» (vəsig - ətli, güclü) olar. «استَوْثَجَ نَبْتُ الأرضِ» (yerin bitkiləri bir-birinə sarıldı) — bir-birinə dolaşdı. «أرضٌ مُؤتِثجةٌ» (١) (bitki ilə dolu torpaq) — ot-ələfi çox olan.",
+ "az": "[وثج]\n(Vav, sa və cim) dolğunluğa (ətlənməyə, sıxlığa) dəlalət edir. «وَثُجَ الفَرسُ وَثَاجةً»: atın əti bərkidi (dolğunlaşdı); belə at «وَثيجٌ» (əti dolğun, bərk) adlanır. «استَوْثَجَ نَبْتُ الأرضِ»: yerin bitkiləri bir-birinə sarıldı (dolaşdı). «أرضٌ مُؤتِثجةٌ» (١): ot-ələfi bol olan yer.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وثج] (və-sa-ca) ətlənməyə dəlalət edir. «وَثُجَ الفَرسُ وَثَاجةً» (atın əti bərkidi) — əti bərkidi, o, «وَثيجٌ» (vəsig - ətli, güclü) olar. «استَوْثَجَ نَبْتُ الأرضِ» (yerin bitkiləri bir-birinə sarıldı) — bir-birinə dolaşdı. «أرضٌ مُؤتِثجةٌ» (١) (bitki ilə dolu torpaq) — ot-ələfi çox olan.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«Cim» hərfinin adı «ca» kimi səhv yazılıb.",
+  "«وَثيجٌ» sözünün transkripsiyası «vəsig» deyil, «vəsic» olmalıdır."
+ ],
+ "review_ts": "2026-11-29T01:38:44.612Z"
 }

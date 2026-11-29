@@ -11,7 +11,17 @@
   "page_to": 128
  },
  "ar": "الواو والغين والراء: كلمةٌ تدلُّ على حرارة، ثم يُستعار.\nفالوَغْرة: شدَّة الحر. والوَغِير: لحمٌ يُشْوى على الرَّمْضاء. ووغِرَ صدرُهُ يَوْغَرُ:\nاغتاظ، وهو قياسُ ما ذكرناه. ويقال: الإيغار: أن تُحمَى الحجارةُ ثم تُلقَى فى الماء لتسخَّنَه (١). وقول القائل (٢):\nولقد عَرفتَ مكانَهُمْ فكرِهتَهُم … ككراهةِ الخِنزير للإِيغارِ\nوالإيغار: أن يُوغِرَ الملكُ الأرضَ الرّجلَ: يَجعَلُها له من غير خَرَاج.\nواللّه أعلم بالصواب.",
- "az": "[وغر] (vəğər) — الواو والغين والراء: كلمةٌ تدلُّ على حرارة، ثم يُستعار (vav, ğeyn və ra: hərarətə dəlalət edən, sonra isə məcazi işlədilən bir kəlmədir). فالوَغْرة: شدَّة الحر (vəğrə — şiddətli istidir). والوَغِير: لحمٌ يُشْوى على الرَّمْضاء (vəğir — qızmar qumda qızardılan ətdir). ووغِرَ صدرُهُ يَوْغَرُ: اغتاظ، وهو قيasُ ما ذكرناه (vəğirə sədrühü yovğəru — köksü qəzəbləndi; bu, qeyd etdiyimiz qaydadandır). ويقال: الإيغار: أن تُحمَى الحجارةُ ثم تُلقَى فى الماء لتسخَّنَه (١) (Və deyilir: eyğar — daşların qızdırılıb, suyunu isitmək üçün suya atılmasıdır). وقول القائل (٢): / ولقد عَرفتَ مكانَهُمْ فكرِهتَهُم … ككراهةِ الخِنزير للإِيغارِ (Və bir şairin sözü: / Həqiqətən sən onların yerini bildin və onlardan ikrah etdin... donuzun eyğardan ikrah etdiyi kimi). والإيغار: أن يُوغِرَ الملكُ الأرضَ الرّجلَ: يَجعَلُها له من غير خَرَاج (Və eyğar — padşahın torpağı bir kişiyə xəracsız olaraq verməsidir). واللّه أعلم بالصواب (Doğrusunu Allah bilir).",
+ "az": "[وغر]\nvav, ğayn və ra: hərarətə dəlalət edən, sonra isə məcazi işlədilən bir kəlmədir.\nالوَغْرة: şiddətli istidir. الوَغِير: qızmar qumda qızardılan ətdir. ووغِرَ صدرُهُ يَوْغَرُ: köksü qəzəbləndi deməkdir ki, bu da qeyd etdiyimiz qaydadandır. Və deyilir: الإيغار - daşların qızdırılıb, suyunu isitmək üçün suya atılmasıdır (١). Şairin sözü (٢):\nولقد عَرفتَ مكانَهُمْ فكرِهتَهُم … ككراهةِ الخِنزير للإِيغارِ\n(Həqiqətən sən onların yerini bildin və onlara nifrət etdin... donuzun qızmar sudan ikrah etdiyi kimi).\nİkinci məna: الإيغار - hökmdarın bir kişiyə torpağı xəracsız olaraq verməsidir.\nDoğrusunu Allah bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وغر] (vəğər) — الواو والغين والراء: كلمةٌ تدلُّ على حرارة، ثم يُستعار (vav, ğeyn və ra: hərarətə dəlalət edən, sonra isə məcazi işlədilən bir kəlmədir). فالوَغْرة: شدَّة الحر (vəğrə — şiddətli istidir). والوَغِير: لحمٌ يُشْوى على الرَّمْضاء (vəğir — qızmar qumda qızardılan ətdir). ووغِرَ صدرُهُ يَوْغَرُ: اغتاظ، وهو قيasُ ما ذكرناه (vəğirə sədrühü yovğəru — köksü qəzəbləndi; bu, qeyd etdiyimiz qaydadandır). ويقال: الإيغار: أن تُحمَى الحجارةُ ثم تُلقَى فى الماء لتسخَّنَه (١) (Və deyilir: eyğar — daşların qızdırılıb, suyunu isitmək üçün suya atılmasıdır). وقول القائل (٢): / ولقد عَرفتَ مكانَهُمْ فكرِهتَهُم … ككراهةِ الخِنزير للإِيغارِ (Və bir şairin sözü: / Həqiqətən sən onların yerini bildin və onlardan ikrah etdin... donuzun eyğardan ikrah etdiyi kimi). والإيغار: أن يُوغِرَ الملكُ الأرضَ الرّجلَ: يَجعَلُها له من غير خَرَاج (Və eyğar — padşahın torpağı bir kişiyə xəracsız olaraq verməsidir). واللّه أعلم بالصواب (Doğrusunu Allah bilir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Bütün ərəbcə cümlələr tərcümə mətni içərisində lüzumsuz olaraq təkrar olunub və format pozulub.",
+  "Abzas bölgüsü AR mətni ilə eyni deyil."
+ ],
+ "review_ts": "2026-11-29T02:00:21.218Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 47
  },
  "ar": "الهاء والراء والضاد، سبيله سبيلُ ما قبلَه، إلاّ أنَّ أبا بكرٍ (٢) زعَم أن الهَرَض: الحَصَفُ يخرُج بالإنسان من الحَرّ. قال. وَهَرَضْتُ الثَّوْبَ: مَزَّقتُه.",
- "az": "[هرض] (hə-rə-zə): Hə, ra və zad – hökmü özündən əvvəlki kimidir, lakin Əbu Bəkr (٢) iddia etmişdir ki, الهَرَض (əl-hərəz) – istidən insanın bədənində çıxan səpgidir. Şair demişdir. وَهَرَضْتُ الثَّوْبَ (Paltarı cırğaladım, parça-parça etdim).",
+ "az": "[هرض] (hə-rə-zə): Hə, ra və dad – hökmü özündən əvvəlki kimidir, lakin Əbu Bəkr (٢) iddia etmişdir ki, الهَرَض (əl-hərəz) – istidən insanın bədənində çıxan səpgidir. O demişdir: وَهَرَضْتُ الثَّوْبَ (Paltarı cırdım, parça-parça etdim).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:18.928Z"
+ "ts": "2026-10-26T01:06:18.928Z",
+ "prev_az": "[هرض] (hə-rə-zə): Hə, ra və zad – hökmü özündən əvvəlki kimidir, lakin Əbu Bəkr (٢) iddia etmişdir ki, الهَرَض (əl-hərəz) – istidən insanın bədənində çıxan səpgidir. Şair demişdir. وَهَرَضْتُ الثَّوْبَ (Paltarı cırğaladım, parça-parça etdim).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«قال» feli Əbu Bəkrə aid olduğu halda «Şair demişdir» kimi yanlış tərcümə edilib."
+ ],
+ "review_ts": "2026-11-29T01:17:02.426Z"
 }

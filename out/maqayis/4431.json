@@ -13,5 +13,10 @@
  "ar": "الواو والخاء. يدلُّ على اختلاطٍ واضطراب. ورجلٌ وَخْواخٌ مختاطٌ ضعيف. قال:\n* لم أَكُ فى قومِى امرأً وَخْواخَا (٣) *",
  "az": "[وخ] (Vav və xa). Qarışıqlığa və iztiraba dəlalət edir. Və kişi (وَخْواخٌ) (vəxvax) — qarışıq, zəifdir. O demişdir:\n* لم أَكُ فى قومِى امرأً وَخْواخَا (٣) *\n(Mən qövmüm içində zəif bir kişi olmamışam)",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:34:12.616Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 114
  },
  "ar": "الواو والشين والراء: كلمة واحدة. الوَشْر والتَّوشير (٣):\nأن تُحدِّد * المرأةُ أسنانَها. والميشار بلا همزٍ من هذا.",
- "az": "[وشر] (Vəşər): الواو والشين والراء (vav, şin və ra): bir kəlmədir. الوَشْر və التَّوشير (٣) (əl-vəşr və ət-təvşir): qadının dişlərinin uclarını itiləməsidir. والميشار (əl-mişar) həmtəzsiz olaraq bundan götürülmüşdür.",
+ "az": "[وشر]\nالواو والشين والراء (vav, şin və ra): bir kəlmədir. الوَشْر və التَّوشير (٣): qadının dişlərinin ucunu itiləməsidir. Həmzəsiz işlənən الميشار (mişar) sözü də bundandır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:41.230Z"
+ "ts": "2026-10-26T01:10:41.230Z",
+ "prev_az": "[وشر] (Vəşər): الواو والشين والراء (vav, şin və ra): bir kəlmədir. الوَشْر və التَّوشير (٣) (əl-vəşr və ət-təvşir): qadının dişlərinin uclarını itiləməsidir. والميشار (əl-mişar) həmtəzsiz olaraq bundan götürülmüşdür.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«həmtəzsiz» mexaniki yazı xətasıdır («həmzəsiz» olmalıdır)."
+ ],
+ "review_ts": "2026-11-29T01:57:18.478Z"
 }

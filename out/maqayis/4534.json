@@ -11,7 +11,17 @@
   "page_to": 107
  },
  "ar": "الواو والزاء والميم: بناءٌ أيضاً على غير قياس، وفيه كلمات منفردة. فالوَزْمة. أن يأكلَ الرّجُل مَرَّة واحدة كالوَجْبة. يقال: وَزَمُوا وَزْمَةَ\nشتائهِم: امْتارُوا له كِفايتَهم من الطَّعام. والوَزْمَةُ (١) والوَزيم: حُزْمةٌ من بقل.\nوالوَزِيم: اللَّحم يُجَفَّف. والوَزْمَة من الضِّباب: أنْ يُطْبَخَ لحمُها ثمَّ يُيَبَّس.\nوالمتوزِّم: الشَّديد الوطْء.",
- "az": "«وزم» (vəzəm). الواو والزاء والميم: بناءٌ أيضاً على غير قياس (həmçinin qaydasız bina), وفيه كلمات منفردة (və onda tək sözlər vardır). فالوَزْمة (əl-vəzmə): أن يأكلَ الرّجُل مَرَّة واحدة كالوَجْبة (kişinin bir dəfə yeməsi, vəcbə kimi). يقال (deyilir): وَزَمُوا وَزْمَةَ شْتائهِم (vəzəmu vəzmətə şitaihim): امْتارُوا له كِفايتَهم من الطَّعام (qışları üçün ərzaqlarının kifayət qədərini təmin etdilər). والوَزْمَةُ (əl-vəzmə) والوَزيم (vəzim): حُزْمةٌ من بقل (göyərti dəstəsi). والوَزِيم (əl-vəzim): اللَّحم يُجَفَّف (qurudulan ət). والوَزْمَة من الضِّباب (kərtənkələlərdən olan vəzmə): أنْ يُطْبَخَ لحمُها ثمَّ يُيَبَّس (ətinin bişirilib sonra qurudulmasıdır). والمتوزِّم (əl-mütəvəzzim): الشَّديد الوطْء (ayaq basması şiddətli olan).",
+ "az": "[وزم]\nالواو والزاء والميم (vav, zey və mim): bu da qiyas üzrə olmayan bir quruluşdur və burada tək-tək sözlər vardır. فالوَزْمة (vəzmə): kişinin bir dəfə yeməsidir, كالوِجْبة (bir dəfəlik yemək) kimidir. Deyilir: وَزَمُوا وَزْمَةَ شتائهِم (qışlarının tədarükünü gördülər): امْتارُوا له كِفايتَهم من الطَّعام (qış üçün yeməkdən özlərinə kifayət edəcək qədər azuqə təmin etdilər). والوَزْمَةُ (١) والوَزيم: tərəvəz və ya göyərti dəstəsidir. والوَزِيم: qurudulan ətdir. Kərtənkələlərdən (ضِّباب) olan الوَزْمَة isə ətinin bişirilib sonra qurudulmasıdır. والمُتَوَزِّم: yerə ayağını bərk basan kimsədir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:09:51.521Z"
+ "ts": "2026-10-26T01:09:51.521Z",
+ "prev_az": "«وزم» (vəzəm). الواو والزاء والميم: بناءٌ أيضاً على غير قياس (həmçinin qaydasız bina), وفيه كلمات منفردة (və onda tək sözlər vardır). فالوَزْمة (əl-vəzmə): أن يأكلَ الرّجُل مَرَّة واحدة كالوَجْبة (kişinin bir dəfə yeməsi, vəcbə kimi). يقال (deyilir): وَزَمُوا وَزْمَةَ شْتائهِم (vəzəmu vəzmətə şitaihim): امْتارُوا له كِفايتَهم من الطَّعام (qışları üçün ərzaqlarının kifayət qədərini təmin etdilər). والوَزْمَةُ (əl-vəzmə) والوَزيم (vəzim): حُزْمةٌ من بقل (göyərti dəstəsi). والوَزِيم (əl-vəzim): اللَّحم يُجَفَّف (qurudulan ət). والوَزْمَة من الضِّباب (kərtənkələlərdən olan vəzmə): أنْ يُطْبَخَ لحمُها ثمَّ يُيَبَّس (ətinin bişirilib sonra qurudulmasıdır). والمتوزِّم (əl-mütəvəzzim): الشَّديد الوطْء (ayaq basması şiddətli olan).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları tərcümə edilməyib.",
+  "Mətnin bəzi ifadələri natamam və qüsurlu tərcümə edilib."
+ ],
+ "review_ts": "2026-11-29T01:54:22.752Z"
 }

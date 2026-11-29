@@ -11,7 +11,17 @@
   "page_to": 20
  },
  "ar": "الهاء والواو والفاء: كلمةٌ واحدة تدلُّ على خِفّة. يقال الهُوفُ (٣): الرِّيح تأتى من قِبَلِ اليمن. قالت * أمُّ تأبَّطَ شرًّا تؤبِّنُه: «ما هُو بِهُلفوف، تلفُّه هُوف». وبذلك يشبَّه الأحمق، فيقال له هُوف. قال أبو بكر (٤):\nورجلٌ هُوفٌ، إذا كان خاوياً لا خَيرَ عنده.",
- "az": "[هوف] (Hof): Hə, vav və fa: yüngüllüyə dəlalət edən tək bir sözdür. Deyilir ki, الْهُوفُ (3): Yəmən tərəfdən gələn küləkdir. Təəbbətə Şərrin anası ona mütəəssir olaraq demişdir: «ما هُو بِهُلفوف، تلفُّه هُوف» (O, yüngülqarın deyildir, onu şiddətli külək bürüyür). Bununla axmaq insan oxşadılır və ona \"huf\" deyilir. Əbu Bəkr (4) demişdir: \n\nKimsə xavuri (içi boş), yanında heç bir xeyir olmayan kimsə olduqda «رجلٌ هُوفٌ» (huf kişi) deyilər.",
+ "az": "[هوف]\nHə, vav və fa: yüngüllüyə dəlalət edən tək bir kəlmədir. Deyilir ki, الهُوفُ (٣) (huf): Yəmən tərəfdən gələn küləkdir. Təəbbətə Şərrin anası ona mərsiyə deyərək demişdir: «ما هُو بِهُلفوف، تلفُّه هُوف» (O, yüngülqarın deyildir, onu şiddətli külək bürüyür). Bununla axmaq insan oxşadılır və ona هُوف (huf) deyilir. Əbu Bəkr (٤) demişdir:\nKimsə خاوياً (içi boş), yanında heç bir xeyir olmayan olduqda رجلٌ هُوفٌ (huf kişi) deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.935Z"
+ "ts": "2026-10-26T01:05:08.935Z",
+ "prev_az": "[هوف] (Hof): Hə, vav və fa: yüngüllüyə dəlalət edən tək bir sözdür. Deyilir ki, الْهُوفُ (3): Yəmən tərəfdən gələn küləkdir. Təəbbətə Şərrin anası ona mütəəssir olaraq demişdir: «ما هُو بِهُلفوف، تلفُّه هُوف» (O, yüngülqarın deyildir, onu şiddətli külək bürüyür). Bununla axmaq insan oxşadılır və ona \"huf\" deyilir. Əbu Bəkr (4) demişdir: \n\nKimsə xavuri (içi boş), yanında heç bir xeyir olmayan kimsə olduqda «رجلٌ هُوفٌ» (huf kişi) deyilər.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "خاوياً sözü 'xavuri' kimi pozulmuş şəkildə yazılıb, تؤبِّنُه (mərsiyə deyərək) isə 'mütəəssir olaraq' kimi qeyri-dəqiq verilib.",
+  "الهُوفُ sözünün hərəkələri dəyişdirilib (الْهُوفُ) və haşiyə rəqəmləri (٣), (٤) latın rəqəmləri ilə əvəz olunub."
+ ],
+ "review_ts": "2026-11-29T01:14:15.927Z"
 }

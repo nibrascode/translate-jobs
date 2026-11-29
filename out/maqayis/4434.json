@@ -11,7 +11,16 @@
   "page_to": 76
  },
  "ar": "الواو والسين: كلمةٌ تدلُّ على صوتٍ غير رفيع. يقال لصوت الْحَلى: وَسْوَاسٌ. وهَمْسُ الصَّائِد وَسواسٌ. وإغواء الشّيطان ابنَ آدم وسواس.\nقال فى الصَّائد:\n[فبات] يُشْئِزُهُ ثَأْدٌ ويُسْهِرُه … تذاؤُب الرِّيحِ والوَسواسُ والهَضَبُ (٢)",
- "az": "[وس] (Vav və sin): Uca olmayan səsə dəlalət edən kəlmədir. Bəzəyin səsinə vəsvas (وَسْوَاسٌ) deyilir. Ovçunun pıçıltısı da vəsvasdır. Və şeytanın Adəm oğlunu azdırması da vəsvasdır.\nOvçu haqqında demişdir:\n[فبات] يُشْئِزُهُ ثَأْدٌ ويُسْهِرُه … تذاؤُب الريحِ والوَسواسُ والهَضَبُ (٢)",
+ "az": "[وس] (Vav və sin): Uca olmayan səsə dəlalət edən kəlmədir. Bəzək əşyasının səsinə وَسْوَاسٌ deyilir. Ovçunun pıçıltısı da وَسواسٌ adlanır. Şeytanın Adəm övladını tovlaması da وسواس-dır.\nOvçu haqqında şair demişdir:\n[فبات] يُشْئِزُهُ ثَأْدٌ ويُسْهِرُه … تذاؤُب الرِّيحِ والوَسواسُ والهَضَبُ (٢)\n([Ovçu gecələdi], nəm torpaq onu narahat edir, küləyin gah kəsib gah əsməsi, xışıltı və aramsız yağış onu oyaq saxlayırdı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "prev_az": "[وس] (Vav və sin): Uca olmayan səsə dəlalət edən kəlmədir. Bəzəyin səsinə vəsvas (وَسْوَاسٌ) deyilir. Ovçunun pıçıltısı da vəsvasdır. Və şeytanın Adəm oğlunu azdırması da vəsvasdır.\nOvçu haqqında demişdir:\n[فبات] يُشْئِزُهُ ثَأْدٌ ويُسْهِرُه … تذاؤُب الريحِ والوَسواسُ والهَضَبُ (٢)",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin tərcüməsi verilməyib."
+ ],
+ "review_ts": "2026-11-29T01:26:36.478Z"
 }

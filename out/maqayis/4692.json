@@ -11,7 +11,17 @@
   "page_to": 157
  },
  "ar": "الياء والفاء والعين: كلمةٌ تدلُّ على الارتفاع. فاليَفَاع: ما عَلَا من الأرض. ومنه يقال: أيْفَعَ الغُلامُ. إذا عَلَا شبابُه، فهو يافعٌ، ولا يقال مُوفِعٌ.",
- "az": "«يفع» (Y-F-Ə): Ucalığa dəlalət edən bir sözdür. اليَفَاعُ (əl-yəfa) – yerin uca olan hissəsidir. Eyni kökdən deyilir: «أَيْفَعَ الغُلامُ» – oğlan yaşına dolub ucaldıqda, o, «يافع» (yəfi) olur, lakin «مُوفِعٌ» (mufic) deyilmir.",
+ "az": "[يفع] ya, fa və ayn: ucalığa dəlalət edən bir sözdür. اليَفَاع (əl-yəfa) — yerin uca olan hissəsidir. Buradan deyilir: أيْفَعَ الغُلامُ (oğlan həddi-büluğa çatdı, boy atdı), o, يافع (yafi) adlanır, lakin مُوفِع (mufi) deyilmir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:57.658Z"
+ "ts": "2026-10-26T01:12:57.658Z",
+ "prev_az": "«يفع» (Y-F-Ə): Ucalığa dəlalət edən bir sözdür. اليَفَاعُ (əl-yəfa) – yerin uca olan hissəsidir. Eyni kökdən deyilir: «أَيْفَعَ الغُلامُ» – oğlan yaşına dolub ucaldıqda, o, «يافع» (yəfi) olur, lakin «مُوفِعٌ» (mufic) deyilmir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı «[يفع]» formatında verilməyib.",
+  "Hərflərin adları buraxılmışdır."
+ ],
+ "review_ts": "2026-11-29T02:05:07.458Z"
 }

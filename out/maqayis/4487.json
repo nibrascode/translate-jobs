@@ -11,7 +11,16 @@
   "page_to": 91
  },
  "ar": "الواو والحاء والراء: كلمة واحدة، هى الوَحَرة: دُوَيبَّةٌ شبه العَظَاية إِذا دبَّتْ على اللحم وَحِر، ثم شبِّه الغِلُّ فى الصَّدر بها، فيقال وَحِرَ صدره. و\nفى الحديث: «يذهب وَحَرُ صدرهِ».",
- "az": "[وحر] الواو والحاء والراء (və, ha və ra) — tək bir sözdür, o da الْوَحَرَةُ (vəhərə)dir: ətin üzərində gəzəndə əti qıcıqlandıran kərtənkələyə bənzər kiçik bir canlıdır, sonra sinədəki kin buna bənzədilmişdir və وَحِرَ صَدْرُهُ (sinəsi kinlə doldu) deyilir. Hədisdə gəlmişdir: «يَذْهَبُ وَحَرُ صَدْرِهِ» («Sinəsinin kini gedər»).",
+ "az": "[وحر]\nالواو والحاء والراء (vav, ha və ra): tək bir kəlmədir, o da الْوَحَرَةُ-dir: kərtənkələyə bənzər kiçik bir canlıdır, ətin üzərində gəzdikdə ət zəhərlənib xarab olar (وَحِرَ). Sonra sinədəki kin buna bənzədilmiş və وَحِرَ صَدْرُهُ (sinəsi kinlə doldu) deyilmişdir.\nHədisdə gəlmişdir: «يَذْهَبُ وَحَرُ صَدْرِهِ» («Sinəsinin kini gedər»).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:31.576Z"
+ "ts": "2026-10-26T01:08:31.576Z",
+ "prev_az": "[وحر] الواو والحاء والراء (və, ha və ra) — tək bir sözdür, o da الْوَحَرَةُ (vəhərə)dir: ətin üzərində gəzəndə əti qıcıqlandıran kərtənkələyə bənzər kiçik bir canlıdır, sonra sinədəki kin buna bənzədilmişdir və وَحِرَ صَدْرُهُ (sinəsi kinlə doldu) deyilir. Hədisdə gəlmişdir: «يَذْهَبُ وَحَرُ صَدْرِهِ» («Sinəsinin kini gedər»).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«إِذَا دَبَّتْ عَلَى اللَّحْمِ وَحِرَ» cümləsindəki «وَحِرَ» feli «əti qıcıqlandıran» kimi səhv tərcümə olunmuşdur (doğrusu: ət zəhərlənər, xarab olar)."
+ ],
+ "review_ts": "2026-11-29T01:43:20.078Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 130
  },
  "ar": "الواو والفاء والضاد: ثلاث كلماتٍ متباينة: الأولى أوْفَضَ إيفاضاً: أسرَعَ. وجاءَ على وَفَضْ وأوفاضٍ، أى عَجَلة.\nوالثانية الأوفاض: الفِرَق من النَّاس.\nوالثالثة الوَفْضَة: الكنانة، وجمعها وِفَاضٌ.",
- "az": "[وفض] (vəfəz / vəfəd) — الواو والفاء والضاد: ثلاث كلماتٍ متباينة (vav, fa və dad: üç fərqli kəlmədir): الأولى أوْفَضَ إيفاضاً: أسرَعَ (birincisi — ovfədə ifadan: tələsdi). وجاءَ على وَفَضْ وأوفاضٍ، أى عَجَلة (vəfəz və ovfaz üzrə gəldi, yəni tələsik). والثانية الأوفاض: الفِرَق من النَّاس (və ikincisi — ovfaz: insan dəstələridir). والثالثة الوَفْضَة: الكنانة، وجمعها وِفَاضٌ (və üçüncüsü — vəfdə: oxdanlıqdır, cəmi vifad gəlir).",
+ "az": "[وفض] (vəfəd) — الواو والفاء والضاد: ثلاث كلماتٍ متباينة (vav, fa və dad: üç fərqli kəlmədir): الأولى أوْفَضَ إيفاضاً: أسرَعَ (birincisi — ovfədə ifadən: tələsdi). وجاءَ على وَفَضْ وأوفاضٍ، أى عَجَلة (vəfəd və ovfad üzrə gəldi, yəni tələsik). والثانية الأوفاض: الفِرَق من النَّاس (və ikincisi — ovfad: insan dəstələridir). والثالثة الوَفْضَة: الكنانة، وجمعها وِفَاضٌ (və üçüncüsü — vəfdə: oxdanlıqdır, cəmi vifad gəlir).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وفض] (vəfəz / vəfəd) — الواو والفاء والضاد: ثلاث كلماتٍ متباينة (vav, fa və dad: üç fərqli kəlmədir): الأولى أوْفَضَ إيفاضاً: أسرَعَ (birincisi — ovfədə ifadan: tələsdi). وجاءَ على وَفَضْ وأوفاضٍ، أى عَجَلة (vəfəz və ovfaz üzrə gəldi, yəni tələsik). والثانية الأوفاض: الفِرَق من النَّاس (və ikincisi — ovfaz: insan dəstələridir). والثالثة الوَفْضَة: الكنانة، وجمعها وِفَاضٌ (və üçüncüsü — vəfdə: oxdanlıqdır, cəmi vifad gəlir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«ض» (dad) hərfi olan kök və sözlər səhvən «z» (zay) kimi transliterasiya edilmişdir («vəfəz», «ovfaz»)."
+ ],
+ "review_ts": "2026-11-29T02:00:24.318Z"
 }

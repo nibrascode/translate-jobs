@@ -11,7 +11,17 @@
   "page_to": 137
  },
  "ar": "الواو والكاف والباء: كلمتان تدلُّ إحداهما على الانتصاب والأخرى على ضَرب من السَّير\nالأول الوَكْب: الانتصاب. والواكِبَةُ: القائمةُ من قوائم السَّريرِ (٢) أو غيره. ومن الباب: وَكَبَ العِنَبُ: أَخَذَ فى النُّضْج. وذلك حين يمتلئُ ماءً وينضَج حَبُّه (٣)\nوالثانى الوَكَبان: مِشْيَةٌ فى دَرَجان. يقال ظَبيةٌ وَكُوبٌ. والْموكِبُ: الطَّائر إذا تهيَّأَ للطَّيَران.",
- "az": "[وكب] الواو والكاف والباء: كلمتان تدلُّ إحداهما على الانتصاب والأخرى على ضَرب من السَّير (vəva, kaf və ba: onlardan biri dik durmağa, digəri isə səyahətin və ya yerişin bir növünə dəlalət edən iki kəlmədir). الأول الوَكْب: الانتصاب (Birincisi əl-vəkb: dik durmaqdır). والواكِبَةُ: القائمةُ من قوائم السَّريرِ (٢) أو غيره (və əl-vakibə: çarpayının və ya başqasının ayaqlarından dik duranıdır). ومن الباب: وَكَبَ العِنَبُ: أَخَذَ فى النُّضْج. وذلك حين يمتلئُ ماءً وينضَج حَبُّه (٣) (və bu qapıdan olan: vəqəbəl-inəb: yetişməyə başladı. Və bu, onun su ilə dolduğu və dənəsinin yetişdiyi vaxtdır). والثانى الوَكَبان: مِشْيَةٌ فى دَرَجان. يقال ظَبيةٌ وَكُوبٌ. والْموكِبُ: الطَّائر إذا تهيَّأَ للطَّيَران (və ikincisi əl-vəkəban: addımlayaraq yeriməkdir. Deyilir: vəkub dişi ceyran. Və əl-movkib: uçmağa hazırlaşan quşdur).",
+ "az": "[وكب] «[وكب]» vav, kaf və ba: biri dik durmağa, digəri isə yerişin bir növünə dəlalət edən iki kəlmədir. Birincisi الوَكْب (əl-vakb): dik durmaqdır. والواكِبَةُ (əl-vakibə): çarpayının və ya başqa şeyin dik duran ayağıdır. Bu qapıdandır: وَكَبَ العِنَبُ (vəkəbəl-inəb): xurma və ya üzüm yetişməyə başladı. Bu, onun su ilə dolduğu və dənəsinin yetişdiyi vaxtdır. İkincisi الوَكَبان (əl-vəkəbən): yavaş-yavaş, addımlayaraq yeriməkdir. Deyilir: ظَبيةٌ وَكُوبٌ (vəkub dişi ceyran). والْموكِبُ (əl-mavkib): uçmağa hazırlaşan quşdur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:51.702Z"
+ "ts": "2026-10-26T01:11:51.702Z",
+ "prev_az": "[وكب] الواو والكاف والباء: كلمتان تدلُّ إحداهما على الانتصاب والأخرى على ضَرب من السَّير (vəva, kaf və ba: onlardan biri dik durmağa, digəri isə səyahətin və ya yerişin bir növünə dəlalət edən iki kəlmədir). الأول الوَكْب: الانتصاب (Birincisi əl-vəkb: dik durmaqdır). والواكِبَةُ: القائمةُ من قوائم السَّريرِ (٢) أو غيره (və əl-vakibə: çarpayının və ya başqasının ayaqlarından dik duranıdır). ومن الباب: وَكَبَ العِنَبُ: أَخَذَ فى النُّضْج. وذلك حين يمتلئُ ماءً وينضَج حَبُّه (٣) (və bu qapıdan olan: vəqəbəl-inəb: yetişməyə başladı. Və bu, onun su ilə dolduğu və dənəsinin yetişdiyi vaxtdır). والثانى الوَكَبان: مِشْيَةٌ فى دَرَجان. يقال ظَبيةٌ وَكُوبٌ. والْموكِبُ: الطَّائر إذا تهيَّأَ للطَّيَران (və ikincisi əl-vəkəban: addımlayaraq yeriməkdir. Deyilir: vəkub dişi ceyran. Və əl-movkib: uçmağa hazırlaşan quşdur).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adı «vəva» səhv yazılıb, «vav» olmalıdır.",
+  "«وَكَبَ العِنَبُ» transkripsiyasında «vəqəbəl-inəb» yazılıb, «vəkəbəl-inəb» olmalıdır."
+ ],
+ "review_ts": "2026-11-29T02:01:21.421Z"
 }

@@ -11,7 +11,18 @@
   "page_to": 68
  },
  "ar": "الهاء والنون والباء، ليس فيه إلاَّ هِنْبٌ: اسمُ رجلٍ. وذكر ابن دريد أن الهَنَب: الوَخامَة والثِّقَل (٤). يقال امرأة هَنْبَاء: بلهاء. قال:\n* مجنونةٌ هُنَّبَاءٌ بنتُ مجنونِ (٥) *",
- "az": "«هنب» (hənəb): Hə, nun və ba hərflərində yalnız هِنْبٌ (hinb) sözü vardır ki, bu da bir kişinin adıdır. İbn Dürid zikr etmişdir ki, الهَنَب (əl-hənəb) — ağırlıq və tənbəllikdir (٤). Deyilir ki: امرأة هَنْبَاء (hənba qadın) — ağılsız, səfeh qadındır. Şair demişdir: * مجنونةٌ هُنَّبَاءٌ بنتُ مجنونِ (٥) * (Dəli bir dəlinin qızı olan hünbəa qız).",
+ "az": "[هنب]\nالهاء والنون والباء (hə, nun və ba): bu kökdə yalnız bir kişinin adı olan هِنْبٌ (Hinb) vardır. İbn Dureyd qeyd etmişdir ki, الهَنَب (əl-hənəb): vaxamət (mədənin ağırlaşması, həzmsizlik) və ağırlıqdır (٤). Deyilir: امرأة هَنْبَاء (hənba qadın): kütbeyin, səfeh qadındır. Şair demişdir:\n* مجنونةٌ هُنَّبَاءٌ بنتُ مجنونِ (٥) *\n(«Dəli oğlu dəlinin qızı olan səfeh bir dəli qadın»).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«هنب» (hənəb): Hə, nun və ba hərflərində yalnız هِنْبٌ (hinb) sözü vardır ki, bu da bir kişinin adıdır. İbn Dürid zikr etmişdir ki, الهَنَب (əl-hənəb) — ağırlıq və tənbəllikdir (٤). Deyilir ki: امرأة هَنْبَاء (hənba qadın) — ağılsız, səfeh qadındır. Şair demişdir: * مجنونةٌ هُنَّبَاءٌ بنتُ مجنونِ (٥) * (Dəli bir dəlinin qızı olan hünbəa qız).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Başlıq formatı qaydaya uyğun deyil («[هنب]» ilə başlamalıdır).",
+  "«الوَخامَة» sözü «tənbəllik» deyil, «ağırlaşma, zərərlilik, vaxamət» deməkdir.",
+  "Abzas bölgüsü pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:23:58.000Z"
 }

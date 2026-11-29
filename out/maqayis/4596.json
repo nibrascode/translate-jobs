@@ -11,7 +11,16 @@
   "page_to": 126
  },
  "ar": "الواو والعين والسين: أصلٌ يدلُّ على سُهولةٍ فى الشئ.\nمن ذلك الوَعْساء: الأرض الليِّنةُ ذاتُ الرَّمْل. والمِيعَاسُ: الأرض لم تُوطَأُ.\nوالمُوَاعَسةُ: ضَرْبٌ من سَير الإبِلِ سَهْل. يقال: واعَسْنَا ليلتَنَا هذِهِ: أدْلَجْنا.\nولا تكون المُوَاعَسَةُ إلاَّ باللّيل.",
- "az": "[وعس] الواو والعين والسين: bir şeydə yumşaqlığa dəlalət edən əsasdır. Bunlardan الوَعْساء (əl-vəsaə): qumlu yumşaq torpaqdır. Və المِيعَاسُ (əl-mias): üzərində iz düşməmiş yer. Və المُوَاعَسَةُ (əl-müasəsə): dəvələrin yumşaq gediş növüdür. Deyirlər: واعَسْنَا ليلتَنَا هذِهِ (Biz bu gecə yolçuluq etdik və gecələdik). المُوَاعَسَةُ (müasəsə) yalnız gecə olur.",
+ "az": "[وعس] الواو والعين والسين: bir şeydə yumşaqlığa dəlalət edən əsasdır.\nBunlardandır الوَعْساء: qumlu yumşaq torpaq. Və المِيعَاسُ: üzərində ayaq basılmamış yer.\nVə المُوَاعَسَةُ: dəvələrin asan/yumşaq gediş növüdür. Deyilir: واعَسْنَا ليلتَنَا هذِهِ (bu gecə yumşaq gedişlə yol getdik), yəni أدْلَجْنا (gecə yola çıxdıq).\nالمُوَاعَسَةُ yalnız gecə olur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.842Z"
+ "ts": "2026-10-26T01:11:00.842Z",
+ "prev_az": "[وعس] الواو والعين والسين: bir şeydə yumşaqlığa dəlalət edən əsasdır. Bunlardan الوَعْساء (əl-vəsaə): qumlu yumşaq torpaqdır. Və المِيعَاسُ (əl-mias): üzərində iz düşməmiş yer. Və المُوَاعَسَةُ (əl-müasəsə): dəvələrin yumşaq gediş növüdür. Deyirlər: واعَسْنَا ليلتَنَا هذِهِ (Biz bu gecə yolçuluq etdik və gecələdik). المُوَاعَسَةُ (müasəsə) yalnız gecə olur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«أدْلَجْنا» sözü ixtisar olunmuş və ya yanlış tərcümə edilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:59:42.891Z"
 }

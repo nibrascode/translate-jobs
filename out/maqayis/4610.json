@@ -11,7 +11,16 @@
   "page_to": 130
  },
  "ar": "الواو والفاء والراء: كلمةٌ تدلُّ على كثرةٍ وتَمام. وَفَرَ الشّئُ يَفِرُ، وهو مَوفورٌ، ووَفَرَه اللّه. ومنه وَفْرةُ الشَّعر: دُون الجُمَّة. واشتقاق اسم المالِ الوَفْرِ منه. قال:\nتَمنَّيْتُ من حُبِّى بُثينَةَ أَنَّنا … على رَمَثٍ فى الشَّرْم ليس لنا وَفْرُ (١)\nوالوفْراء (٢): المزادة لم يُنْقص من أديمها شَئ.",
- "az": "[وفر] (vəfər) — الواو والفاء والراء: كلمةٌ تدلُّ على كثرةٍ وتَمام (vav, fa və ra: çoxluğa və tamlığa dəlalət edən bir kəlmədir). وَفَرَ الشّئُ يَفِرُ، وهو مَوفورٌ، ووَفَرَه اللّه (şəy yeﬁru — şey bol oldu, o məvurdur və Allah onu bol etdi). ومنه وَفْرةُ الشَّعر: دُون الجُمَّة (vəfrətüş-şəhr — cümədən az olan saç bundandır). واشتقاق اسم المالِ الوَفْرِ منه (Malın adı olan vəfr də bundan törədilmişdir). قال (Dedi): / تَمنَّيْتُ من حُبِّى بُثينَةَ أَنَّنا … على رَمَثٍ فى الشَّرْم ليس لنا وَفْرُ (١) (Bütənin sevgisindən arzuladım ki, biz... dəniz körfəzində bir sal üzərində olaq, mal-dövlətimiz də olmasın). والوفْراء (٢): المزادة لم يُنْقص من أديمها شَئ (vəfra — dərisindən heç nə əskilməmiş su tuluğudur).",
+ "az": "[وفر]\nvav, fa və ra: çoxluğa və tamlığa dəlalət edən kəlmədir. وَفَرَ الشّئُ يَفِرُ (şey çoxaldı), وهو مَوفورٌ (o çoxaldılmışdır) və ووَفَرَه اللّه (Allah onu çoxaltdı) deyilir. وَفْرةُ الشَّعر (qulaq yumşaqcağından aşağı düşməyən saç) bundandır. الوَفْر (bol mal-dövlət) adı da bundan törəmişdir. Şair demişdir:\nتَمنَّيْتُ من حُبِّى بُثينَةَ أَنَّنا … على رَمَثٍ فى الشَّرْم ليس لنا وَفْرُ (١)\n(Büseynəyə olan sevgimdən arzuladım ki, biz dəniz körfəzində bir sal üzərində olaq və heç bir mal-dövlətimiz olmasın).\nوالوفْراء (٢): dərisindən heç nə əskiltməmiş su tuluğudur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وفر] (vəfər) — الواو والفاء والراء: كلمةٌ تدلُّ على كثرةٍ وتَمام (vav, fa və ra: çoxluğa və tamlığa dəlalət edən bir kəlmədir). وَفَرَ الشّئُ يَفِرُ، وهو مَوفورٌ، ووَفَرَه اللّه (şəy yeﬁru — şey bol oldu, o məvurdur və Allah onu bol etdi). ومنه وَفْرةُ الشَّعر: دُون الجُمَّة (vəfrətüş-şəhr — cümədən az olan saç bundandır). واشتقاق اسم المالِ الوَفْرِ منه (Malın adı olan vəfr də bundan törədilmişdir). قال (Dedi): / تَمنَّيْتُ من حُبِّى بُثينَةَ أَنَّنا … على رَمَثٍ فى الشَّرْم ليس لنا وَفْرُ (١) (Bütənin sevgisindən arzuladım ki, biz... dəniz körfəzində bir sal üzərində olaq, mal-dövlətimiz də olmasın). والوفْراء (٢): المزادة لم يُنْقص من أديمها شَئ (vəfra — dərisindən heç nə əskilməmiş su tuluğudur).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Bütün ərəbcə cümlələr tərcümə mətni içərisində lüzumsuz olaraq təkrar olunub və format pozulub."
+ ],
+ "review_ts": "2026-11-29T02:00:21.219Z"
 }

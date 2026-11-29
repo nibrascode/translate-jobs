@@ -11,7 +11,16 @@
   "page_to": 78
  },
  "ar": "الواو والهمزة والدال: كلمةٌ تدلُّ على إثقال شئٍ بشئ. يقال للإبل إذا مَشَت بثَقَلِها: لها وئيدٌ. قال:\n* ما للجمالِ مشِيَهُا وَئيدَا (٣) *\nأى مشياً بِثِقَل. والموءودة من هذا، لأنَّها تُدفَن حيّة، فهى تَثْقَل بالتُّراب الذى يعلوها.\nوَأدَها يَئِدُها وَأْداً. ومن ذلك قوله (٤):\n* وأحْيَا الوَئيدَ فلم يُوأدِ (٥) *",
- "az": "[وأد] (Vav, həmzə və dal): Bir şeyi başqa bir şeylə ağırlaşdırmağa dəlalət edən kəlmədir. Dəvələr ağırlıqla yeridikdə onların nümayiş etdirdiyi yerişə vəid (وُئيدٌ) deyilir. O demişdir:\n* ما للجمالِ مشِيَهُا وَئيدَا (٣) *\nYəni ağırlıqla yerimək. Əl-məudə (الموءودة) bundan götürülmüşdür, çünki o diri-diri basdırılır, beləliklə üzərinə gələn torpaqla ağırlaşır.\nOnu diri-diri basdırdı (وَأدَها يَئِدُها وَأْداً). Və o cümlədən onun sözü (٤):\n* وأحْيَا الوَئيدَ فلم يُوأدِ (٥) *",
+ "az": "[وأد]\nالواو والهمزة والدال: Bir şeyi başqa bir şeylə ağırlaşdırmağa dəlalət edən bir kəlmədir. Dəvələr ağırlıqla yeridikdə: لها وئيدٌ (onların ağır addımlı yerişi var) deyilir. Şair demişdir:\n* ما للجمالِ مشِيَهُا وَئيدَا (٣) *\n(Dəvələrə nə olub ki, yerişləri belə ağırdır?)\nYəni ağırlıqla yerimək. Əl-məudə (الموءودة - diri-diri basdırılan qız uşağı) sözü də bundandır, çünki o diri-diri basdırılır və beləliklə üzərinə tökülən torpaqla ağırlaşır.\nوَأدَها يَئِدُها وَأْداً (onu diri-diri basdırdı). Şairin bu sözü də bundandır (٤):\n* وأحْيَا الوَئيدَ فلم يُوأدِ (٥) *\n(O, diri basdırılacaq kəsi xilas etdi və o basdırılmadı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "prev_az": "[وأد] (Vav, həmzə və dal): Bir şeyi başqa bir şeylə ağırlaşdırmağa dəlalət edən kəlmədir. Dəvələr ağırlıqla yeridikdə onların nümayiş etdirdiyi yerişə vəid (وُئيدٌ) deyilir. O demişdir:\n* ما للجمالِ مشِيَهُا وَئيدَا (٣) *\nYəni ağırlıqla yerimək. Əl-məudə (الموءودة) bundan götürülmüşdür, çünki o diri-diri basdırılır, beləliklə üzərinə gələn torpaqla ağırlaşır.\nOnu diri-diri basdırdı (وَأدَها يَئِدُها وَأْداً). Və o cümlədən onun sözü (٤):\n* وأحْيَا الوَئيدَ فلم يُوأدِ (٥) *",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir parçalarının tərcüməsi verilməmişdir."
+ ],
+ "review_ts": "2026-11-29T01:28:09.249Z"
 }

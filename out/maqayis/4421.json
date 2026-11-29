@@ -11,7 +11,19 @@
   "page_to": 67
  },
  "ar": "الهاء والميم واللام: أصلٌ واحد. أَهْمَلْتُ الشّئَ، إذا خلَّيتَ بينه وبين نَفْسِه. والهَمَلُ: السُّدَى (٣). والهَمَل: المال لا مانعَ له.\nوهَمَلَت العينُ، مثل هَمَرَتْ. واللّه أعلمُ بالصَّواب.",
- "az": "«همل» (həməl): Hə, mim və lam hərfləri tək bir əsldir. أَهْمَلْتُ الشّئَ (şeyi nəzarətsiz qoydum) — onu özbaşına buraxdığın zaman. والهَمَلُ (əl-həməl) — başlı-başına buraxılmış, faydasız şeydir. والهَمَل (əl-həməl) — qoruyucusu olmayan maldır. وهَمَلَت العينُ (göz yaşardı) — həmərət dediyi kimi. Və Allah həqiqəti daha yaxşı biləndir.",
+ "az": "[همل]\nالهاء والميم واللام (hə, mim və lam): bir əsldir. أَهْمَلْتُ الشّئَ («şeyi başlı-başına buraxdım»), onu özbaşına buraxdığın zaman deyilir. والهَمَلُ (əl-həməl): السُّدَى (faydasız, başlı-başına buraxılmış şey) deməkdir (٣). والهَمَل (əl-həməl): mane olanı (çobanı, qoruyucusu) olmayan mal-qaradır.\nوهَمَلَت العينُ («göz yaş tökdü»), هَمَرَتْ kimidir. Doğrusunu Allah daha yaxşı bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«همل» (həməl): Hə, mim və lam hərfləri tək bir əsldir. أَهْمَلْتُ الشّئَ (şeyi nəzarətsiz qoydum) — onu özbaşına buraxdığın zaman. والهَمَلُ (əl-həməl) — başlı-başına buraxılmış, faydasız şeydir. والهَمَل (əl-həməl) — qoruyucusu olmayan maldır. وهَمَلَت العينُ (göz yaşardı) — həmərət dediyi kimi. Və Allah həqiqəti daha yaxşı biləndir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Başlıq formatı qaydaya uyğun deyil («[همل]» ilə başlamalıdır).",
+  "«مثل هَمَرَتْ» ifadəsi «həmərət dediyi kimi» deyil, «هَمَرَتْ (gözün yaş tökməsi) kimidir» şəklində tərcümə edilməlidir.",
+  "Ərəbcə mətndəki haşiyə rəqəmi (٣) buraxılmışdır.",
+  "Abzas bölgüsü pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:23:57.999Z"
 }

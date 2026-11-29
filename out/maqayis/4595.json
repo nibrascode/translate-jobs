@@ -11,7 +11,17 @@
   "page_to": 126
  },
  "ar": "الواو والعين والزاء: كلمةٌ واحدةٌ فى التَّقدمةِ فى الشئ.\nيقال: وَعَزْتُ إليه: تقدَّمت فى الأمر، وأوْعَزْت كذلك، وذلك إذا تقدَّمْتَ إليه فأمَرْته به.",
- "az": "[وعز] الواو والعين والزاء: bir işdə irəli getməkdə tək sözdür. Deyirlər: وَعَزْتُ إليه (Mən ona irəli gedib əmr etdim), həmçinin أوْعَزْتُ (övəztü), bu da birinə irəli gedib əmr etdiyin zaman olur.",
+ "az": "[وعز] الواو والعين والزاء: bir işdə öncədən tapşırmaq/xəbərdar etmək mənasında tək sözdür.\nDeyilir: وَعَزْتُ إليه (işdə öncədən tapşırdım), həmçinin أوْعَزْتُ (tapşırıq verdim/xəbərdar etdim); bu da birinə irəli gedib həmin işi əmr etdiyin zaman deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.842Z"
+ "ts": "2026-10-26T01:11:00.842Z",
+ "prev_az": "[وعز] الواو والعين والزاء: bir işdə irəli getməkdə tək sözdür. Deyirlər: وَعَزْتُ إليه (Mən ona irəli gedib əmr etdim), həmçinin أوْعَزْتُ (övəztü), bu da birinə irəli gedib əmr etdiyin zaman olur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Mötərizədə azərbaycanca məna əvəzinə transkripsiya («övəztü») yazılmışdır.",
+  "Cümlənin sonundakı «فأمرته به» ifadəsi ixtisar edilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:59:42.890Z"
 }

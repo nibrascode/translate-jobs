@@ -11,7 +11,16 @@
   "page_to": 65
  },
  "ar": "الهاء والميم والدال: أصلٌ يدلُّ على خمودِ شئ. وهَمَدت النار:\nطَفِئَتْ البَتّة. وأرضٌ هامدة: لا نباتَ بها (١). ونباتٌ هامد: يابس.\nوالإهماد: الإفامة بالمكان.\nومما شذَّ عن هذا الباب قول من قال: إنَّ الإهماد: السُّرعة فى المَشْى.\nقال:\n* ما كانَ إلاَّ طَلَقُ الإهمادِ (٢) *",
- "az": "«همد» (həməd): Hə, mim və dal hərfləri bir şeyin sönməsinə dəlalət edən bir əsldir. وهَمَدت النار (od söndü): tamamilə söndü. وأرضٌ هامدة (bitkisiz torpaq): üzərində bitki olmayan torpaq (١). ونباتٌ هامد (qurumuş bitki): quru bitki. والإهماد (əl-ihmad): bir yerdə qərar tutmaq. Bu fəsildən istisna olaraq gələn söz isə İhmadın — səs-küydə və gəzintidə sürətli olmaq mənasını verdiyini söyləyənin sözüdür. Şair demişdir: * ما كانَ إلاَّ طَلَقُ الإهمادِ (٢) * (Bu, yalnız sürətli gedişin buraxılması idi).",
+ "az": "[همد] Hə, mim və dal: bir şeyin sönməsinə, yatışmasına dəlalət edən bir əsldir. وهَمَدت النار: tamamilə söndü. وأرضٌ هامدة: üzərində bitki olmayan torpaqdır (١). ونباتٌ هامد: qurumuş [bitkidir].\nوالإهماد: bir yerdə qərar tutub qalmaqdır.\nBu babdan kənara çıxan isə «əl-İhmad — yerişdə sürətdir» deyənin sözüdür. Şair demişdir:\n* ما كانَ إلاَّ طَلَقُ الإهمادِ (٢) *\n(Bu, yalnız sürətli bir qaçış dövrəsi idi).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«همد» (həməd): Hə, mim və dal hərfləri bir şeyin sönməsinə dəlalət edən bir əsldir. وهَمَدت النار (od söndü): tamamilə söndü. وأرضٌ هامدة (bitkisiz torpaq): üzərində bitki olmayan torpaq (١). ونباتٌ هامد (qurumuş bitki): quru bitki. والإهماد (əl-ihmad): bir yerdə qərar tutmaq. Bu fəsildən istisna olaraq gələn söz isə İhmadın — səs-küydə və gəzintidə sürətli olmaq mənasını verdiyini söyləyənin sözüdür. Şair demişdir: * ما كانَ إلاَّ طَلَقُ الإهمادِ (٢) * (Bu, yalnız sürətli gedişin buraxılması idi).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«السُّرعة فى المَشْى» ifadəsi «səs-küydə və gəzintidə sürətli olmaq» kimi yanlış tərcümə edilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:23:35.311Z"
 }

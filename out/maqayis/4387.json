@@ -11,7 +11,17 @@
   "page_to": 56
  },
  "ar": "الهاء والطاء والراء. يقولون الهَطْر: الضَّرب بالخشب (٢).\nوهطره يَهْطِره هَطْراً. واللّه أعلم.",
- "az": "[هطر] (hə-tə-ra): Hə, ta və ra. Deyirlər ki, «الهَطْر» (əl-hətr) — taxta ilə döyməkdir. «وهطره يَهْطِره هَطْراً» (və hətarəhu yahtiruhu hətrən). Allah daha yaxşı bilir.",
+ "az": "[هطر] (hə-tə-ra)\nHə, ta və ra. Deyirlər ki, «الهَطْر» (əl-hətr) — taxta ilə döyməkdir (٢).\n«وهطره يَهْطِره هَطْراً» (və hətarəhu yahtiruhu hətrən) — onu (taxta ilə) döydü. Allah daha yaxşı bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هطر] (hə-tə-ra): Hə, ta və ra. Deyirlər ki, «الهَطْر» (əl-hətr) — taxta ilə döyməkdir. «وهطره يَهْطِره هَطْراً» (və hətarəhu yahtiruhu hətrən). Allah daha yaxşı bilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Haşiyə rəqəmi (٢) buraxılıb.",
+  "«وهطره يَهْطِره هَطْراً» ifadəsinin tərcüməsi verilməyib."
+ ],
+ "review_ts": "2026-11-29T01:18:19.764Z"
 }

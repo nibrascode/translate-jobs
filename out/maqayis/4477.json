@@ -11,7 +11,17 @@
   "page_to": 87
  },
  "ar": "الواو والجيم * والراء كلمةٌ تدلُّ على جنسٍ من السَّقْى. ووَجَرْت الصَّبىَّ الدَّواءَ وأوجرتُه. ويستعيرونه فيقولون، أوْجَرْتُه الرُّمحَ، إذا طعنتَه فى صَدرِه:\nوالوِجار، سَرَبُ الضَّبُع، لأنَّها تَغِيب فيه كما يغيب المشروب فى الحَلْق.",
- "az": "[وجر] الواو والجيم والراء (və, cim və ra) — cins bir suvarma növünə dəlalət edən sözdür. وَجَرْتُ الصَّبِيَّ الدَّوَاءَ (uşağa dərmanı boğazından tökdüm) və أَوْجَرْتُهُ (ona içirtdim). Bunu məcazi mənada da işlədirlər və deyirlər: أَوْجَرْتُهُ الرُّمْحَ (ona sünцəni sinəsindən vurdum) – onu sinəsindən nizə ilə vurduğun zaman. وَالْوِجَارُ (vixar) — çöl donuzunun və ya kaftarın yuvası, çünki içində içki boğazda yoxa çıxdığı kimi o da orada gizlənir.",
+ "az": "[وجر]\nالواو والجيم والراء (vav, cim və ra) içirtməyin (suvarmanın) bir növünə dəlalət edən sözdür. «وَجَرْت الصَّبىَّ الدَّواءَ» və «أوجرتُه» (uşağın boğazına dərmanı tökdüm/içirtdim). Bunu məcazi mənada da işlədib deyirlər: «أوْجَرْتُه الرُّمحَ»: onu sinəsindən nizə ilə vurduğun zaman işlədilir.\n«والوِجار» (əl-vicar): kaftarın yuvasıdır, çünki kaftar içki boğazda gözdən itən kimi onun içində gözdən itir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:31.576Z"
+ "ts": "2026-10-26T01:08:31.576Z",
+ "prev_az": "[وجر] الواو والجيم والراء (və, cim və ra) — cins bir suvarma növünə dəlalət edən sözdür. وَجَرْتُ الصَّبِيَّ الدَّوَاءَ (uşağa dərmanı boğazından tökdüm) və أَوْجَرْتُهُ (ona içirtdim). Bunu məcazi mənada da işlədirlər və deyirlər: أَوْجَرْتُهُ الرُّمْحَ (ona sünцəni sinəsindən vurdum) – onu sinəsindən nizə ilə vurduğun zaman. وَالْوِجَارُ (vixar) — çöl donuzunun və ya kaftarın yuvası, çünki içində içki boğazda yoxa çıxdığı kimi o da orada gizlənir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«Sünцəni» və «vixar» sözlərində hərf təhrifləri var.",
+  "Mətndə olmadığı halda «çöl donuzunun və ya» əlavəsi edilib («سرب الضبع» yalnız kaftarın yuvasıdır)."
+ ],
+ "review_ts": "2026-11-29T01:39:09.707Z"
 }

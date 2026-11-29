@@ -11,7 +11,19 @@
   "page_to": 97
  },
  "ar": "الواو والدال والنون، فيه ثلاثُ كلماتٍ غيرِ منقاسة:\nإحداهَا الوَدْنُ (١)، وهو حُسْن القيام على العروس. يقال: أخَذُوا فى وِدانِهِ.\nوالأخرى المُودَنُ والمَوْدُون (٢). قال:\nوأمّكَ سوداءِ مودونةٌ … كأنَّ أناملَها الحُنْظُبُ (٣)\nوالكلمة الثالثة وَدَنْتُ الشَّئَ: بَلتُهُ، والأمر منه دِنْ. واتَّدَنَ: ابتَلَّ.",
- "az": "[ودن] (və-də-nə): Vov, dal və nun hərflərində qaydaya uyğun gəlməyən üç söz vardır: Biri الوَدْن (əl-vədn) – gəlinlə yaxşı davranmaq. Deyilir: أخَذُوا فى وِدانِهِ (əxəzu fi vidānihi). Digəri الْمُودَنُ والمَوْدُون (əl-mudənu vəl-məvdun) (٢). Şair demişdir: وأمّكَ سوداءِ مودونةٌ … كأنَّ أناملَها الحُنْظُبُ (٣) (və umməkə səvdəə məvdunətun... kəənnə ənamələhəl-ḥunẓubu). Üçüncü söz وَدَنْتُ الشَّئَ (vədəntuş-şəyə) – onu ıslatdım, əmr forması din (دِنْ) olur. واتَّدَنَ (vəttədənə) – ıslandı.",
+ "az": "[ودن]\n\nالواو والدال والنون (vav, dal və nun); bu kökdə qiyas olunmayan üç kəlmə vardır:\n\nBiri الوَدْنُ (١) sözüdür: gəlinə yaxşı baxmaq və onun işini gözəl tərzdə görməkdir. Deyilir: أخَذُوا فى وِدانِهِ (onun hazırlığına/qulluğuna başladılar).\n\nDigəri المُودَنُ və المَوْدُون (٢) sözləridir (bəstəboy, qısaboy, zəif yaradılışlı mənasında). Şair demişdir:\n\nوأمّكَ سوداءِ مودونةٌ … كأنَّ أناملَها الحُنْظُبُ (٣)\n\n(«Sənin anan isə qara, qısaboy bir qadındır; sanki onun barmaq ucları böcəkdir»).\n\nÜçüncü kəlmə: وَدَنْتُ الشَّئَ: onu islatdım; ondan əmr forması دِنْ şəklində gəlir. اتَّدَنَ: islandı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ودن] (və-də-nə): Vov, dal və nun hərflərində qaydaya uyğun gəlməyən üç söz vardır: Biri الوَدْن (əl-vədn) – gəlinlə yaxşı davranmaq. Deyilir: أخَذُوا فى وِدانِهِ (əxəzu fi vidānihi). Digəri الْمُودَنُ والمَوْدُون (əl-mudənu vəl-məvdun) (٢). Şair demişdir: وأمّكَ سوداءِ مودونةٌ … كأنَّ أناملَها الحُنْظُبُ (٣) (və umməkə səvdəə məvdunətun... kəənnə ənamələhəl-ḥunẓubu). Üçüncü söz وَدَنْتُ الشَّئَ (vədəntuş-şəyə) – onu ıslatdım, əmr forması din (دِنْ) olur. واتَّدَنَ (vəttədənə) – ıslandı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«أخَذُوا فى وِدانِهِ» ifadəsi tərcüməsiz qalıb.",
+  "«المُودَنُ والمَوْدُون» sözlərinin mənası (bəstəboy, zəif, qısaboy) verilməyib.",
+  "Şeir beyti tərcüməsiz qalıb.",
+  "Azərbaycan dilində «ıslatmaq», «ıslanmaq» deyil, «islatmaq», «islanmaq» yazılmalıdır."
+ ],
+ "review_ts": "2026-11-29T01:44:24.258Z"
 }

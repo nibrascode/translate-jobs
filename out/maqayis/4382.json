@@ -13,5 +13,10 @@
  "ar": "الهاء والضاد واللام ليس فيه إلاَّ الهَيضَلة، وهى الجماعة المتسلِّحة ذاتُ الجَلَبة. وربَّما قالوا للناقة العظيمة: هَيضَلة.",
  "az": "[هضل] (hə-də-lə): Hə, dad və lam hərflərində yalnız «الهَيضَلة» (əlhəyzələ) sözü vardır ki, o da səs-küylü, silahlı dəstə deməkdir. Bəzən böyük dişi dəvəyə də «هَيضَلة» (həyzələ) deyirlər.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:18:19.762Z"
 }

@@ -11,7 +11,17 @@
   "page_to": 42
  },
  "ar": "الهاء والدال والنون: أُصَيلٌ يدلُّ على سكونٍ واستقامة.\nسمعت أبا الحسن علىَّ بنَ إبراهيمَ القَطّانَ يقول: سمعت ثعلباً يقول: تهادَنَ الأمر:\nاستقام. وقال غيره: ومنه قياس الهُدْنة.\nومن الباب الرجل الهَدَان: الخاملُ لا حَرَاك به. قال:\nولا يَرعَوْن أكنافَ الهُوَينَى … إذا حَلُّوا ولا أرضَ الهُدُونِ (١)\nوهَدَّنَت المرأةُ صبِيَّها بكلامها، إذا أرادت أن يَرقد (٢). والتَّهدين: البُطء، وهو قياس الباب.",
- "az": "[هدن] (hə-də-nə): Hə, dal və nun – sükunətə və düzgünlüyə dəlalət edən kiçik bir əsasdır.\nƏbu əl-Həsən Əli ibn İbrahim əl-Qəttanın belə dediyini eşitdim: Səsləbin belə dediyini eşitdim: تهادَنَ الأمر (İş səngidi, düzəldi). Başqası isə demişdir: Hüdnənin (barışğın) ölçüsü də buradan götürülmüşdür.\nBu fəsildəndir: الرجل الهَدَان (əl-hədən kişi) – heç bir hərəkəti olmayan, zəif və miskin. Şair demişdir:\nولا يَرعَوْن أكنافَ الهُوَينَى … إذا حَلُّوا ولا أرضَ الهُدُونِ (١)\n(Onlar düşərgə salanda nə səhlənkarlığın ətrafını qoruyarlar, nə də sükunət torpağını).\nQadın öz danışığı ilə uşağını yatırmaq istədikdə: وهَدَّنَت المرأةُ صبِيَّها (Uşağı sakitləşdirdi). والتَّهدين (əl-təhdin) – yavaşlıq deməkdir, bu da bu fəslin əsas ölçüsüdür.",
+ "az": "[هدن] الهاء والدال والنون: أُصَيلٌ يدلُّ على سكونٍ واستقامة (Hə, dal və nun: sükunətə və düzgünlüyə dəlalət edən kiçik bir əsldir).\nسمعت أبا الحسن علىَّ بنَ إبراهيمَ القَطّانَ يقول: سمعت ثعلباً يقول: تهادَنَ الأمر: استقام (Əbu əl-Həsən Əli ibn İbrahim əl-Qəttanın belə dediyini eşitdim: Sələbin belə dediyini eşitdim: تهادَنَ الأمر – iş sakitləşdi, düzəldi). وقال غيره: ومنه قياس الهُدْنة (Başqası isə demişdir: الهُدْنة (əl-hudnə – barışığın) qiyası da buradandır).\nومن الباب الرجل الهَدَان: الخاملُ لا حَرَاك به (Bu fəsildəndir الرجل الهَدَان (əl-hədan kişi): heç bir hərəkəti olmayan, süst və avam). قال (Dedi):\nولا يَرعَوْن أكنافَ الهُوَينَى … إذا حَلُّوا ولا أرضَ الهُدُونِ (١) (Onlar düşərgə salanda nə rahatlığın ətrafını qoruyarlar, nə də sükunət torpağını).\nوهَدَّنَت المرأةُ صبِيَّها بكلامها، إذا أرادت أن يَرقد (٢) (Qadın uşağını yatırmaq istədikdə öz danışığı ilə onu sakitləşdirdikdə هَدَّنَت المرأةُ صبِيَّها deyilir). والتَّهدين: البُطء، وهو قياس الباب (التَّهدين (ət-təhdin): yavaşlıq deməkdir və bu, fəslin qiyasıdır).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:18.928Z"
+ "ts": "2026-10-26T01:06:18.928Z",
+ "prev_az": "[هدن] (hə-də-nə): Hə, dal və nun – sükunətə və düzgünlüyə dəlalət edən kiçik bir əsasdır.\nƏbu əl-Həsən Əli ibn İbrahim əl-Qəttanın belə dediyini eşitdim: Səsləbin belə dediyini eşitdim: تهادَنَ الأمر (İş səngidi, düzəldi). Başqası isə demişdir: Hüdnənin (barışğın) ölçüsü də buradan götürülmüşdür.\nBu fəsildəndir: الرجل الهَدَان (əl-hədən kişi) – heç bir hərəkəti olmayan, zəif və miskin. Şair demişdir:\nولا يَرعَوْن أكنافَ الهُوَينَى … إذا حَلُّوا ولا أرضَ الهُدُونِ (١)\n(Onlar düşərgə salanda nə səhlənkarlığın ətrafını qoruyarlar, nə də sükunət torpağını).\nQadın öz danışığı ilə uşağını yatırmaq istədikdə: وهَدَّنَت المرأةُ صبِيَّها (Uşağı sakitləşdirdi). والتَّهدين (əl-təhdin) – yavaşlıq deməkdir, bu da bu fəslin əsas ölçüsüdür.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Məşhur dilçi «ثعلب» (Sələb) adı səhvən «Səsləb» kimi yazılıb.",
+  "«الهَدَان» sözü səhvən «əl-hədən» kimi transkripsiya edilib, «barışığın» sözü isə «barışğın» kimi pozulub."
+ ],
+ "review_ts": "2026-11-29T01:14:40.063Z"
 }

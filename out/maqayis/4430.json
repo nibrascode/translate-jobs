@@ -11,7 +11,17 @@
   "page_to": 75
  },
  "ar": "الواو والجيم ليس إلاّ «وَجّ» بلدُ الطَّائِفِ (١). و\nفى الحديث:\n«آخِر وطأة وطِئَها اللّه تعالى بوَجّ». يريد غَزَاةَ (٢) الطَّائف:",
- "az": "[وج] (Vav və cim). Başqa heç nə yoxdur, yalnız «وَجّ» (Vəcc) — Taif şəhəridir (١).\nVə hədisdə:\n«آخِر وطأة وطِئَها اللّه تعالى بوَجّ» (Uca Allahın Vəccidə basdığı son ayaq izi). O, Taif (٢) qəzəsini qəsd edir:",
+ "az": "[وج]\nالواو والجيم ليس إلاّ «وَجّ» بلدُ الطَّائِفِ (١). و\nفى الحديث:\n«آخِر وطأة وطِئَها اللّه تعالى بوَجّ» (Uca Allahın Vəccdətə etdiyi son tapdama/zərbə). Taif qəzvəsini (٢) nəzərdə tutur:",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "prev_az": "[وج] (Vav və cim). Başqa heç nə yoxdur, yalnız «وَجّ» (Vəcc) — Taif şəhəridir (١).\nVə hədisdə:\n«آخِر وطأة وطِئَها اللّه تعالى بوَجّ» (Uca Allahın Vəccidə basdığı son ayaq izi). O, Taif (٢) qəzəsini qəsd edir:",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«وطأة» sözü «ayaq izi» deyil, «tapdama / basma / zərbə» deməkdir.",
+  "«qəzəsini» sözü «qəzvəsini» olmalıdır."
+ ],
+ "review_ts": "2026-11-29T01:34:12.615Z"
 }

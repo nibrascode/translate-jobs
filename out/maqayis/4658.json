@@ -13,5 +13,7 @@
  "ar": "الواو والميم والقاف: كلمةٌ واحدة، وهى الوَمَق: الحُبُّ.\nوَمِق يَمِق. والمِقَةُ الاسم أيضاً.",
  "az": "«ومق» (vəməq). Vəv, mim və qaf: tək bir kəlmədir, o da اَلْوَمَقُ (vəməq) — sevgi deməkdir. وَمِقَ يَمِقُ (vəmِqə yəməq). Həmçinin اَلْمِقَةُ (miqə) isimdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:17.060Z"
+ "ts": "2026-10-26T01:12:17.060Z",
+ "review_attempts": 1,
+ "review_last_error": "«[kök]» ilə başlamır"
 }

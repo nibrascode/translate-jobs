@@ -11,7 +11,18 @@
   "page_to": 155
  },
  "ar": "الياء والزاء والنون. ليس فيه إلا ذو يَزَن، من ملوك حِمْيَرَ، ينسب إليه الرِّماح، فيقال يَزَنيّة وأَزَنيَّة.",
- "az": "«يزن» (Y-Z-N): Burada yalnız Həmin-yön krallarından olan ذو يَزَن (Zü-Yəzən) vardır; nizələr ona nisbət edilir, buna görə də «يَزَنيّة» (yəzəniyyə) və «أَزَنيَّة» (əzəniyyə) deyilir.",
+ "az": "[يزن] ya, za və nun: burada yalnız Himyər hökmdarlarından olan ذو يَزَن (Zü-Yəzən) vardır; nizələr ona nisbət edilir, buna görə də يَزَنيّة (yəzəniyyə) və أَزَنيَّة (əzəniyyə) deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:57.658Z"
+ "ts": "2026-10-26T01:12:57.658Z",
+ "prev_az": "«يزن» (Y-Z-N): Burada yalnız Həmin-yön krallarından olan ذو يَزَن (Zü-Yəzən) vardır; nizələr ona nisbət edilir, buna görə də «يَزَنيّة» (yəzəniyyə) və «أَزَنيَّة» (əzəniyyə) deyilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı «[يزن]» formatında verilməyib.",
+  "Hərflərin adları verilməyib.",
+  "«حِمْيَر» tayfa/dövlət adı «Həmin-yön» kimi yanlış tərcümə olunub."
+ ],
+ "review_ts": "2026-11-29T02:05:07.457Z"
 }

@@ -13,5 +13,7 @@
  "ar": "الواو والميم والضاد: كلمةٌ تدلُّ على لَمَعانِ شئ. يقال:\nوَمَض البَرقُ وَمِيضاً، وأوْمَضَ إيماضاً. وأوْمَضَ بعينِه من هذا.",
  "az": "«ومض» (vəməz/vəmədh - ض). Vəv, mim və dad: bir şeyin parıldamasına dəlalət edən bir kəlmədir. Deyilir: وَمَضَ الْبَرْقُ وَمِيضاً (vəməzəl-barqu vəmiðan) və أَوْمَضَ إِيمَاضاً (əvməzə imazan). Gözü ilə إِيمَاضٌ (imaz) etməsi də bundandır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:17.060Z"
+ "ts": "2026-10-26T01:12:17.060Z",
+ "review_attempts": 1,
+ "review_last_error": "«[kök]» ilə başlamır"
 }

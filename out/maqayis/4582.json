@@ -11,7 +11,16 @@
   "page_to": 122
  },
  "ar": "الواو والطاء والسين: كلمةٌ واحدة تدلُّ على وَطْءِ شئٍ حتَّى ينهزم. ويقال: وَطَسْتُ الأرضَ برِجْلِى أَطِسُها وطْساً، أى هزَمْتُ فيها هزمةً.\nوالوَطِيس: التَّنُّور، منه لأنّه كالهَزْم فى الأرضِ. وبعبَّر [به] عن الأمر الشّديد.",
- "az": "[وطس] الواو والطاء والسين: bir şeyin məğlub olana qədər tapdalanmasına dəlalət edən tək bir sözdür. Deyirlər: وَطَسْتُ الأرضَ برِجْلِى أَطِسُها وطْساً (Ayağımla yeri tapdaladım), yəni orada bir çökəklik əmələ gətirdim. Və الوَطِيس (əl-vatis): təndirdir, yer üzərindəki çökəkliyə bənzədiyi üçün belə adlandırılmışdır. Bununla şiddətli iş nəzərdə tutulur.",
+ "az": "[وطس] الواو والطاء والسين: bir şeyin batıb-çökənə qədər tapdalanmasına dəlalət edən tək bir sözdür. Deyirlər: وَطَسْتُ الأرضَ برِجْلِى أَطِسُها وطْساً (Ayağımla yeri tapdaladım), yəni orada bir çökəklik əmələ gətirdim. الوَطِيس (təndir) də bundandır, çünki o da torpaqdakı çökəklik kimidir. Bununla şiddətli iş nəzərdə tutulur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.841Z"
+ "ts": "2026-10-26T01:11:00.841Z",
+ "prev_az": "[وطس] الواو والطاء والسين: bir şeyin məğlub olana qədər tapdalanmasına dəlalət edən tək bir sözdür. Deyirlər: وَطَسْتُ الأرضَ برِجْلِى أَطِسُها وطْساً (Ayağımla yeri tapdaladım), yəni orada bir çökəklik əmələ gətirdim. Və الوَطِيس (əl-vatis): təndirdir, yer üzərindəki çökəkliyə bənzədiyi üçün belə adlandırılmışdır. Bununla şiddətli iş nəzərdə tutulur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«حتَّى ينهزم» ifadəsi «məğlub olana qədər» kimi yanlış tərcümə olunmuşdur (burada batmaq, çökmək mənasındadır)"
+ ],
+ "review_ts": "2026-11-29T01:58:40.027Z"
 }

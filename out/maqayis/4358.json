@@ -11,7 +11,18 @@
   "page_to": 48
  },
  "ar": "الهاء والراء والفاء. يقولون: الهَرْف كالهَذَبَان بالثَّناء على الإنسان إعجاباً به. يقولون: «لا تَهْرِفْ بما لا تَعْرِف». ويقولون: هَرَّفَت (٤) النّخْلَةُ، إذا عجَّلت إتاءَهَا. وما أُرَى هذه الكلمةَ عربيّة.",
- "az": "«هرف» — الهاء والراء والفاء (hə, ra və fə). Deyirlər ki: الهَرْف (hərf) — bir insana heyranlıqdan dolayı həddindən artıq təriflər yağdırmaqdır. Deyirlər: «لا تَهْرِفْ بما لا تَعْرِف» («Bilmədiyin şey barədə təriflər yağdırma»). Deyirlər: هَرَّفَت النّخْلَةُ (xurma ağacı məhsulunu tez yetişdirdi). Mən bu kəlmənin ərəbcə olduğunu güman etmirəm.",
+ "az": "[هرف] Hə, ra və fa. Deyirlər ki: الهَرْف (hərf) — bir insana heyranlıqdan ötrü həddindən artıq təriflər yağdırmaq (sayıqlamaq kimi). Deyirlər: «لا تَهْرِفْ بما لا تَعْرِف» («Bilmədiyin şey barədə təriflər yağdırma»). Deyirlər: هَرَّفَت (٤) النّخْلَةُ (xurma ağacı məhsulunu tez yetişdirdi). Mən bu kəlmənin ərəbcə olduğunu güman etmirəm.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:39.865Z"
+ "ts": "2026-10-26T01:06:39.865Z",
+ "prev_az": "«هرف» — الهاء والراء والفاء (hə, ra və fə). Deyirlər ki: الهَرْف (hərf) — bir insana heyranlıqdan dolayı həddindən artıq təriflər yağdırmaqdır. Deyirlər: «لا تَهْرِفْ بما لا تَعْرِف» («Bilmədiyin şey barədə təriflər yağdırma»). Deyirlər: هَرَّفَت النّخْلَةُ (xurma ağacı məhsulunu tez yetişdirdi). Mən bu kəlmənin ərəbcə olduğunu güman etmirəm.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə «[هرف]» formatında başlamalıdır.",
+  "Türkiyə türkcəsinə məxsus «dolayı» sözü işlədilib və «كالهَذَبَان» hissəsi buraxılıb.",
+  "«(٤)» haşiyə rəqəmi buraxılıb."
+ ],
+ "review_ts": "2026-11-29T01:17:02.427Z"
 }

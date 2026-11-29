@@ -11,7 +11,16 @@
   "page_to": 139
  },
  "ar": "الواو والكاف والسين: كلمةٌ تدلُّ على نَقصٍ وخُسْران.\nفالوَكْس: النَّقْص. وَكَسْتُه: نَقَصْتُه. ووُكِسَ الرّجلُ وأُوكِسَ: خَسِر.\nوبَرَأت الشّجَّةُ على وَكْسٍ، إذا لم يتمَّ بُرؤُها.",
- "az": "[وكس] الواو والكاف والسين: كلمةٌ تدلُّ على نَقصٍ وخُسْران (vəva, kaf və sin: əskilməyə və zərərə dəlalət edən kəlmədir). فالوَكْس: النَّقْص (və əl-vəks: əskilməkdir). وَكَسْتُه: نَقَصْتُه (vəkəstühu: onu əskiltdim). ووُكِسَ الرّجلُ وأُوكِسَ: خَسِر (və vukisər-raculu və övkisə: kişi zərər çəkdi). وبَرَأت الشّجَّةُ على وَكْسٍ، إذا لم يتمَّ بُرؤُها (və yara tam sağalmadıqda əl-vəks üzərində sağaldı).",
+ "az": "[وكس] Vav, kaf və sin əskikliyə və zərərə dəlalət edən bir kəlmədir. فالوَكْسُ (əskiklikdir). وَكَسْتُهُ (onu əskiltdim). ووُكِسَ الرَّجُلُ وَأُوكِسَ (kişi zərər çəkdi/zərər etdi). وبَرَأَتِ الشَّجَّةُ عَلَى وَكْسٍ (baş yarası tam bərpa olunmadan, əskiklik üzrə sağaldı), o zaman ki, onun sağalması tamamlanmasın.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:51.702Z"
+ "ts": "2026-10-26T01:11:51.702Z",
+ "prev_az": "[وكس] الواو والكاف والسين: كلمةٌ تدلُّ على نَقصٍ وخُسْران (vəva, kaf və sin: əskilməyə və zərərə dəlalət edən kəlmədir). فالوَكْس: النَّقْص (və əl-vəks: əskilməkdir). وَكَسْتُه: نَقَصْتُه (vəkəstühu: onu əskiltdim). ووُكِسَ الرّجلُ وأُوكِسَ: خَسِر (və vukisər-raculu və övkisə: kişi zərər çəkdi). وبَرَأت الشّجَّةُ على وَكْسٍ، إذا لم يتمَّ بُرؤُها (və yara tam sağalmadıqda əl-vəks üzərində sağaldı).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Tərcümə formatında ərəb sözlərinin oxunuşu mötərizə içində verilərək üslub qaydaları pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T02:02:16.079Z"
 }

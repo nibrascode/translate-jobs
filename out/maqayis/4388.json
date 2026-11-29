@@ -11,7 +11,16 @@
   "page_to": 56
  },
  "ar": "الهاء والعين والراء وهذا لا يكون إلاَّ بدخيل (٣). يقولون:\nالهَيْعَرَة: النزِقة من النِّساء. والهَيعَرة: الغُول. والهَيْعَرُور: الدَّاهية.",
- "az": "[هعر] (hə-ə-ra): Hə, eyn və ra hərfləri, bu da ancaq başqa dildən gəlmə (dəxil) ola bilər. Deyirlər: «الهَيْعَرَة» (əl-həyərə) — yüngülxasiyyət qadın. «الهَيعَرة» (əl-həyərə) — qulyabanı. «الهَيْعَرُور» (əl-həyərur) — fəlakət, böyük bəla.",
+ "az": "[هعر] (hə-ə-ra)\nHə, eyn və ra hərfləri, bu da ancaq başqa dildən gəlmə (dəxil) (٣) ola bilər. Deyirlər:\n«الهَيْعَرَة» (əl-həyərə) — yüngülxasiyyət qadın. «الهَيعَرة» (əl-həyərə) — qulyabanı. «الهَيْعَرُور» (əl-həyərur) — fəlakət, böyük bəla.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هعر] (hə-ə-ra): Hə, eyn və ra hərfləri, bu da ancaq başqa dildən gəlmə (dəxil) ola bilər. Deyirlər: «الهَيْعَرَة» (əl-həyərə) — yüngülxasiyyət qadın. «الهَيعَرة» (əl-həyərə) — qulyabanı. «الهَيْعَرُور» (əl-həyərur) — fəlakət, böyük bəla.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Haşiyə rəqəmi (٣) buraxılıb."
+ ],
+ "review_ts": "2026-11-29T01:18:19.764Z"
 }

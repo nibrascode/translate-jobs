@@ -11,7 +11,16 @@
   "page_to": 55
  },
  "ar": "الهاء والضاد والباء يدلُّ على اتِّساعٍ وكَثرةٍ وفيض. منه الهَضْبة: المَطْرة العظيمةُ القطْر. والهِضَبُّ: الفَرسُ الكثير العَرَق. وهَضَباتٌ طُوَالات. [والهَضْبَة (٣)]: الأكَمَة * الملساء واللّه أعلم بالصواب.",
- "az": "[هضب] (hə-də-bə): Hə, dad və ba hərfləri genişliyə, çoxluğa və bolluğa dəlalət edir. Bunlardan biri «الهَضْبة» (əl-hədbə) — iri damlalı böyük yağışdır. «الهِضَبُّ» (əl-hidəbb) — çox tərləyən at. «هَضَباتٌ طُوَالات» (hədəbatun tuwalat) — uzun yüksəkliklər. [والهَضْبَة] (vəl-hədbə) — hamar təpədir, ən doğrusunu Allah bilir.",
+ "az": "[هضب] (hə-də-bə)\nHə, dad və ba hərfləri genişliyə, çoxluğa və bolluğa dəlalət edir. Bunlardan biri «الهَضْبة» (əl-hədbə) — iri damlalı böyük yağışdır. «الهِضَبُّ» (əl-hidəbb) — çox tərləyən at. «هَضَباتٌ طُوَالات» (hədəbatun tuwalat) — uzun yüksəkliklər. [والهَضْبَة (٣)] (vəl-hədbə) — hamar təpədir, ən doğrusunu Allah bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هضب] (hə-də-bə): Hə, dad və ba hərfləri genişliyə, çoxluğa və bolluğa dəlalət edir. Bunlardan biri «الهَضْبة» (əl-hədbə) — iri damlalı böyük yağışdır. «الهِضَبُّ» (əl-hidəbb) — çox tərləyən at. «هَضَباتٌ طُوَالات» (hədəbatun tuwalat) — uzun yüksəkliklər. [والهَضْبَة] (vəl-hədbə) — hamar təpədir, ən doğrusunu Allah bilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Haşiyə rəqəmi (٣) buraxılıb."
+ ],
+ "review_ts": "2026-11-29T01:18:19.763Z"
 }

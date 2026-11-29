@@ -11,7 +11,18 @@
   "page_to": 20
  },
  "ar": "الهاء والواو واللام: كلمتانِ تدلُّ إحداهما على مخافةٍ، والأخرى على تحسينٍ وزِينة.\nفالأولى: الهوْل، وهى المخافة. وهالَنِى الشَّيءُ يهُولُنى. ومكانٌ مَهالٌ:\nذو هَوْل. قال الهذلى (٢):\nأجاز إليْنا على بُعده … مهاوِىَ خَرق مَهَابٍ مَهَالِ\nوالتَّهاويل: ما هالَكَ من شئ. وهَوَّلُوا على الرّجل: حَلَّفوه عند نارٍ يهوِّلون بها عليه. قال أوس:\n* كما صَدَّ عن نارِ المهَوِّل حالِفُ (٣) *\nوالأُخرى قولهم لزِينة الوَشْىِ: تَهَاويل، ويقال هَوَّلتِ المرأةُ: تزيَّنت بحَلْيها.",
- "az": "[هول] (Hol): Hə, vav və lam: iki sözdür, bunlardan biri qorxuya, diğəri isə gözəlləşdirməyə və bəzəyə dəlalət edir.\n\nBirincisi: الْهَوْل (əl-həvl), yəni qorxu. ويهولني الشيء يهولني (Həylənif-şəyü yuhulüni: Şey məni qorxutdu). و مكان مهال (məkanun məhal): qorxulu yer. Hüzəli (2) demişdir:\n\nأجاز إليْنا على بُعده … مهاوِىَ خَرق مَهَابٍ مَهَالِ\n(Uzaqlığına baxmayaraq bizə tərəf keçdi… uzaq, qorxulu, dəhşətli uçurumlardan).\n\nالتَّهاويل (ət-təhavil): səni qorxudan hər bir şey. وهَوَّلُوا على الرّجل (həvvəlü əla-r-raculi): kişini qorxutmaq üçün atəş yanında and içdirdilər. Avs demişdir:\n\n* كما صَدَّ عن نارِ المهَوِّل حالِفُ (3) *\n(Necə ki, qorxudanın atəşindən and içən üz döndərdi).\n\nİkincisi isə naxışın bəzəyinə verdikləri تَهَاويل (təhavil) sözüdür. Və deyilir ki, هَوَّلتِ المرأةُ (həvvələti-l-mərətu): qadın zinətləri ilə bəzəndi.",
+ "az": "[هول]\nHə, vav və lam: iki kəlmədir, bunlardan biri qorxuya, diğəri isə gözəlləşdirməyə və bəzəyə dəlalət edir.\nBirincisi: الهوْل (həvl), yəni qorxu. وهالَنِى الشَّيءُ يهُولُنى (şey məni qorxutdu). ومكانٌ مَهالٌ (məhal yer): qorxulu yer. Hüzəli (٢) demişdir:\nأجاز إليْنا على بُعده … مهاوِىَ خَرق مَهَابٍ مَهَالِ\n(Uzaqlığına baxmayaraq bizə tərəf keçdi… uzaq, qorxulu, dəhşətli uçurumlardan).\nالتَّهاويل (təhavil): səni qorxudan hər bir şey. وهَوَّلُوا على الرّجل (kişini qorxutdular): onu qorxutmaq üçün atəş yanında and içdirdilər. Avs demişdir:\n* كما صَدَّ عن نارِ المهَوِّل حالِفُ (٣) *\n(Necə ki, qorxudanın atəşindən and içən üz döndərdi).\nİkincisi isə naxışın bəzəyinə verdikləri تَهَاويل (təhavil) sözüdür. Və deyilir ki, هَوَّلتِ المرأةُ (qadın təhvil etdi): zinətləri ilə bəzəndi.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.936Z"
+ "ts": "2026-10-26T01:05:08.936Z",
+ "prev_az": "[هول] (Hol): Hə, vav və lam: iki sözdür, bunlardan biri qorxuya, diğəri isə gözəlləşdirməyə və bəzəyə dəlalət edir.\n\nBirincisi: الْهَوْل (əl-həvl), yəni qorxu. ويهولني الشيء يهولني (Həylənif-şəyü yuhulüni: Şey məni qorxutdu). و مكان مهال (məkanun məhal): qorxulu yer. Hüzəli (2) demişdir:\n\nأجاز إليْنا على بُعده … مهاوِىَ خَرق مَهَابٍ مَهَالِ\n(Uzaqlığına baxmayaraq bizə tərəf keçdi… uzaq, qorxulu, dəhşətli uçurumlardan).\n\nالتَّهاويل (ət-təhavil): səni qorxudan hər bir şey. وهَوَّلُوا على الرّجل (həvvəlü əla-r-raculi): kişini qorxutmaq üçün atəş yanında and içdirdilər. Avs demişdir:\n\n* كما صَدَّ عن نارِ المهَوِّل حالِفُ (3) *\n(Necə ki, qorxudanın atəşindən and içən üz döndərdi).\n\nİkincisi isə naxışın bəzəyinə verdikləri تَهَاويل (təhavil) sözüdür. Və deyilir ki, هَوَّلتِ المرأةُ (həvvələti-l-mərətu): qadın zinətləri ilə bəzəndi.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "وهالَنِى الشَّيءُ يهُولُنى ifadəsi ərəbcə 'ويهولني الشيء يهولني' və transkripsiyada 'Həylənif-şəyü yuhulüni' kimi ciddi şəkildə pozulub.",
+  "الهوْل və ومكانٌ مَهالٌ sözlərinin ərəbcə yazılışı və hərəkələri dəyişdirilib.",
+  "Haşiyə rəqəmləri (٢), (٣) latın rəqəmləri ilə əvəz olunub."
+ ],
+ "review_ts": "2026-11-29T01:14:15.928Z"
 }

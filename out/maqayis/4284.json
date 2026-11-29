@@ -11,7 +11,17 @@
   "page_to": 21
  },
  "ar": "الهاء والواو والميم كلمة. يقولون: هَوَّمَ الرّجُل، إذا هزَّ رأسَه من النُّعاس. وقد هَوَّمْنا. قال:\n* ما تَطعم العينُ نوماً غيرَ تَهويمِ (١) *",
- "az": "[هوم] (Hom): Hə, vav və mim bir sözdür. Deyirlər ki, هَوَّمَ الرّجُلُ (həvvəmə-r-raculu): kişi yuxulamaqdan başını tərpətdi. Və biz də yuxuladıq. Şair demişdir:\n\n* ما تَطعم العينُ نوماً غيرَ تَهويمِ (1) *\n(Göz təhovimdən – mürgüləməkdən başqa bir yuxu dadmaz).",
+ "az": "[هوم]\nHə, vav və mim bir kəlmədir. Deyirlər ki, هَوَّمَ الرّجُل (kişi təhvim etdi): yuxulamaqdan başını tərpətdi. وقد هَوَّمْنا (və biz də mürgülədik). Şair demişdir:\n* ما تَطعم العينُ نوماً غيرَ تَهويمِ (١) *\n(Göz təhvimdən – mürgüləməkdən başqa bir yuxu dadmaz).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:05:08.936Z"
+ "ts": "2026-10-26T01:05:08.936Z",
+ "prev_az": "[هوم] (Hom): Hə, vav və mim bir sözdür. Deyirlər ki, هَوَّمَ الرّجُلُ (həvvəmə-r-raculu): kişi yuxulamaqdan başını tərpətdi. Və biz də yuxuladıq. Şair demişdir:\n\n* ما تَطعم العينُ نوماً غيرَ تَهويمِ (1) *\n(Göz təhovimdən – mürgüləməkdən başqa bir yuxu dadmaz).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "تَهويمِ sözü 'təhovim' kimi səhv yazılıb, هَوَّمَ الرّجُل sözünün hərəkəsi dəyişdirilib və وقد هَوَّمْنا ifadəsi ərəb qrafikası ilə verilməyib.",
+  "Haşiyə rəqəmi (١) latın rəqəmi ilə verilib."
+ ],
+ "review_ts": "2026-11-29T01:14:15.928Z"
 }

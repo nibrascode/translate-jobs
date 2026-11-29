@@ -11,7 +11,17 @@
   "page_to": 132
  },
  "ar": "الواو والقاف والتاء: أصلٌ يدلُّ على حَدِّ شئٍ وكُنْهه فى زمان وغيرِه. منه الوقْت: الزَّمان المعلوم: والموقوت: الشَّئ المحدود. [و] المِيقاتُ:\nالمصير للوَقْت. وقَتَ له كذا ووَقَّته، أى حدَّدَه. قال اللّه ﷿: ﴿إِنَّ اَلصَّلاةَ كانَتْ عَلَى اَلْمُؤْمِنِينَ كِتاباً مَوْقُوتاً﴾.",
- "az": "[وقت] (vəqt) — الواو والقاف والتاء: أصلٌ يدلُّ على حَدِّ شئٍ وكُنْهه فى زمان وغيرِه (vav, qaf və tə: zaman və başqa şeylərdə bir şeyin həddinə və mahiyyətinə dəlalət edən əsöldür). منه الوقْت: الزَّمان المعلوم: والموقوت: الشَّئ المحدود (vəqt — məlum zaman bundandır; movquq — məhdud şeydir). [و] المِيقاتُ: المصير للوَقْت (Və miqat — vaxtın gəlib çatdığı yerdir). وقَتَ له كذا ووَقَّته، أى حدَّدَه (vəqətə ləhu kəza və vəqqətəhu — ona filan vaxtı təyin etdi, yəni məhdudlaşdırdı). قال اللّه ﷿: ﴿إِنَّ اَلصَّلاةَ كانَتْ عَلَى اَلْمُؤْمِنِينَ كِتاباً مَوْقُوتاً﴾ (Uca Allah buyurdu: ﴿Şübhəsiz ki, namaz möminlərə vaxtı müəyyən edilmiş bir fərzdir﴾).",
+ "az": "[وقت] (vəqt) — الواو والقاف والتاء: أصلٌ يدلُّ على حَدِّ شئٍ وكُنْهه فى زمان وغيرِه (vav, qaf və ta: zaman və başqa şeylərdə bir şeyin həddinə və mahiyyətinə dəlalət edən əsöldür). منه الوقْت: الزَّمان المعلوم: والموقوت: الشَّئ المحدود (vəqt — məlum zaman bundandır; movqut — məhdud şeydir). [و] المِيقاتُ: المصير للوَقْت (Və miqat — vaxtın gəlib çatdığı yerdir). وقَتَ له كذا ووَقَّته، أى حدَّدَه (vəqətə ləhu kəza və vəqqətəhu — ona filan vaxtı təyin etdi, yəni məhdudlaşdırdı). قال اللّه ﷿: ﴿إِنَّ اَلصَّلاةَ كانَتْ عَلَى اَلْمُؤْمِنِينَ كِتاباً مَوْقُوتاً﴾ (Uca Allah buyurdu: ﴿إِنَّ اَلصَّلاةَ كانَتْ عَلَى اَلْمُؤْمِنِينَ كِتاباً مَوْقُوتاً﴾ mənaca tərcümə: «Şübhəsiz ki, namaz möminlərə vaxtı müəyyən edilmiş bir fərzdir»).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وقت] (vəqt) — الواو والقاف والتاء: أصلٌ يدلُّ على حَدِّ شئٍ وكُنْهه فى زمان وغيرِه (vav, qaf və tə: zaman və başqa şeylərdə bir şeyin həddinə və mahiyyətinə dəlalət edən əsöldür). منه الوقْت: الزَّمان المعلوم: والموقوت: الشَّئ المحدود (vəqt — məlum zaman bundandır; movquq — məhdud şeydir). [و] المِيقاتُ: المصير للوَقْت (Və miqat — vaxtın gəlib çatdığı yerdir). وقَتَ له كذا ووَقَّته، أى حدَّدَه (vəqətə ləhu kəza və vəqqətəhu — ona filan vaxtı təyin etdi, yəni məhdudlaşdırdı). قال اللّه ﷿: ﴿إِنَّ اَلصَّلاةَ كانَتْ عَلَى اَلْمُؤْمِنِينَ كِتاباً مَوْقُوتاً﴾ (Uca Allah buyurdu: ﴿Şübhəsiz ki, namaz möminlərə vaxtı müəyyən edilmiş bir fərzdir﴾).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الموقوت» sözünün transliterasiyası yanlış olaraq «movquq» yazılmışdır.",
+  "Quran ayəsinin tərcüməsində «mənaca tərcümə:» qeydi buraxılmışdır."
+ ],
+ "review_ts": "2026-11-29T02:00:24.320Z"
 }

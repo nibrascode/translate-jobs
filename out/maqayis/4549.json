@@ -11,7 +11,17 @@
   "page_to": 112
  },
  "ar": "الواو والشين والظاء: قياسٌ واحد، وهو إلصاقُ شئِ بشئٍ ليس منه. والوَشِيظ: عُظَيم يكون زيادةً فى العَظْم الصَّميم، ولذلك يقال لمن انتَمَى (٢) إلى قومٍ ليس منهم: وَشِيظ. وَشَظْتُ الفَأسَ أشِظُها: ضَيَّقْت خُرْتَها من عَيْر (٣) نِصابها. واللّه أعلم بالصواب.",
- "az": "«وشظ» الواو والشين والظاء (vav, şin və za): bir şeyə aid olmayanı ona yapışdırmaq mənasında tək bir qiyasdır. الوَشِيظ (əl-vəşiz) - əsl sümükdəartıq olan kiçik sümükdür. Məhz buna görə özlərindən olmayan bir qövmə nisbət olunan kəsə وَشِيظ (vəşiz) deyilir. وَشَظْتُ الفَأسَ أشِظُها (vəşəztü əl-fə’sə əşizuhə) - balta sapının gözündən (deşiyindən) baltanın gözünü daraltdım (٣). Doğrusunu Allah bilir.",
+ "az": "[وشظ]\nالواو والشين والظاء (vav, şin və za): bir şeyi ona aid olmayan başqa bir şeyə yapışdırmaq mənasını verən bir qiyasdır.\nالوَشِيظ: əsl sümüyə bitişən artıq kiçik sümükdür. Məhz buna görə özlərindən olmadığı halda bir qövmə nisbət edilən kəsə وَشِيظ deyilir. وَشَظْتُ الفَأسَ أشِظُها: baltanın gözünü (sap keçən deşiyini) sapından başqa bir şeylə (pazla) daraltdım (٣). Doğrusunu Allah daha yaxşı bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:16.608Z"
+ "ts": "2026-10-26T01:10:16.608Z",
+ "prev_az": "«وشظ» الواو والشين والظاء (vav, şin və za): bir şeyə aid olmayanı ona yapışdırmaq mənasında tək bir qiyasdır. الوَشِيظ (əl-vəşiz) - əsl sümükdəartıq olan kiçik sümükdür. Məhz buna görə özlərindən olmayan bir qövmə nisbət olunan kəsə وَشِيظ (vəşiz) deyilir. وَشَظْتُ الفَأسَ أشِظُها (vəşəztü əl-fə’sə əşizuhə) - balta sapının gözündən (deşiyindən) baltanın gözünü daraltdım (٣). Doğrusunu Allah bilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«ضَيَّقْت خُرْتَها من عَيْر نِصابها» ifadəsi «balta sapının gözündən (deşiyindən) baltanın gözünü daraltdım» kimi anlaşılmaz tərcümə edilmişdir; əslində «baltanın dəliyini sapından başqa bir şeylə (pazla) daraltdım» deməkdir.",
+  "«əsl sümükdəartıq» birləşməsində orfoqrafik səhv (boşluq çatışmazlığı) vardır."
+ ],
+ "review_ts": "2026-11-29T01:57:18.553Z"
 }

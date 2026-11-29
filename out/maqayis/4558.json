@@ -11,7 +11,16 @@
   "page_to": 114
  },
  "ar": "الواو والشين والحاء: كلمة واحدة الوِشاح. وتوشَّحَ بثَوبِه، كأنَّه جَعَلَه وِشاحَهُ، وكذا اتَّشَحَ به. وَشَاةٌ مُوشَّحَة: بجَنْبيها خَطّانِ.",
- "az": "[وشح] (Vəşəh): الواو والشين والحاء (vav, şin və hə): bir kəlmədir — الوِشاح (əl-vişah —vişah). وتوشَّحَ بثَوبِه (təvəşşəhə bi- səvbihi) sanki onu özünə vişah etdi, həmçinin اتَّشَحَ به (ittəşəhə bihi). وَشَاةٌ مُوشَّحَة (şatun muvəşşəhətun): yanlarında iki xətt olan.",
+ "az": "[وشح]\nالواو والشين والحاء (vav, şin və ha): bir kəlmədir — الوِشاح (vişah, çiyindən asılan zərgərlik bağı/qurşaq). وتوشَّحَ بثَوبِه (paltarına büründü), sanki onu özünə vişah etdi; həmçinin اتَّشَحَ به. وَشَاةٌ مُوشَّحَة: hər iki böyründə iki xətt olan qoyundur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:41.230Z"
+ "ts": "2026-10-26T01:10:41.230Z",
+ "prev_az": "[وشح] (Vəşəh): الواو والشين والحاء (vav, şin və hə): bir kəlmədir — الوِشاح (əl-vişah —vişah). وتوشَّحَ بثَوبِه (təvəşşəhə bi- səvbihi) sanki onu özünə vişah etdi, həmçinin اتَّشَحَ به (ittəşəhə bihi). وَشَاةٌ مُوشَّحَة (şatun muvəşşəhətun): yanlarında iki xətt olan.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "شَاةٌ (qoyun) sözünün mənası buraxılıb."
+ ],
+ "review_ts": "2026-11-29T01:57:18.477Z"
 }

@@ -11,7 +11,18 @@
   "page_to": 92
  },
  "ar": "الواو والحاء والفاء: كلمةٌ تدلُّ على سَوادٍ فى شئ. وشعرٌ وحْفٌ: أسوَدُ ليِّن. والوَحْفاء: أرضٌ فيها حجارةٌ سود. وعُشْب وَحْف:\nكثير، وإذا كَثُر تبيَّنَ أسودَ.\nومما شذ عنه كلمتان: المُوَحَّف، يقولون: البعير المهزول. قال:\n* لمَّا رأيتُ الشّارفَ المُوَحَّفَا (٣) *\nوالواحِفُ: الغَرْب الذى ينقطع منه وَذَمَتان وبتعلَّق بوَذَمَتَيْن.",
- "az": "[وحف] الواو والحاء والفاء (və, ha və fa) — bir şeydə qaralığa dəlalət edən sözdür. شَعْرٌ وَحْفٌ (vəhf saç) — qara və yumşaq saç. الْوَحْفَاءُ (vəhfa) — içində qara daşlar olan torpaq. عُشْبٌ وَحْفٌ (bol otlaq): çox, o çoxaldıqda qara rəngdə görünür. Bundan istisna olunan iki söz vardır: الْمُوَحَّفُ (muvəccəf), deyirlər: arıqlamış dəvə. Şair demişdir: * لَمَّا رَأَيْتُ الشَّارِفَ الْمُوَحَّفَا (٣) * (Arıqlamış qoca dəvəni gördüyüm zaman). وَالْوَاحِفُ (vəhif) — iki qayışı qopan və iki qayışla asılan dəri su qabı.",
+ "az": "[وحف]\nالواو والحاء والفاء (vav, ha və fa): bir şeydə olan qaralığa dəlalət edən bir kəlmədir. شَعْرٌ وَحْفٌ: qara və yumşaq saç. الْوَحْفَاءُ: içində qara daşlar olan torpaq. عُشْبٌ وَحْفٌ: bol ot, çoxaldıqda qaralığı bəlli olar.\nBu əsasdan kənara çıxan iki söz vardır: الْمُوَحَّفُ, deyirlər: arıqlamış dəvə. Şair demişdir:\n* لَمَّا رَأَيْتُ الشَّارِفَ الْمُوَحَّفَا (٣) *\n(Arıqlamış qoca dəvəni gördüyüm zaman).\nالْوَاحِفُ isə: iki asqı qayışı qırılıb digər iki qayışdan asılı qalan böyük dəri su vedrəsidir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:31.576Z"
+ "ts": "2026-10-26T01:08:31.576Z",
+ "prev_az": "[وحف] الواو والحاء والفاء (və, ha və fa) — bir şeydə qaralığa dəlalət edən sözdür. شَعْرٌ وَحْفٌ (vəhf saç) — qara və yumşaq saç. الْوَحْفَاءُ (vəhfa) — içində qara daşlar olan torpaq. عُشْبٌ وَحْفٌ (bol otlaq): çox, o çoxaldıqda qara rəngdə görünür. Bundan istisna olunan iki söz vardır: الْمُوَحَّفُ (muvəccəf), deyirlər: arıqlamış dəvə. Şair demişdir: * لَمَّا رَأَيْتُ الشَّارِفَ الْمُوَحَّفَا (٣) * (Arıqlamış qoca dəvəni gördüyüm zaman). وَالْوَاحِفُ (vəhif) — iki qayışı qopan və iki qayışla asılan dəri su qabı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الْمُوَحَّف» sözünün transkripsiyası «muvəccəf» kimi səhv yazılmışdır.",
+  "«الْوَاحِف» sözünün oxunuşu səhv verilmişdir.",
+  "«الْغَرْب» (böyük dəri vedrə) sözünün mənası təhrif edilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:43:20.078Z"
 }

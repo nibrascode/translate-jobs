@@ -11,7 +11,17 @@
   "page_to": 123
  },
  "ar": "الواو والعين والكاف، يدلُّ على عَركِ شئٍ وتذليله.\nمنه وعْك الحُمَّى، كأنَّها تعرُك الجسم عَرْكاً. وتقول العرب: أوْعَكَتِ الكلابُ الصَّيدَ، إذا مرَّغَتْه فى التراب. والوَعْكَةُ: مَعركةُ الأبطال.\nوأوْعَكَتِ الإبلُ: ازدَحَمَتْ، وهو ذلك القياس.",
- "az": "[وعك] الواو والعين والكاف: bir şeyi ovmağa və əzməyə dəlalət edir. Bunlardan biri qızdırmanın bədəni ovuşdurması mənasında olan وَعْك الحُمَّى (qızdırma tutması) dir, sanki bədəni ovur. Ərəblər deyir: أوْعَكَتِ الكلابُ الصَّيدَ (İtlər ovu torpağa bürüdülər), yəni ovu torpaqda ovuşdurdular. Və الوَعْكَةُ (əl-vəktə): pəhləvanların döyüş meydanıdır. Və أوْعَكَتِ الإبلُ (Dəvələr sıxlaşdı), bu da həmin qiyasdandır.",
+ "az": "[وعك] الواو والعين والكاف: bir şeyi ovmağa və əzməyə dəlalət edir. Bunlardan biri qızdırmanın bədəni ovuşdurması mənasında olan وَعْك الحُمَّى (qızdırma tutması) dır, sanki bədəni ovur. Ərəblər deyir: أوْعَكَتِ الكلابُ الصَّيدَ (İtlər ovu torpağa bələdilər), onu torpaqda ovuşdurub bələdikləri zaman. Və الوَعْكَةُ: pəhləvanların döyüşüdür (döyüş meydanıdır). Və أوْعَكَتِ الإبلُ (Dəvələr sıxlaşdı), bu da həmin qiyasdandır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.841Z"
+ "ts": "2026-10-26T01:11:00.841Z",
+ "prev_az": "[وعك] الواو والعين والكاف: bir şeyi ovmağa və əzməyə dəlalət edir. Bunlardan biri qızdırmanın bədəni ovuşdurması mənasında olan وَعْك الحُمَّى (qızdırma tutması) dir, sanki bədəni ovur. Ərəblər deyir: أوْعَكَتِ الكلابُ الصَّيدَ (İtlər ovu torpağa bürüdülər), yəni ovu torpaqda ovuşdurdular. Və الوَعْكَةُ (əl-vəktə): pəhləvanların döyüş meydanıdır. Və أوْعَكَتِ الإبلُ (Dəvələr sıxlaşdı), bu da həmin qiyasdandır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«إذا مرغته في التراب» ifadəsi «ovu torpağa bürüdülər» kimi tərcümə edilmişdir (torpağa bələdikdə/sürtdükdə olmalıdır)",
+  "Mötərizədə səhv transkripsiya yazılmışdır"
+ ],
+ "review_ts": "2026-11-29T01:58:40.029Z"
 }

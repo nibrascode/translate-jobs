@@ -11,7 +11,17 @@
   "page_to": 60
  },
  "ar": "الهاء واللام والحرف المعتلّ. يقولون: هَلَا: كلمةٌ تسكَّنُ بها الإناث عند مقارنةِ الفحل إيَّاها. قال:\n* ألَا حيِّيا لَيلَى وقُولَا لها هَلَا (٢) *\nويقال: ذهَبَ بذى هِلِيَّان، أى حيث لا يُدرَى.",
- "az": "[هلا] (hə-lâ): Hə, lam və mötəbər hərf. Deyirlər: «هَلَا» (həlâ) — dişi dəvə erkək dəvə ilə yaxınlaşarkən dişilərin sakitləşməsi üçün deyilən kəlmədir. Şair demişdir: * ألَا حيِّيا لَيلَى وقُولَا لها هَلَا * (Agah olun, Leylanı salamlayın və ona həla deyin). Deyirlər: «ذهب بذى هِلِيَّان» (zəhəbə bi-zi hiliyyan) — yəni heç bilinməyən bir yerə getdi.",
+ "az": "[هلا] (hə-lâ): Hə, lam və illətli hərf. Deyirlər: «هَلَا» (həla) — erkək dəvə dişilərə yaxınlaşarkən dişilərin sakitləşdirilməsi üçün deyilən kəlmədir. Şair demişdir:\\n* ألَا حيِّيا لَيلَى وقُولَا لها هَلَا (٢) * (Agah olun, Leylanı salamlayın və ona «həla» deyin).\\nDeyilir: «ذهَبَ بذى هِلِيَّان» (zəhəbə bi-zi hiliyyan) — yəni bilinməyən bir yerə getdi.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هلا] (hə-lâ): Hə, lam və mötəbər hərf. Deyirlər: «هَلَا» (həlâ) — dişi dəvə erkək dəvə ilə yaxınlaşarkən dişilərin sakitləşməsi üçün deyilən kəlmədir. Şair demişdir: * ألَا حيِّيا لَيلَى وقُولَا لها هَلَا * (Agah olun, Leylanı salamlayın və ona həla deyin). Deyirlər: «ذهب بذى هِلِيَّان» (zəhəbə bi-zi hiliyyan) — yəni heç bilinməyən bir yerə getdi.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«الحرف المعتلّ» ifadəsi «mötəbər hərf» kimi yanlış tərcümə edilib (düzgünü: illətli hərf).",
+  "«تسكَّنُ بها الإناث» cümləsində təkrar və üslub xətası var, həmçinin «ذهَبَ» sözünün hərəkəsi AR-dakı kimi saxlanmalıdır."
+ ],
+ "review_ts": "2026-11-29T01:18:58.974Z"
 }

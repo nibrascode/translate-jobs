@@ -11,7 +11,16 @@
   "page_to": 98
  },
  "ar": "الواو والذال والراء كلمتانِ: إحداهما الوَذَرةُ، وهى الفِدْرَة من اللحم. والتَّوْذير: أن يُشْرَطَ الجُرح فيقال: وذّرْتُه. و\nفى الحديث: أنَّ رجلاً قال لآخر: «يا ابن شَامَّة الوَذَر» فحُدّ. كأنَّه عَرَّض لها بأعضاء الرِّجال.\nوالأخرى قولهم: ذَرْذَا. قال أهل اللُّغة: أماتت العرب الفِعل من ذَرْ فى الماضى، فلا يقولون وَذَرْتُه.",
- "az": "[وذر] (və-zə-rə): Vov, zal və ra hərfləri iki sözdür: Biri الوَذَرة (əl-vəzərəh) – ət tikəsi. التَّوْذير (ət-təvzir) – yaranın kəsilməsi, deyilir: وذّرْتُه (vəzzərtuhu). Hədisdə: Bir kişiyə digərinin belə dediyi rəvayət olunur: «يا ابن شَامَّة الوَذَر» (yə ibnə şəmmətil-vəzər) – buna görə ona cəza verildi. Elə bil o, kişilərin üzvlərinə işarə etmişdi. Digəri isə onların ذَرْذَا sözüdür. Dil alimləri demişlər: Ərəblər (ذَرْ) felinin keçmiş zamanını işlətməmişlər, ona görə də vəzərtuhu (وَذَرْتُه) demirlər.",
+ "az": "[وذر]\n\nالواو والذال والراء (vav, zal və ra): iki sözdür:\n\nBiri الوَذَرةُ sözüdür: kəsilmiş ət tikəsidir. التَّوْذير: yaranın yarılması/kəsilməsidir, bu halda وذّرْتُه deyilir. Hədisdə gəlmişdir ki, bir kişi başqa birisinə: «يا ابن شَامَّة الوَذَر» («Ey ət tikəsini iyləyən qadının oğlu!») dedi və buna görə ona hədd cəzası tətbiq edildi; sanki o bununla kişinin cinsiyyət üzvlərinə eyham vurmuşdu.\n\nDigəri isə onların ذَرْذَا (bunu tərk et, burax) sözüdür. Dil alimləri demişlər: ərəblər keçmiş zamanda ذَرْ felini tərk etmişlər (işlətməmişlər), ona görə də وَذَرْتُه (onu buraxdım) demirlər.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[وذر] (və-zə-rə): Vov, zal və ra hərfləri iki sözdür: Biri الوَذَرة (əl-vəzərəh) – ət tikəsi. التَّوْذير (ət-təvzir) – yaranın kəsilməsi, deyilir: وذّرْتُه (vəzzərtuhu). Hədisdə: Bir kişiyə digərinin belə dediyi rəvayət olunur: «يا ابن شَامَّة الوَذَر» (yə ibnə şəmmətil-vəzər) – buna görə ona cəza verildi. Elə bil o, kişilərin üzvlərinə işarə etmişdi. Digəri isə onların ذَرْذَا sözüdür. Dil alimləri demişlər: Ərəblər (ذَرْ) felinin keçmiş zamanını işlətməmişlər, ona görə də vəzərtuhu (وَذَرْتُه) demirlər.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hədisdə keçən «يا ابن شَامَّة الوَذَر» ifadəsi tərcümə edilməyib («Ey ət tikəsini iyləyən qadının oğlu!»)."
+ ],
+ "review_ts": "2026-11-29T01:44:24.259Z"
 }

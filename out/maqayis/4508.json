@@ -13,5 +13,10 @@
  "ar": "الواو والدال والهاء: كلمةٌ واحدةٌ. استَوْدَهَت الإبلُ واسْتَيْدَهَت، إذا اجتمعَتْ وانساقت. قال أبو بكر: وَدَهَنى (٤) عن كذا، أى صدَّنى عنه.",
  "az": "[وده] (və-də-hə): Vov, dal və ha hərfləri tək bir sözdür. استَوْدَهَت الإبلُ واسْتَيْدَهَت (istəvdəhətil-ibəlu və istəydəhət) – dəvələr toplaşıb sürü halında getdikdə. Əbu Bəkr demişdir: وَدَهَنى عن كذا (vədəhəni ‘an kezə) – yəni məni bundan yayındırdı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:44:24.258Z"
 }

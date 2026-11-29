@@ -11,7 +11,16 @@
   "page_to": 138
  },
  "ar": "الواو والكاف والحاء: كلمةٌ تدلُّ على صلابةٍ وشِدّة. منه الأَوْكح: الحَجَر (١). وحَفَر حتى أوكَح، أى وَصَلَ إلى حجرٍ لا ينفُذُ فيه الحديد. واستَوْكح الفَرْخُ: غَلُظَ. وهذه فِراخٌ وُكَحٌ.",
- "az": "[وكح] الواو والكاف والحاء: كلمةٌ تدلُّ على صلابةٍ وشِدّة (vəva, kaf və ha: sərtliyə və gücə dəlalət edən kəlmədir). منه الأَوْكح: الحَجَر (١) (Ondan olan əl-övkəh: daşdır). وحَفَر حتى أوكَح، أى وَصَلَ إلى حجرٍ لا ينفُذُ فيه الحديد (və o qazdı ki, hətta övkəh etdi, yəni dəmirin keçmədiyi daşa çatdı). واستَوْكح الفَرْخُ: غَلُظَ. وهذه فِراخٌ وُكَحٌ (və əstövkehəl-fərx: balaca quş kökəldi. Və bunlar vukəh balalardır).",
+ "az": "[وكح] «[وكح]» vav, kaf və ha: sərtliyə və möhkəmliyə dəlalət edən kəlmədir. Ondandır: الأَوْكح (əl-avkah): daş. وحَفَر حتى أوكَح (o qazdı, hətta avkaha çatdı), yəni dəmirin işləmədiyi daşa çatdı. واستَوْكح الفَرْخُ (astavkahəl-farx): quş balası iriləşdi, bərkidi. وهذه فِراخٌ وُكَحٌ (bunlar vukah quş balalarıdır).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:51.702Z"
+ "ts": "2026-10-26T01:11:51.702Z",
+ "prev_az": "[وكح] الواو والكاف والحاء: كلمةٌ تدلُّ على صلابةٍ وشِدّة (vəva, kaf və ha: sərtliyə və gücə dəlalət edən kəlmədir). منه الأَوْكح: الحَجَر (١) (Ondan olan əl-övkəh: daşdır). وحَفَر حتى أوكَح، أى وَصَلَ إلى حجرٍ لا ينفُذُ فيه الحديد (və o qazdı ki, hətta övkəh etdi, yəni dəmirin keçmədiyi daşa çatdı). واستَوْكح الفَرْخُ: غَلُظَ. وهذه فِراخٌ وُكَحٌ (və əstövkehəl-fərx: balaca quş kökəldi. Və bunlar vukəh balalardır).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adı «vəva» səhv yazılıb, «vav» olmalıdır."
+ ],
+ "review_ts": "2026-11-29T02:01:21.422Z"
 }

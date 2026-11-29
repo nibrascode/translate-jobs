@@ -1,8 +1,8 @@
 {
  "book": "maqayis",
  "total": 4703,
- "reviewed": 4308,
- "changed": 3457,
+ "reviewed": 4660,
+ "changed": 3716,
  "failed": 17,
  "runs": [
   {
@@ -421,6 +421,18 @@
     "gemini-3.6-flash": 1
    },
    "stop": "quota"
+  },
+  {
+   "date": "2026-11-29T01:13:22.272Z",
+   "calls": 40,
+   "reviewed": 352,
+   "changed": 259,
+   "models": {
+    "gemini-4-hydrogen": 9,
+    "gemini-3.8-flash": 17,
+    "gemini-3.6-flash": 14
+   },
+   "stop": "queue_empty"
   }
  ]
 }

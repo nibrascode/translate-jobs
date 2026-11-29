@@ -11,7 +11,16 @@
   "page_to": 150
  },
  "ar": "الواو والهاء والنون: كلمتانِ تدلُّ إحداهما على ضَعف، والأخرى على زمان.\nفالأولى: وَهَنَ الشئُ يَهِن وَهْناً: ضَعُف، وأوْهَنْتُه أنا. ومن هذا الواهِنَةُ:\nالقُصَيرَى من الأضلاع، وهى أسفَلُها. قال أبو بكر (٢): الواهِنة: داءٌ يصيب\nالإنسان فى أخْدَعَيه (١). والوَهْنانة: المرأة القليلة الحركة، الثقيلةُ القيامِ والقُعود.\nوالكلمة الثانية: الوَهْن والمَوْهِن: ساعةٌ تمضى من اللَّيل (٢). وأَوْهَن الرَّجُل: صار أو سار فى تلك السَّاعة (٣).\nتم كتاب الواو واللّه أعلم بالصواب",
- "az": "[وهن] الواو والهاء والنون (v-h-n): biri zəlfətə, digəri zamana dəlalət edən iki sözdür. Birincisi: وَهَنَ الشئُ يَهِن وَهْناً (Əşya zəiflədi, zəifləyər, zəifliklə), وَأَوْهَنْتُه أنا (Onu mən zəiflətdim). Bundan irəli gələrək الْوَاهِنَةُ (əl-vahinə): qabırğaların ən qısası, yəni onların aşağı hissəsidir. Əbu Bəkr (2) demişdir: Əl-vahinə — insanın boyun damarlarında (əx-daxəy) tutulan bir xəstəlikdir (1). وَالوَهْنانة (əl-vəhnanə): hərəkəti az olan, durub-oturmağı ağır olan qadındır. İkinci söz: الوَهْن وَالْمَوْهِن (əl-vəhn və əl-məvhin): gecədən keçən bir saatdır (2). وَأَوْهَن الرَّجُل (Kişi həmin saatda yola düşdü və ya o saatda yeridi) (3). «Vav» hərfinin kitabı tamamlandı, doğrusunu Allah bilir.",
+ "az": "[وهن] Vav, Ha və Nun: biri zəifliyə, digəri zamana dəlalət edən iki sözdür.\nBirincisi: وَهَنَ الشئُ يَهِن وَهْناً (Əşya zəiflədi, zəifləyər, zəifliklə), وأوْهَنْتُه أنا (Onu mən zəiflətdim). Bundan irəli gələrək الواهِنةُ: qabırğaların ən qısası, yəni onların aşağı hissəsidir. Əbu Bəkr (٢) demişdir: Əl-vahinə — insanın boyun damarlarında (əxdəeyn) tutulan bir xəstəlikdir (١). والوَهْنانة: hərəkəti az olan, durub-oturmağı ağır olan qadındır.\nİkinci söz: الوَهْن və المَوْهِن: gecədən keçən bir saatdır (٢). وأَوْهَن الرَّجُل: kişi həmin saatda yola düşdü və ya o saatda yeridi (٣).\n«Vav» kitabı tamamlandı, doğrusunu Allah bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.328Z"
+ "ts": "2026-10-26T01:12:40.328Z",
+ "prev_az": "[وهن] الواو والهاء والنون (v-h-n): biri zəlfətə, digəri zamana dəlalət edən iki sözdür. Birincisi: وَهَنَ الشئُ يَهِن وَهْناً (Əşya zəiflədi, zəifləyər, zəifliklə), وَأَوْهَنْتُه أنا (Onu mən zəiflətdim). Bundan irəli gələrək الْوَاهِنَةُ (əl-vahinə): qabırğaların ən qısası, yəni onların aşağı hissəsidir. Əbu Bəkr (2) demişdir: Əl-vahinə — insanın boyun damarlarında (əx-daxəy) tutulan bir xəstəlikdir (1). وَالوَهْنانة (əl-vəhnanə): hərəkəti az olan, durub-oturmağı ağır olan qadındır. İkinci söz: الوَهْن وَالْمَوْهِن (əl-vəhn və əl-məvhin): gecədən keçən bir saatdır (2). وَأَوْهَن الرَّجُل (Kişi həmin saatda yola düşdü və ya o saatda yeridi) (3). «Vav» hərfinin kitabı tamamlandı, doğrusunu Allah bilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Tərcümədə «zəlfətə», «Əşيا», «əx-daxəy» kimi imla və hərf səhvləri var."
+ ],
+ "review_ts": "2026-11-29T02:03:55.591Z"
 }

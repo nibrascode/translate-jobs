@@ -11,7 +11,16 @@
   "page_to": 132
  },
  "ar": "الواو والقاف والحاء: كلمةٌ تدلُّ على صَلابةٍ فى الشَّئ.\nوالحافر الصُّلْب وَقَاحٌ، شُبِّه به الرَّجُل القليل الحَيَاء فقيل وَقاحٌ. ووَقِحٌ: بيِّنُ القِحَة والوَقَاحة. والتَّوقيح. أن يوقَّح الحافرُ بشَحمةٍ تُذابُ يُكوَى بها الأشْعَر.\nواستَوْقَحَ الحافرُ: صُلب. ورجل موَقَّح: مجرَّب.",
- "az": "[وقح] (vəqəh) — الواو والقاف والحاء: كلمةٌ تدلُّ على صَلابةٍ فى الشَّئ (vav, qaf və hə: bir şeydə sərtliyə dəlalət edən kəlmədir). والحافر الصُّلْب وَقَاحٌ، شُبِّه به الرَّجُل القليل الحَيَاء فقيل وَقاحٌ (Sərt dırnaq vəqahdır, azhəyalı kişi də ona bənzədilib və vəqah deyilmişdir). ووَقِحٌ: بيِّنُ القِحَة والوَقَاحة (vəqih — açıq-aydın həyasızlıq və biabırçılıq sahibidir). والتَّوقيح. أن يوقَّح الحافرُ بشَحمةٍ تُذابُ يُكوَى بها الأشْعَر (vətovqih — dırnağın əridilmiş piy ilə dağlanıb tüklərinin yandırılmasıdır). واستَوْقَحَ الحافرُ: صُلب (istəvqəhəl-hafir — dırnaq sərtləşdi). ورجل موَقَّح: مجرَّب (vəqəh kişi — təcrübəli kişi deməkdir).",
+ "az": "[وقح] (vəqəh) — الواو والقاف والحاء: كلمةٌ تدلُّ على صَلابةٍ فى الشَّئ (vav, qaf və ha: bir şeydə sərtliyə dəlalət edən kəlmədir). والحافر الصُّلْب وَقَاحٌ، شُبِّه به الرَّجُل القليل الحَيَاء فقيل وَقاحٌ (Sərt dırnaq vəqahdır, azhəyalı kişi də ona bənzədilib və vəqah deyilmişdir). ووَقِحٌ: بيِّنُ القِحَة والوَقَاحة (vəqih — açıq-aydın həyasızlıq və biabırçılıq sahibidir). والتَّوقيح. أن يوقَّح الحافرُ بشَحمةٍ تُذابُ يُكوَى بها الأشْعَر (vətovqih — dırnağın əridilmiş piy ilə dağlanıb tüklərinin yandırılmasıdır). واستَوْقَحَ الحافرُ: صُلب (istəvqəhəl-hafir — dırnaq sərtləşdi). ورجل موَقَّح: مجرَّب (muvəqqəh kişi — təcrübəli kişi deməkdir).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وقح] (vəqəh) — الواو والقاف والحاء: كلمةٌ تدلُّ على صَلابةٍ فى الشَّئ (vav, qaf və hə: bir şeydə sərtliyə dəlalət edən kəlmədir). والحافر الصُّلْب وَقَاحٌ، شُبِّه به الرَّجُل القليل الحَيَاء فقيل وَقاحٌ (Sərt dırnaq vəqahdır, azhəyalı kişi də ona bənzədilib və vəqah deyilmişdir). ووَقِحٌ: بيِّنُ القِحَة والوَقَاحة (vəqih — açıq-aydın həyasızlıq və biabırçılıq sahibidir). والتَّوقيح. أن يوقَّح الحافرُ بشَحمةٍ تُذابُ يُكوَى بها الأشْعَر (vətovqih — dırnağın əridilmiş piy ilə dağlanıb tüklərinin yandırılmasıdır). واستَوْقَحَ الحافرُ: صُلب (istəvqəhəl-hafir — dırnaq sərtləşdi). ورجل موَقَّح: مجرَّب (vəqəh kişi — təcrübəli kişi deməkdir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«موقَّح» sözünün transliterasiyası səhvən «vəqəh» kimi verilmişdir."
+ ],
+ "review_ts": "2026-11-29T02:00:24.320Z"
 }

@@ -11,7 +11,19 @@
   "page_to": 18
  },
  "ar": "الهاء والواو والدال: أصلٌ يدلُّ على إرْوَادٍ وسُكون.\nيقولون: [التَّهويد (٥)]: المَشْىُ (٦) الرُّوَيْد. ويقولون: هَوَّدَ، إذا نامَ. وهَوَّد الشَّرابُ نَفْسَ الشّاربِ، إذا خَثَرت له نَفْسُه. والهَوَادَة: الحالُ تُرحَى معها\nالسَّلامةُ بين القوم. والمُهَاودة: المُوادَعَة (١). فأمَّا اليَهُودُ فمِن هاد يَهُودُ، إذا تاب هَوْداً. وسُمُّوا به لأنَّهم تابُوا عن عبادة العجل. وفى القرآن: ﴿إِنّا هُدْنا إِلَيْكَ﴾، وفى التَّوبةِ هوادةُ حالٍ وسلامةٌ.",
- "az": "[هود] الهاء والواو والدال: أصلٌ يدلُّ على إرْوَادٍ وسُكون. يقولون: [التَّهويد (٥)]: المَشْىُ (٦) الرُّوَيْد. ويقولون: هَوَّدَ، إذا نامَ. وهَوَّد الشَّرابُ نَفْسَ الشّاربِ، إذا خَثَرت له نَفْسُه. والهَوَادَة: الحالُ تُرحَى معها السَّلامةُ بين القوم. والمُهَاودة: المُوادَعَة (١). فأمَّا اليَهُودُ فمِن هاد يَهُودُ، إذا تاب هَوْداً. وسُمُّوا به لأنَّهم تابُوا عن عبادة العجل. وفى القرآن: ﴿إِنّا هُدْنا إِلَيْكَ﴾، وفى التَّوبةِ هوادةُ حالٍ وسلامةٌ. (Hə, vav və dal hərfləri: astalığa və sükunətə dəlalət edən əsl. Deyirlər: təhvid - asta yerimək. Deyirlər: həvvəd - yatdıqda. Şərab içənin nəfsini həvvəd etdi - nəfsi bulandığı zaman. Həvədə - qövm arasında salamatlığın ümid edildiyi hal. Mühəvədə - sülh bağlamaq. Yəhudilərə gəldikdə isə, həda yahudu felimindəndir, tövbə etdiyi zaman. Buna görə adlandırılmışlar ki, buzovun ibadətindən tövbə etmişlər. Quranda: mənaca tərcümə: Şübhəsiz ki, biz sənə tövbə etdik, və tövbədə hal və salamatlıq həvədəsi vardır).",
+ "az": "[هود]\nHə, vav və dal: astalığa və sükunətə dəlalət edən əsldir.\nDeyirlər: [التَّهويد (٥)] (təhvid): asta yerimək. Deyirlər: هَوَّدَ (həvvədə) — yəni yatdı. وهَوَّد الشَّرابُ نَفْسَ الشّاربِ (şərab içənin nəfsini təhvid etdi) — yəni nəfsi bulandığı zaman. والهَوَادَة (həvadə): qövm arasında salamatlığın ümid edildiyi hal. والمُهَاودة (mühavədə): sülh bağlamaq. اليَهُودُ (yəhudilər) isə هاد يَهُودُ (hadə yəhudu) felindəndir, tövbə etdiyi (هَوْداً) zaman işlənir. Buzova ibadətdən tövbə etdikləri üçün bu adla adlandırılmışlar. Quranda: ﴿إِنّا هُدْنا إِلَيْكَ﴾ (mənaca tərcümə: Şübhəsiz ki, biz Sənə tövbə etdik), və tövbədə halın həvadəsi və salamatlıq vardır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:04:47.136Z"
+ "ts": "2026-10-26T01:04:47.136Z",
+ "prev_az": "[هود] الهاء والواو والدال: أصلٌ يدلُّ على إرْوَادٍ وسُكون. يقولون: [التَّهويد (٥)]: المَشْىُ (٦) الرُّوَيْد. ويقولون: هَوَّدَ، إذا نامَ. وهَوَّد الشَّرابُ نَفْسَ الشّاربِ، إذا خَثَرت له نَفْسُه. والهَوَادَة: الحالُ تُرحَى معها السَّلامةُ بين القوم. والمُهَاودة: المُوادَعَة (١). فأمَّا اليَهُودُ فمِن هاد يَهُودُ، إذا تاب هَوْداً. وسُمُّوا به لأنَّهم تابُوا عن عبادة العجل. وفى القرآن: ﴿إِنّا هُدْنا إِلَيْكَ﴾، وفى التَّوبةِ هوادةُ حالٍ وسلامةٌ. (Hə, vav və dal hərfləri: astalığa və sükunətə dəlalət edən əsl. Deyirlər: təhvid - asta yerimək. Deyirlər: həvvəd - yatdıqda. Şərab içənin nəfsini həvvəd etdi - nəfsi bulandığı zaman. Həvədə - qövm arasında salamatlığın ümid edildiyi hal. Mühəvədə - sülh bağlamaq. Yəhudilərə gəldikdə isə, həda yahudu felimindəndir, tövbə etdiyi zaman. Buna görə adlandırılmışlar ki, buzovun ibadətindən tövbə etmişlər. Quranda: mənaca tərcümə: Şübhəsiz ki, biz sənə tövbə etdik, və tövbədə hal və salamatlıq həvədəsi vardır).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddənin əvvəlində bütün ərəbcə mətn olduğu kimi verilib, tərcümə isə sonda mötərizəyə salınıb.",
+  "Baş sözlər və izah olunan ərəbcə sözlər ərəb qrafikası ilə saxlanılmayıb.",
+  "Quran ayəsinin ərəbcə mətni tərcümə hissəsində buraxılıb, 'felimindəndir' kimi orfoqrafik səhv və 'buzovun ibadətindən' kimi qrammatik uyğunsuzluq var.",
+  "Haşiyə rəqəmləri (٥), (٦), (١) və abzas bölgüsü qorunmayıb."
+ ],
+ "review_ts": "2026-11-29T01:14:15.925Z"
 }

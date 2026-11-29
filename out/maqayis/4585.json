@@ -11,7 +11,16 @@
   "page_to": 123
  },
  "ar": "الواو والظاء والباء: كلمةٌ تدلُّ على مداوَمَة. يقال وَظَبَ يَظِبُ وَظْباً. ووَاظَبْتُ على الشَّئ مُواظَبةً، وهى المداوَمَة. ويقال: أرضٌ مَوظوبةٌ، أى استقْصَتْ الرّاعية رَعْيَها (١)، وهى من القياس الذى ذكرناه. واللّه أعلمُ بالصَّواب",
- "az": "[وظب] الواو والظاء والباء: davamlılığa dəlalət edən tək sözdür. Deyirlər: وَظَبَ يَظِبُ وَظْباً (Davamlı oldu). Və مُواظَبَةً ilə وَاظَبْتُ على الشَّئ (Bir şeyə davam etdim), bu da ardıcıl olmaq deməkdir. Və deyirlər: أرضٌ مَوظوبةٌ (Otlaq heyvanları tərəfindən tam otlanılmış yer) (١), bu da qeyd etdiyimiz qiyasdandır. Doğrusunu Allah bilir.",
+ "az": "[وظب] الواو والظاء والباء: davamlılığa dəlalət edən tək sözdür. Deyirlər: وَظَبَ يَظِبُ وَظْباً (Davamlı oldu). Və مُواظَبَةً ilə وَاظَبْتُ على الشَّئ (Bir şeyə davam etdim), bu da davamlılıq deməkdir. Və deyirlər: أرضٌ مَوظوبةٌ (Otlayan heyvanların otunu tam tükətdiyi torpaq) (١), bu da qeyd etdiyimiz qiyasdandır. Doğrusunu Allah bilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.841Z"
+ "ts": "2026-10-26T01:11:00.841Z",
+ "prev_az": "[وظب] الواو والظاء والباء: davamlılığa dəlalət edən tək sözdür. Deyirlər: وَظَبَ يَظِبُ وَظْباً (Davamlı oldu). Və مُواظَبَةً ilə وَاظَبْتُ على الشَّئ (Bir şeyə davam etdim), bu da ardıcıl olmaq deməkdir. Və deyirlər: أرضٌ مَوظوبةٌ (Otlaq heyvanları tərəfindən tam otlanılmış yer) (١), bu da qeyd etdiyimiz qiyasdandır. Doğrusunu Allah bilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«المداومة» sözü «ardıcıl olmaq» kimi yanlış tərcümə olunmuşdur (davamlılıq olmalıdır)"
+ ],
+ "review_ts": "2026-11-29T01:58:40.028Z"
 }

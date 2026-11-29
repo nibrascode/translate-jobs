@@ -11,7 +11,18 @@
   "page_to": 69
  },
  "ar": "الهاء والنون والعين: كلمةٌ تدلُّ على تطامُنٍ فى شئ. فالهَنَع:\nتطامُنٌ فى العُنُق. وأكَمَةٌ هَنْعاءُ: قصيرة. وظَلِيمٌ أهنَعُ: فى عُنُقِهِ تطامُن والهَنْعَةُ: سِمَةٌ فى مُنخَفَض العُنُق. والهَنْعة: كوكب.",
- "az": "«هنع» (hənəc): Hə, nun və eyn hərfləri bir şeydə boyun əyməyə və alçalmağa dəlalət edən bir kəlmədir. فالهَنَع (əl-hənəc) — boyunda olan alçalmadır. وأكَمَةٌ هَنْعاءُ (hənəa təpəcik) — qısa təpəcikdir. وظَلِيمٌ أهنَعُ (əhnəc dəvəquşu) — boynunda alçalma olan dəvəquşudur. والهَنْعَةُ (əl-hənəcə) — boyunun aşağı hissəsində olan nişandır. والهَنْعَة (əl-hənəc) — ulduz adıdır.",
+ "az": "[هنع]\nالهاء والنون والعين (hə, nun və ayn): bir şeydə əyilməyə, aşağı enməyə dəlalət edən bir kəlmədir. فالهَنَع (əl-hənə'): boyunda olan əyilmə, bükülmədir. وأكَمَةٌ هَنْعاءُ (hən'a təpə): alçaq təpədir. وظَلِيمٌ أهنَعُ (əhnə' dəvəquşu): boynunda əyilmə olan erkək dəvəquşudur. والهَنْعَةُ (əl-hən'a): boynun aşağı əyilən hissəsinə vurulan dağ nişanıdır. والهَنْعة (əl-Hən'a): ulduz adıdır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«هنع» (hənəc): Hə, nun və eyn hərfləri bir şeydə boyun əyməyə və alçalmağa dəlalət edən bir kəlmədir. فالهَنَع (əl-hənəc) — boyunda olan alçalmadır. وأكَمَةٌ هَنْعاءُ (hənəa təpəcik) — qısa təpəcikdir. وظَلِيمٌ أهنَعُ (əhnəc dəvəquşu) — boynunda alçalma olan dəvəquşudur. والهَنْعَةُ (əl-hənəcə) — boyunun aşağı hissəsində olan nişandır. والهَنْعَة (əl-hənəc) — ulduz adıdır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Başlıq formatı qaydaya uyğun deyil («[هنع]» ilə başlamalıdır).",
+  "«ع» (ayn) hərfi mətndə «c» hərfi ilə («hənəc») transliterasiya edilmişdir.",
+  "Mətndə son kəlmə olan «والهَنْعة» kəlməsinin tərcüməsində tə marbuta unudulub «əl-hənəc» yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:23:58.000Z"
 }

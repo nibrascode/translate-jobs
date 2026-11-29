@@ -11,7 +11,17 @@
   "page_to": 83
  },
  "ar": "الواو والتاء والدال: كلمةٌ واحدة، هى الوَتِد، يقال: وَتَدَهُ، وتِدْ وتِدَكَ. ويقال وَتْد أيضاً (٤). ووَتِد الأذن: الذى فى باطِنِها كأنَّه وَتِد.",
- "az": "[وتد] (və-ta-dal): Tək bir sözdür, o da «الوَتِد» (vətid - paya, mıx), «وَتَدَهُ، وتِدْ وتِدَكَ» (onu mıxla, payanı vur) deyilir. Həmçinin «وَتْد» (vəd) də deyilir. «وَتْد الأذن» (qulağın vətidi) — qulağın daxilində paya bənzər çıxıntı.",
+ "az": "[وتد]\nالواو, تاء və دال: Tək bir sözdür, o da «الوَتِد» (paya, payacıq, mıx) sözüdür. «وَتَدَهُ، وتِدْ وتِدَكَ» (onu mıxla, payanı vur) deyilir. Həmçinin «وَتْد» (vətd) də deyilir (٤). «وَتِد الأذن» isə qulağın daxilində payaya bənzəyən çıxıntıdır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وتد] (və-ta-dal): Tək bir sözdür, o da «الوَتِد» (vətid - paya, mıx), «وَتَدَهُ، وتِدْ وتِدَكَ» (onu mıxla, payanı vur) deyilir. Həmçinin «وَتْد» (vəd) də deyilir. «وَتْد الأذن» (qulağın vətidi) — qulağın daxilində paya bənzər çıxıntı.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«وَتِد الأذن» birləşməsi tərcümədə səhvən «وَتْد الأذن» kimi yazılmışdır.",
+  "«وَتْد» sözünün transkripsiyasında hərf buraxılmışdır («vəd»)."
+ ],
+ "review_ts": "2026-11-29T01:36:11.481Z"
 }

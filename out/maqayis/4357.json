@@ -11,7 +11,19 @@
   "page_to": 48
  },
  "ar": "الهاء والراء والعين: أصلٌ صحيحٌ يدلُّ على حركةٍ واضطراب.\nوأُهْرِعَ الرّجُلُ: ارتَعَدَ فَرَقاً. وسمِّىَ الأحمقُ هَيْرَعاً لاضطرابِ رائِهِ. ويمكن أنَّ الهاء فيه زائدة، فيكون من باب يَرَع. ويقال الهِرْياع: سَفِير الشَّجرِ، لأنَّه مضطرِبٌ تحمِلُهُ الرِّيحُ من موضعٍ إلى موضع.\nومن الباب: الهَرِع: الدَّمعُ أو الدّمُ الجارِى. وتَهَرَّعَتِ الرِّماحُ: أقبلَتْ شوارِعَ. وهم يُهْرَعُون إليه، أى يُساقُون.\nومما ليس من الباب الهَرْعة (١): دُوَيْبَّة. يقال لها هَرِيعٌ (٢) وهريع (٣).",
- "az": "«هرع» — الهاء والراء والعين (hə, ra və eyn): hərəkətə və iztiraba dəlalət edən səhih bir kökdür. أُهْرِعَ الرّجُلُ (adam qorxudan titrədi). Axmaq adam titrək rəyinə görə هَيْرَع (heyrə) adlandırıldı. Ola bilər ki, həmzə (və ya hə) hərfi burada artıqdır, beləliklə də يَرَع (yərə) babından olar. Deyirlər ki, الهِرْياع (hiryac) — ağacların səfiri, yəni küləyin birிகi yerdən başqa yerə daşıdığı səssiz hərəkət edən budaqdır. Bu babdandır: الهَرِع (haric) — axan göz yaşı və ya qan. وتَهَرَّعَتِ الرِّماحُ (nizələr ucları irəlidə vəziyyətdə yönəldi). وهم يُهْرَعُون إليه (və onlar ona tərəf sürüklənirlər, yəni aparılırlar). Bu babdan olmayan: الهَرْعَة (hərcə) — kiçik bir böcəkdir. Ona هَرِيعٌ (hari) və هريع (hari) deyilir.",
+ "az": "[هرع] Hə, ra və ayn: hərəkətə və iztiraba dəlalət edən səhih bir kökdür.\nأُهْرِعَ الرّجُلُ (adam qorxudan titrədi). Axmaq adam titrək rəyinə görə هَيْرَع (heyrə) adlandırıldı. Ola bilər ki, hə (ه) hərfi burada artıqdır, beləliklə də يَرَع (yərə) babından olar. Deyirlər ki, الهِرْياع (hirya) — ağacların tökülən quru yarpaqlarıdır, çünki o, tərpənəndir, külək onu bir yerdən başqa yerə aparır.\nBu babdandır: الهَرِع (həri) — axan göz yaşı və ya qan. وتَهَرَّعَتِ الرِّماحُ (nizələr ucları irəlidə yönəldi). وهم يُهْرَعُون إليه (və onlar ona tərəf sürüklənirlər, yəni aparılırlar).\nBu babdan olmayan: الهَرْعة (١) (hərə) — kiçik bir böcəkdir. Ona هَرِيعٌ (٢) (həri) və هريع (٣) (həri) deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:39.864Z"
+ "ts": "2026-10-26T01:06:39.864Z",
+ "prev_az": "«هرع» — الهاء والراء والعين (hə, ra və eyn): hərəkətə və iztiraba dəlalət edən səhih bir kökdür. أُهْرِعَ الرّجُلُ (adam qorxudan titrədi). Axmaq adam titrək rəyinə görə هَيْرَع (heyrə) adlandırıldı. Ola bilər ki, həmzə (və ya hə) hərfi burada artıqdır, beləliklə də يَرَع (yərə) babından olar. Deyirlər ki, الهِرْياع (hiryac) — ağacların səfiri, yəni küləyin birிகi yerdən başqa yerə daşıdığı səssiz hərəkət edən budaqdır. Bu babdandır: الهَرِع (haric) — axan göz yaşı və ya qan. وتَهَرَّعَتِ الرِّماحُ (nizələr ucları irəlidə vəziyyətdə yönəldi). وهم يُهْرَعُون إليه (və onlar ona tərəf sürüklənirlər, yəni aparılırlar). Bu babdan olmayan: الهَرْعَة (hərcə) — kiçik bir böcəkdir. Ona هَرِيعٌ (hari) və هريع (hari) deyilir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə «[هرع]» formatında başlamalıdır.",
+  "«الهاء فيه زائدة» ifadəsi «həmzə (və ya hə) hərfi burada artıqdır» kimi yanlış tərcümə edilib.",
+  "«سَفِير الشَّجرِ» ifadəsi «ağacların səfiri... səssiz hərəkət edən budaq» kimi yanlış tərcümə edilib və mətnə yad simvol («birிகi») qarışıb.",
+  "«(١)», «(٢)» və «(٣)» haşiyə rəqəmləri buraxılıb, «الهَرْعة» sözünün yazılışı dəyişdirilib."
+ ],
+ "review_ts": "2026-11-29T01:17:02.427Z"
 }

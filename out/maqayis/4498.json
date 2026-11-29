@@ -11,7 +11,17 @@
   "page_to": 95
  },
  "ar": "الواو والخاء والفاء: كلمةٌ، هى الوَخيف: ضَرْبُك الخَطْمىَّ فى الطَّسْت، تُوخِفُه ليختلط.",
- "az": "[وخف] (və-xa-fə): Vov, xain və fa hərfləri bir sözdən ibarətdir: الوَخيف (əl-vəxif) – xətmini (güləvəri) həvəngdəstədə döyməyin, qarışması üçün onu توخِفُه (tuxifuhu) – əzməyin.",
+ "az": "[وخف]\nالواو والخاء والفاء (vav, xa və fa): bir sözdür, o da الوَخيف sözüdür: qarışması üçün xətmi (güləbətin bitkisini) ləyəndə توخِفُه edərək (çalaraq, bulayaraq) döyməyindir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[وخف] (və-xa-fə): Vov, xain və fa hərfləri bir sözdən ibarətdir: الوَخيف (əl-vəxif) – xətmini (güləvəri) həvəngdəstədə döyməyin, qarışması üçün onu توخِفُه (tuxifuhu) – əzməyin.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları qeyri-standart verilmişdir («vov, xain»)",
+  "«الطَّسْت» sözü «ləyən/təşt» olduğu halda «həvəngdəstə» kimi səhv tərcümə edilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:42:45.967Z"
 }

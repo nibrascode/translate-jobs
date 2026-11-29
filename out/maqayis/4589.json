@@ -11,7 +11,17 @@
   "page_to": 124
  },
  "ar": "الواو والعين والنون ليس بأصلٍ، لكنهم يقولون: الوَعْنَة الأرضُ البيضاء (١). ويقولون: تَوَعَّنَت الإبلُ: أخَذَ فيها السِّمَن.",
- "az": "[وعن] الواو والعين والنون əsas deyildir, lakin deyirlər: الوَعْنَة (əl-vəhnə): ağ torpaqdır (١). Və deyirlər: تَوَعَّنَت الإبلُ (Dəvələr kökəldi).",
+ "az": "[وعن] الواو والعين والنون əsas deyildir, lakin deyirlər: الوَعْنَة: ağ torpaqdır (١). Və deyirlər: تَوَعَّنَت الإبلُ (Dəvələr kökəlməyə başladı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.841Z"
+ "ts": "2026-10-26T01:11:00.841Z",
+ "prev_az": "[وعن] الواو والعين والنون əsas deyildir, lakin deyirlər: الوَعْنَة (əl-vəhnə): ağ torpaqdır (١). Və deyirlər: تَوَعَّنَت الإبلُ (Dəvələr kökəldi).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Transkripsiyada hərf səhvi var («əl-vəhnə» ha hərfi ilə yazılıb, عين olmalıdır)",
+  "«أخذ فيها السمن» ifadəsi «kökəlməyə başladı» kimi düzgün dəqiqləşdirilməlidir"
+ ],
+ "review_ts": "2026-11-29T01:58:40.029Z"
 }

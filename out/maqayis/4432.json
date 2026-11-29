@@ -11,7 +11,19 @@
   "page_to": 76
  },
  "ar": "الواو والدال: كلمةٌ تدلُّ على مَحَبَّةٍ. وَدِدْتُه (٤): أحببته.\nووَدِدْتُ أنَّ ذاك كان، إِذا تمنَّيْتَه، أَوَدُّ فيهما جميعاً. وفى المحبَّة الوُدُّ، وفى التَّمنِّى الوَدَادة. وهو وَديدُ فلانٍ، أى يُحِبُّه.\nفأمَّا الوَدُّ: [ف] الوَتِد وقد ذكر.",
- "az": "[ود] (Vav və dal): Məhəbbətə dəlalət edən kəlmədir. (وَوَدِدْتُه) (vədidtuhu): Onu sevdim.\nVə (ووَدِدْتُ أنَّ ذاك كان) (vədidtu ənnə zəkə kanə) — sən bunu arzuladığın zaman, hər ikisində də eynidir. Məhəbbətdə əl-vüdd (الْوُدُّ), arzuda isə əl-vədadə (الْوَدَادَة). Və o, filankəsin vədidir (وَديَدُ فلانٍ), yəni onu sevir.\nAmma əl-vüdd (الْوُدُّ)isə: [o] əl-vətid -dir (الْوَتِد) və bu artıq qeyd olunmuşdur.",
+ "az": "[ود]\nالواو والدال: kəlməsi məhəbbətə dəlalət edir. وَدِدْتُه (vədidtuhu) (٤): onu sevdim deməkdir.\nBir şeyi arzuladıqda isə ووَدِدْتُ أنَّ ذاك كان (kaş o olaydı, deyə arzuladım) deyilir; hər ikisinin indiki zamanında أَوَدُّ (əvəddu) işlədilir. Məhəbbət mənasında الوُدُّ (əl-vudd), arzulamaq mənasında isə الوَدَادة (əl-vədadə) deyilir. وهو وَديدُ فلانٍ (o, filankəsin vədididir) — yəni onu sevir.\nفأمَّا الوَدُّ (əl-vədd) isə: payadır (الوَتِد) və artıq qeyd olunmuşdur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "prev_az": "[ود] (Vav və dal): Məhəbbətə dəlalət edən kəlmədir. (وَوَدِدْتُه) (vədidtuhu): Onu sevdim.\nVə (ووَدِدْتُ أنَّ ذاك كان) (vədidtu ənnə zəkə kanə) — sən bunu arzuladığın zaman, hər ikisində də eynidir. Məhəbbətdə əl-vüdd (الْوُدُّ), arzuda isə əl-vədadə (الْوَدَادَة). Və o, filankəsin vədidir (وَديَدُ فلانٍ), yəni onu sevir.\nAmma əl-vüdd (الْوُدُّ)isə: [o] əl-vətid -dir (الْوَتِد) və bu artıq qeyd olunmuşdur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«أَوَدُّ فيهما جميعاً» cümləsi tərcümə olunmamış, yerinə «hər ikisində də eynidir» yazılmışdır; halbuki mətndə hər iki felin indiki zaman formasının «أَوَدُّ» (əvəddu) olduğu bildirilir.",
+  "Mətnin əvvəlində «وَدِدْتُه» sözü səhvən «وَوَدِدْتُه» kimi yazılmışdır.",
+  "«فأمَّا الوَدُّ:» sözü fəthə ilə (əl-vədd) olduğu halda, zəmmə ilə «əl-vüdd» yazılmışdır.",
+  "«وَديدُ فلانٍ» ifadəsi səhvən «وَديَدُ فلانٍ» şəklində yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:34:12.616Z"
 }

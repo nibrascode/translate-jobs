@@ -11,7 +11,17 @@
   "page_to": 97
  },
  "ar": "الواو والدال والكاف: كلمةٌ واحدة، هى الوَدَك، وهو معروف. ويقال دَجاجةٌ وَدِيكةٌ، أى سَمينة. ورجلٌ وادِكٌ: له وَدَكٌ.",
- "az": "[ودك] (və-də-kə): Vov, dal və kaf hərfləri tək bir sözdür: الوَدَك (əl-vədək) – məlumdur. Deyilir: دَجاجةٌ وَدِيكةٌ (dəcəcətun vədikətun) – kök toyuq. ورجلٌ وادِكٌ (raculun vədikun) – piyə malikdir.",
+ "az": "[ودك]\n\nالواو والدال والكاف (vav, dal və kaf): tək bir kəlmədir, o da الوَدَك (piy, yağ) sözüdür ki, mənası məlumdur. Deyilir: دَجاجةٌ وَدِيكةٌ, yəni kök, piyli toyuq. رجلٌ وادِكٌ: piyli/yağlı adam.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ودك] (və-də-kə): Vov, dal və kaf hərfləri tək bir sözdür: الوَدَك (əl-vədək) – məlumdur. Deyilir: دَجاجةٌ وَدِيكةٌ (dəcəcətun vədikətun) – kök toyuq. ورجلٌ وادِكٌ (raculun vədikun) – piyə malikdir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الوَدَك» sözünün mənası tərcümə edilmədən sadəcə «məlumdur» yazılıb.",
+  "Ərəb hərflərinin adları düzəldilməlidir."
+ ],
+ "review_ts": "2026-11-29T01:44:24.257Z"
 }

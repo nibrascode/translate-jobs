@@ -11,7 +11,17 @@
   "page_to": 140
  },
  "ar": "الواو واللام والميم، فيه كلماتٌ تتشاكل. يقولون: الوَلْم:\nالحِزَام. والوَلم: حبلٌ يُشَدُّ بين التَّصدير والسَّفيف (٢) لئلاَّ يَقْلَقا. ويقال الوَلْم:\nكلُّ خيطٍ شَددتَ به شيئاً. وليس ببعد أن يكون اشتقاقُ الوَلِيمة من هذا، لأنه يكون عند عقد النِّكاح. وأهل للُّغة يقولون: طَعام العُرْس وَليمة.",
- "az": "«ولم» (vələm). Vəv, lam və mim: burada bir-birinə bənzər kəlmələr vardır. Deyirlər ki, اَلْوَلْمُ (vəlm) — kəmərdir. اَلْوَلْمُ (vəlm) — təkəssür (səhəngin və ya yükün alt ipi) ilə səfif (enli ip) arasında bağlanan ipdir ki, (yük) tərpənib sarsılmasın. Deyilir ki, اَلْوَلْمُ (vəlm) — bir şeyi bağladığın hər hansı bir sapdır. وَلِيمَة (vəlimə) sözünün bundan törəməsi uzaq ehtimal deyil, çünki o, nikah bağlandığı zaman olur. Dilçilər deyirlər ki, toy yeməyi vəlimədir.",
+ "az": "[ولم] Vav, lam və mim: bunda bir-birinə bənzəyən kəlmələr vardır. Deyirlər ki, اَلْوَلْمُ — kəmərdir. اَلْوَلْمُ — təsdir (köks kəməri) ilə səfif (qarın kəməri) arasında bağlanan ipdir ki, tərpənməsinlər (٢). Deyilir ki, اَلْوَلْمُ — bir şeyi bağladığın hər bir sapdır. وَلِيمَة (vəlimə) sözünün bundan törəməsi uzaq deyil, çünki o, nikah bağlandığı zaman olur. Dilçilər deyirlər ki, toy yeməyi vəlimədir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:17.059Z"
+ "ts": "2026-10-26T01:12:17.059Z",
+ "prev_az": "«ولم» (vələm). Vəv, lam və mim: burada bir-birinə bənzər kəlmələr vardır. Deyirlər ki, اَلْوَلْمُ (vəlm) — kəmərdir. اَلْوَلْمُ (vəlm) — təkəssür (səhəngin və ya yükün alt ipi) ilə səfif (enli ip) arasında bağlanan ipdir ki, (yük) tərpənib sarsılmasın. Deyilir ki, اَلْوَلْمُ (vəlm) — bir şeyi bağladığın hər hansı bir sapdır. وَلِيمَة (vəlimə) sözünün bundan törəməsi uzaq ehtimal deyil, çünki o, nikah bağlandığı zaman olur. Dilçilər deyirlər ki, toy yeməyi vəlimədir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«التصدير» (köks kəməri) sözü mətndə «təkəssür» kimi yanlış tərcümə və izah edilmişdir.",
+  "Maddə başlığının formatı pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T02:02:16.081Z"
 }

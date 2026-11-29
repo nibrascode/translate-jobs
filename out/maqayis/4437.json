@@ -11,7 +11,16 @@
   "page_to": 77
  },
  "ar": "الواو والطاء: كلمةٌ واحدة، هى الوَطْواط: الخُطَّاف، وبه سمِّى الْجَبانُ وَطواطاً. قال أبو بكر (١): الوَطْوَطَة: الضَّعف.",
- "az": "[وط] (Vav və ta): Tək kəlmədir, o da əl-vətvat (الْوَطْواط) — yarasa deməkdir, bununla qorxaq insan vətvat adlandırılmışdır. Əbu Bəkr (١) demişdir: Əl-vətvatə (الْوَطْوَطَة) — zəiflikdir.",
+ "az": "[وط] (Vav və ta): Tək kəlmədir, o da الوَطْواط sözüdür: qaranquş deməkdir; qorxaq adam da buna görə وَطواط adlandırılmışdır. Əbu Bəkr (١) demişdir: الوَطْوَطَة — zəiflikdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "prev_az": "[وط] (Vav və ta): Tək kəlmədir, o da əl-vətvat (الْوَطْواط) — yarasa deməkdir, bununla qorxaq insan vətvat adlandırılmışdır. Əbu Bəkr (١) demişdir: Əl-vətvatə (الْوَطْوَطَة) — zəiflikdir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الخُطَّاف» sözü «yarasa» deyil, «qaranquş»dur."
+ ],
+ "review_ts": "2026-11-29T01:26:36.478Z"
 }

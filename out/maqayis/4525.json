@@ -11,7 +11,17 @@
   "page_to": 104
  },
  "ar": "الواو والراء والهاء: كلمةٌ تدلُّ على اضطرابٍ وخُرْق.\nفالوَرْهاء: المرأة الحمقاء. والوَرَه: الخُرْق: وريحٌ ورهاءُ. فى هبوبها خُرْقٌ وعَجْرَفَة.\nوسَحابٌ وَرِهٌ: لا يُمسِك ماءه. ويقولون الوَرِه: اللَّحم الرَّخص (١). فإن كان صحيحاً فإنما سمِّى به لاضطرابه.",
- "az": "«وره» (vərh). الواو والراء والهاء: كلمةٌ تدلُّ على اضطرابٍ وخُرْق (اضطراب və səfehliyə dəlalət edən kəlmədir). فالوَرْهاء (əl-vərhə): المرأة الحمقاء (səfeh qadın). والوَرَه (əl-vərh): الخُرْق (səfehlik): وريحٌ ورهاءُ (vərhə külək). فى هبوبها خُرْقٌ وعَجْرَفَة (əsməsində səfehlik və kobudluq vardır). وسَحابٌ وَرِهٌ (vərih bulud): لا يُمسِك ماءه (suyunu saxlamayan). ويقولون (və deyirlər ki) الوَرِه (əl-vərih): اللَّحم الرَّخص (١) (yumşaq ət). فإن كان صحيحاً (əgər bu səhihdirsə) فإنما سمِّى به لاضطرابه (o, yalnız silkələnməsinə görə belə adlandırılmışdır).",
+ "az": "[وره] Vav, ra və hə: tərəddüdə (qeyri-sabitliyə) və səfehliyə dəlalət edən bir kəlmədir.\nفالوَرْهاء (əl-vərha): axmaq, səfeh qadındır. والوَرَه (əl-vərəh): səfehlikdir. وريحٌ ورهاءُ (vərha külək): əsməsində səbatsızlıq və kobudluq olandır.\nوسَحابٌ وَرِهٌ (vərih bulud): suyunu saxlaya bilməyəndir. Deyirlər ki, الوَرِه (əl-vərih): yumşaq ətdir (١). Əgər bu səhihdirsə, o, yalnız tərpənməsinə (ləngərlənməsinə) görə belə adlandırılmışdır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:09:51.520Z"
+ "ts": "2026-10-26T01:09:51.520Z",
+ "prev_az": "«وره» (vərh). الواو والراء والهاء: كلمةٌ تدلُّ على اضطرابٍ وخُرْق (اضطراب və səfehliyə dəlalət edən kəlmədir). فالوَرْهاء (əl-vərhə): المرأة الحمقاء (səfeh qadın). والوَرَه (əl-vərh): الخُرْق (səfehlik): وريحٌ ورهاءُ (vərhə külək). فى هبوبها خُرْقٌ وعَجْرَفَة (əsməsində səfehlik və kobudluq vardır). وسَحابٌ وَرِهٌ (vərih bulud): لا يُمسِك ماءه (suyunu saxlamayan). ويقولون (və deyirlər ki) الوَرِه (əl-vərih): اللَّحم الرَّخص (١) (yumşaq ət). فإن كان صحيحاً (əgər bu səhihdirsə) فإنما سمِّى به لاضطرابه (o, yalnız silkələnməsinə görə belə adlandırılmışdır).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«اضطراب» sözü ərəb qrafikası ilə tərcüməsiz saxlanılmışdır.",
+  "«لاضطرابه» sözünün mənası qeyri-dəqiq verilmişdir (ətin silkələnməsi yox, tərpənməsi, ləngərlənməsidir)."
+ ],
+ "review_ts": "2026-11-29T01:54:29.987Z"
 }

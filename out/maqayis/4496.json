@@ -11,7 +11,17 @@
   "page_to": 94
  },
  "ar": "الواو والخاء والضاد: كلمةٌ، وهى الطَّعن غير جائف.\nووخَضَه بالرُّمح.",
- "az": "[وخض] (və-xa-da): Vov, xain və dad hərfləri bir sözdən ibarətdir: daxilə keçməyən nizə zərbəsi. Onu nizə ilə وَخَضَه (vəxədəhu) – vurdu.",
+ "az": "[وخض]\nالواو والخاء والضاد (vav, xa və dad): bir sözdür, o da daxilə keçməyən (dərin olmayan) sancmadır.\nوَوَخَضَهُ بالرُّمح (onu nizə ilə sancdı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[وخض] (və-xa-da): Vov, xain və dad hərfləri bir sözdən ibarətdir: daxilə keçməyən nizə zərbəsi. Onu nizə ilə وَخَضَه (vəxədəhu) – vurdu.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adları qeyri-standart yazılmışdır («vov, xain»)",
+  "Format qaydası pozulmuş və lüzumsuz transkripsiyalar əlavə edilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:42:45.966Z"
 }

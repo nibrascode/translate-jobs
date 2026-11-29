@@ -11,7 +11,16 @@
   "page_to": 154
  },
  "ar": "الياء والتاء والميم. يقال: اليُتم فى النَّاس من قِبَل الأب، وفى سائر الحيوان من جهة الأمّ. ويقولون لكلِّ منفردٍ يتيم، حتَّى قالوا بَيْتٌ [من الشِّعر (٣)] يتيم وقال الشَّاعر يصف رامياً أصاب أتاناً وأيتم * أطفالَها:\nفناط بها سهماً شِداداً غِرارُه … وأيْتَمتِ الأطفالَ منها وجوبُها",
- "az": "[يتم] Ya, Ta və Mim. Deyirlər: İnsanlarda yetimlik ata tərəfindən, digər heyvanlarda isə ana tərəfindən olur. Hər tək qalan şeyə yetim deyirlər, hətta «beyt»ə [şeirdən olan (3)] yetim deyiblər. Şair dişi vəhşi eşşəyi vuran, balalarını yetim qoyan oxatanı təsvir edərək demişdir: فَنَاطَ بِهَا سَهْمًا شِدَادًا غِرَارُهُ … وَأَيْتَمْتَ الْأَطْفَالَ مِنْهَا وُجُوبُهَا",
+ "az": "[يتم] Ya, Ta və Mim. Deyirlər: İnsanlarda yetimlik ata tərəfindən, digər heyvanlarda isə ana tərəfindən olur. Hər tək qalan şeyə yetim deyirlər, hətta [şeirdən olan (٣)] beytə də yetim deyiblər. Şair dişi vəhşi eşşəyi vuran və balalarını yetim qoyan oxatanı təsvir edərək demişdir:\nفناط بها سهماً شِداداً غِرارُه … وأيْتَمتِ الأطفالَ منها وجوبُها\n(Ona itiuclu sağlam bir ox sancdı və onun yerə yıxılıb ölməsi balalarını yetim qoydu).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:12:40.329Z"
+ "ts": "2026-10-26T01:12:40.329Z",
+ "prev_az": "[يتم] Ya, Ta və Mim. Deyirlər: İnsanlarda yetimlik ata tərəfindən, digər heyvanlarda isə ana tərəfindən olur. Hər tək qalan şeyə yetim deyirlər, hətta «beyt»ə [şeirdən olan (3)] yetim deyiblər. Şair dişi vəhşi eşşəyi vuran, balalarını yetim qoyan oxatanı təsvir edərək demişdir: فَنَاطَ بِهَا سَهْمًا شِدَادًا غِرَارُهُ … وَأَيْتَمْتَ الْأَطْفَالَ مِنْهَا وُجُوبُهَا",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin Azərbaycan dilinə tərcüməsi mötərizədə verilməyib, buraxılıb."
+ ],
+ "review_ts": "2026-11-29T02:03:55.594Z"
 }

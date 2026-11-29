@@ -11,7 +11,17 @@
   "page_to": 101
  },
  "ar": "الواو والراء والعين: أصلٌ صحيح يدلُّ على الكفِّ والانقباض. منه الوَرَع: العِفَّة، وهى الكَفّ عما لا ينبغى؛ ورجلٌ وَرِعٌ.\nوالوَرَع: الرّجُل الْجَبان، ووَرُع يَوْرُعُ وُرعاً (٣)، إذا كان جباناً. وورَّعته:\nكَفَفته، وأورعته. و\nفى الحديث: «ورِّع اللصَّ ولا تُراعِهِ». أى بادِرْ إلى كفِّه\nوقَدْعِهِ ولا تنتظِرْه. وورَّعتُ الإبلَ عن الماء: رددتها. والوَريعة: اسمُ فرسٍ فى قوله:\nورُدَّ خليلَنا بعطاءِ صِدقٍ … وأَعْقِبْهُ الوَريعةَ من نِصابِ (١)",
- "az": "[ورع] (və-ra-‘ə): Vov, ra və eyn hərfləri çəkinməyə və qapanmağa dəlalət edən səhih bir əsasdır. الوَرَع (əl-vərə‘) – iffət, yəni yaramayan şeydən çəkinmək; və raculun vəri‘un (رجل وَرِعٌ). الوَرَع (əl-vərə‘) – qorxaq adam, vəru‘ə yərvu‘u vura‘an (وَرُع يَوْرُعُ وُرعاً), qorxaq olduqda. وورَّعته (vərrə‘tuhu) – onu saxladım, və orə’tuhu (أورعته). Hədisdə: «ورِّع اللصَّ ولا تُراعِهِ» («varri‘i-ləṣṣə və lə turā‘ihi») – yəni onun qarşısını almağa tələsh və gözləmə. وورَّعتُ الإبلَ عن الماء (vərrə‘tul-ibələş ‘anil-məi) – dəvələri sudan geri qaytardım. الوَريعة (əl-vəri‘ah) – bu sözdə atın adıdır: ورُدَّ خليلَنا بعطاءِ صِدقٍ … وأَعْقِبْهُ الوَريعةَ من نِصابِ (١) (və rudda xalilənə bi-‘aṭāi ṣidqin... və a‘qibhul-vəri‘atə min niṣābin).",
+ "az": "[ورع] Vav, ra və ayn: çəkinməyə və yığılmağa (özünü saxlamağa) dəlalət edən səhih bir əsasdır. Ondandır الوَرَع (əl-vəra'): iffət, o da yaraşmayan şeydən çəkinməkdir; رجلٌ وَرِعٌ (çəkingən, təqvalı kişi) deyilir.\nالوَرَع həmçinin qorxaq adam deməkdir; qorxaq olduqda وَرُع يَوْرُعُ وُرعاً (vərua yəvruu vur'an) (٣) deyilir. وورَّعته (onu çəkindirdim, saxladım) və أورعته deyilir.\nHədisdə buyurulur: «ورِّع اللصَّ ولا تُراعِهِ» («Oğrunu çəkindir, ona möhlət vermə»). Yəni onun qarşısını almağa və onu dəf etməyə tələs, onu gözləmə. وورَّعتُ الإبلَ عن الماء: dəvələri sudan geri qaytardım. الوَريعة isə şairin bu sözündə bir atın adıdır:\nورُدَّ خليلَنا بعطاءِ صِدقٍ … وأَعْقِبْهُ الوَريعةَ من نِصابِ (١)\n(«Dostumuzu layiqli bir bəxşişlə razı salıb yola sal və ona bəxşişin ardınca Nisab cinsindən olan əl-Vəriəni ver»).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:54.452Z"
+ "ts": "2026-10-26T01:08:54.452Z",
+ "prev_az": "[ورع] (və-ra-‘ə): Vov, ra və eyn hərfləri çəkinməyə və qapanmağa dəlalət edən səhih bir əsasdır. الوَرَع (əl-vərə‘) – iffət, yəni yaramayan şeydən çəkinmək; və raculun vəri‘un (رجل وَرِعٌ). الوَرَع (əl-vərə‘) – qorxaq adam, vəru‘ə yərvu‘u vura‘an (وَرُع يَوْرُعُ وُرعاً), qorxaq olduqda. وورَّعته (vərrə‘tuhu) – onu saxladım, və orə’tuhu (أورعته). Hədisdə: «ورِّع اللصَّ ولا تُراعِهِ» («varri‘i-ləṣṣə və lə turā‘ihi») – yəni onun qarşısını almağa tələsh və gözləmə. وورَّعتُ الإبلَ عن الماء (vərrə‘tul-ibələş ‘anil-məi) – dəvələri sudan geri qaytardım. الوَريعة (əl-vəri‘ah) – bu sözdə atın adıdır: ورُدَّ خليلَنا بعطاءِ صِدقٍ … وأَعْقِبْهُ الوَريعةَ من نِصابِ (١) (və rudda xalilənə bi-‘aṭāi ṣidqin... və a‘qibhul-vəri‘atə min niṣābin).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin tərcüməsi verilməyib.",
+  "Tərcümədə orfoqrafik səhv var («tələsh»)."
+ ],
+ "review_ts": "2026-11-29T01:46:52.402Z"
 }

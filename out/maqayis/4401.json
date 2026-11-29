@@ -11,7 +11,18 @@
   "page_to": 61
  },
  "ar": "الهاء واللام والباء: أصلٌ يدلُّ على سُبوغٍ فى شئِ وسَعَة.\nفالهُلْب: ما غلُظ من الشَّعر، كشعر الذَّنَب. وعيشٌ اهْلَبُ: واسع، كما يقال:\nعيش أزَبُّ. ويومٌ هَلاَّبٌ، إذا كان مطرُه دائماً فى لِين. والهَلاَّبة: الرِّيح الباردة مع قَطْرٍ (١)، ولذلك يقال لِشدَّة الزمان هُلْبَة. وإنَّما قِيل فرسٌ مهلوبٌ لأنّه قد جُزَّ هُلْبُ ذَنبِه.",
- "az": "[هلب] (hə-lə-bə): Hə, lam və ba hərfləri bir şeydə bolluğa və genişliyə dəlalət edən bir əsasdır. «الهُلْب» (əl-hulb) — quyruq tükü kimi cod və qalın olan tüklərdir. «عيشٌ اهْلَبُ» (عيش أزَبُّ) (işun əhləb) — geniş həyat, necə ki «عيش أزَبُّ» deyilir. «يومٌ هَلاَّبٌ» (yömun həllab) — yağışı yumşaq və davamlı olan gün. «الهَلاَّبة» (əl-həlləbə) — yağışla birlikdə olan soyuq küləkdir, buna görə də zamanın şiddətinə «هُلْبَة» (hulbə) deyilir. «فرسٌ مهلوبٌ» (fərisun məhlub) — quyruğunun tükləri qırxılmış at deməkdir.",
+ "az": "[هلب] (hə-lə-bə): Hə, lam və ba hərfləri bir şeydə bolluğa və genişliyə dəlalət edən bir əsasdır.\n«الهُلْب» (əl-hulb) — quyruq tükü kimi cod və qalın olan tüklərdir. «عيشٌ اهْلَبُ» (eyşun əhləb) — geniş həyat, necə ki «عيش أزَبُّ» (eyşun əzəbb — bol və geniş həyat) deyilir. «يومٌ هَلاَّبٌ» (yəvmun həllab) — yağışı yumşaq və davamlı olan gün. «الهَلاَّبة» (əl-həlləbə) — yağışla birlikdə olan soyuq küləkdir (١), buna görə də zamanın şiddətinə «هُلْبَة» (hulbə) deyilir. Atın quyruğunun cod tükləri (hulbu) kəsildiyi üçün ona məhz «فرسٌ مهلوبٌ» (fərasun məhlub — quyruğu qırxılmış at) deyilmişdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هلب] (hə-lə-bə): Hə, lam və ba hərfləri bir şeydə bolluğa və genişliyə dəlalət edən bir əsasdır. «الهُلْب» (əl-hulb) — quyruq tükü kimi cod və qalın olan tüklərdir. «عيشٌ اهْلَبُ» (عيش أزَبُّ) (işun əhləb) — geniş həyat, necə ki «عيش أزَبُّ» deyilir. «يومٌ هَلاَّبٌ» (yömun həllab) — yağışı yumşaq və davamlı olan gün. «الهَلاَّبة» (əl-həlləbə) — yağışla birlikdə olan soyuq küləkdir, buna görə də zamanın şiddətinə «هُلْبَة» (hulbə) deyilir. «فرسٌ مهلوبٌ» (fərisun məhlub) — quyruğunun tükləri qırxılmış at deməkdir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«عيشٌ اهْلَبُ» ifadəsinin yanında lazımsız «(عيش أزَبُّ)» təkrarı düşmüş və ikinci «عيش أزَبُّ» ifadəsinin mənası verilməmişdir.",
+  "Haşiyə rəqəmi (١) buraxılmışdır.",
+  "Son cümlədəki səbəb-nəticə əlaqəsi tam verilməmişdir."
+ ],
+ "review_ts": "2026-11-29T01:21:21.688Z"
 }

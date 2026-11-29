@@ -11,7 +11,17 @@
   "page_to": 79
  },
  "ar": "الواو والهمزة والراء. يقولون: استَوْأرَت الإبلُ: تتابعت.\nوذهب أبو إسحاقَ الزَّجّاجُ إلى أنَّ أصل الباب شِدَّة الحرّ. قال: وَوَئِرَ يومُنا:\nاشتَدّ حرّه وَأَراً (١). [و] يومٌ وئِرٌ. قال: ومنه الْإرةُ: حفرةٌ تكون لمُستَوْقَد النّار. وَوَأَر المكانَ: اتَّخَذَ حفرةً للنّار. قال: والوَأْر: شِدّة الفزَع، كأنَّه فزَعٌ يُحرِق من شِدّته. ووأَرْتُه أَثِرُهُ وَأْراً: أفزَعْته. ووُئِرَ زَيدٌ: ذُعِر.",
- "az": "[وأر] (Vav, həmzə və ra). Deyirlər: Dəvələr bir-inin ardınca getdi (استَوْأرَت الإبلُ).\nVə Əbu İshaq əz-Zəccaj qənaətə gəlmişdir ki, babın əsli istinin şiddətidir. O demişdir: Günümüz çox qızdı (وَوَئِرَ يومُنا), onun istisi şiddətləndi (وَأَراً) (١). Və isti gün (يومٌ وئِرٌ). O demişdir: Və onlardandır əl-irə (الْإرةُ) — odda isinmək üçün qazılan çuxur. O, çuxur düzəltdi (وَأَر المكانَ). O demişdir: Və əl-vər (الوَأْر) — qorxunun şiddətidir, sanki o şiddətindən yandran bir qorxudur. Mən onu qorxutdum (وأَرْتُه أَثِرُهُ وَأْراً). Və Zeyd qorxutuldu (وُئِرَ زَيدٌ).",
+ "az": "[وأر]\nالواو والهمزة والراء. Deyirlər: استَوْأرَت الإبلُ: Dəvələr bir-birinin ardınca getdi.\nƏbu İshaq əz-Zəccac belə hesab etmişdir ki, bu babın əsli istinin şiddətidir. O demişdir: وَوَئِرَ يومُنا (günümüz çox qızdı): اشتَدّ حرّه وَأَراً (١) (istisi şiddətləndi). [و] يومٌ وئِرٌ (isti gün). O demişdir: الْإرةُ (ocaq çuxuru) sözü də bundandır; o, od yandırılan yer üçün qazılan çuxurdur. وَوَأَر المكانَ: O məkanda od üçün çuxur düzəltdi. O demişdir: الوَأْر — qorxunun şiddətidir, sanki şiddətindən yandıran bir qorxudur. ووأَرْتُه أَثِرُهُ وَأْراً: Mən onu bərk qorxutdum. ووُئِرَ زَيدٌ: Zeyd dəhşətə düşdü (qorxuduldu).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:46.272Z"
+ "ts": "2026-10-26T01:07:46.272Z",
+ "prev_az": "[وأر] (Vav, həmzə və ra). Deyirlər: Dəvələr bir-inin ardınca getdi (استَوْأرَت الإبلُ).\nVə Əbu İshaq əz-Zəccaj qənaətə gəlmişdir ki, babın əsli istinin şiddətidir. O demişdir: Günümüz çox qızdı (وَوَئِرَ يومُنا), onun istisi şiddətləndi (وَأَراً) (١). Və isti gün (يومٌ وئِرٌ). O demişdir: Və onlardandır əl-irə (الْإرةُ) — odda isinmək üçün qazılan çuxur. O, çuxur düzəltdi (وَأَر المكانَ). O demişdir: Və əl-vər (الوَأْر) — qorxunun şiddətidir, sanki o şiddətindən yandran bir qorxudur. Mən onu qorxutdum (وأَرْتُه أَثِرُهُ وَأْراً). Və Zeyd qorxutuldu (وُئِرَ زَيدٌ).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«bir-inin» sözündə orfoqrafik səhv var.",
+  "«اتَّخَذَ حفرةً للنّار» ifadəsində «od üçün» mənası buraxılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:28:09.250Z"
 }

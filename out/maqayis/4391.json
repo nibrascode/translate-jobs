@@ -13,5 +13,10 @@
  "ar": "الهاء والقاف واللام ليس فيه إلاَّ الهِقْل، وهو الفتِىُّ من النَّعام. ويقولون: التَّهقُّل (١): المَشْىُ البطئ.",
  "az": "[هقل] (hə-qə-lə): Hə, qaf və lam hərflərində yalnız «الهِقْل» (əl-hiql) sözü vardır ki, o da cavan dəvəquşudur. Deyirlər: «التَّهقُّل» (ət-təhəqqül) — yavaş yerişdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:18:58.972Z"
 }

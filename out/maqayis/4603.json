@@ -11,7 +11,17 @@
   "page_to": 128
  },
  "ar": "الواو والغين والباء: كلمةٌ تدلُّ على سقوطٍ وضعف. منه الوَغْب: الرّجُل الجَبَان قال:\n* ولا ببرْشاعِ * الوِخامِ وَغْبٍ (٣) *\nوالأوغاب: أسقاط البَيت كالفَصْعة والئُرْمةِ ونحوِها.",
- "az": "[وغب] الواو والغين والباء: düşməyə və zəifliyə dəlalət edən sözdür. Bunlardan الوَغْب (əl-vəğb): qorxaq kişi. Demişdir: * ولا ببرْشاعِ * الوِخامِ وَغْبٍ (٣) *. Və الأوغاب (əl-oğab): evdəki səbət, qab-qacaq və bu kimi xırda-para əşyalardır.",
+ "az": "[وغب]\nvav, ğayn və ba: düşməyə və zəifliyə dəlalət edən kəlmədir. الوَغْب (qorxaq kişi) bundandır. [Şair] demişdir:\n* ولا ببرْشاعِ * الوِخامِ وَغْبٍ (٣) *\n(...nə axmaq, nə deşici baxışlı aciz, nə də qorxaqdır).\nالأوغاب isə: taxta çanaq (فَصْعة) və sınıq qab (ئُرْمة) kimi evdəki lazımsız, dəyərsiz əşyalardır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.842Z"
+ "ts": "2026-10-26T01:11:00.842Z",
+ "prev_az": "[وغب] الواو والغين والباء: düşməyə və zəifliyə dəlalət edən sözdür. Bunlardan الوَغْب (əl-vəğb): qorxaq kişi. Demişdir: * ولا ببرْشاعِ * الوِخامِ وَغْبٍ (٣) *. Və الأوغاب (əl-oğab): evdəki səbət, qab-qacaq və bu kimi xırda-para əşyalardır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir parçasının Azərbaycan dilində tərcüməsi verilməyib.",
+  "«أسقاط البيت» ifadəsi səhv tərcümə olunub."
+ ],
+ "review_ts": "2026-11-29T02:00:21.217Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 48
  },
  "ar": "الهاء والراء واللام. يقولون: الهَرْوَلة: بين المَشْى والعَدْو.",
- "az": "«هرل» — الهاء والراء واللام (hə, ra və lam). Deyirlər: الهَرْوَلة (hərvələ) — yeriməklə qaçış arasındakı sürətli addımlardır.",
+ "az": "[هرل] Hə, ra və lam. Deyirlər: الهَرْوَلة (hərvələ) — yeriməklə qaçış arasındakı sürətli yerişdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:39.865Z"
+ "ts": "2026-10-26T01:06:39.865Z",
+ "prev_az": "«هرل» — الهاء والراء واللام (hə, ra və lam). Deyirlər: الهَرْوَلة (hərvələ) — yeriməklə qaçış arasındakı sürətli addımlardır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə «[هرل]» formatında başlamalıdır."
+ ],
+ "review_ts": "2026-11-29T01:17:02.427Z"
 }

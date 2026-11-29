@@ -11,7 +11,17 @@
   "page_to": 85
  },
  "ar": "الواو والثاء والراء: كلمةٌ تدلُّ على وَطَاءةٍ فى شَيء. وفِراشٌ وَثْرٌ ووَثِيرٌ: وطِىٌّ. والمَيَاثِر: ثيابٌ حمرٌ تكون فى مراكب الأعاجم. وقولهم:\nوثَرَ الجملُ النَّاقةَ: ضرَبَها، كأنَّها له فراشٌ وثير.",
- "az": "[وثر] (və-sa-ra): Bir şeydə yumşaqlığa dəlalət edən sözdür. «فِرَشٌ وَثْرٌ ووَثِيرٌ» (vəsr və vəsir döşək) — yumşaq döşək. «المَيَاثِر» (məyasir) — əcəmlərin minik vasitələrində olan qırmızı örtüklər. Onların sözü: «وثَرَ الجملُ النَّاقةَ» (dəvə dişi dəvəni döydü) — onu döydü, sanki o dişi dəvə onun üçün yumşaq bir döşək idi.",
+ "az": "[وثر]\n(Vav, sa və ra): Bir şeydə yumşaqlığa və rahatlığa dəlalət edən sözdür. «فِراشٌ وَثْرٌ» və «وَثِيرٌ»: yumşaq və rahat döşək. «المَيَاثِر»: qeyri-ərəblərin (əcəmlərin) miniklərində olan qırmızı örtüklərdir. Onların: «وثَرَ الجملُ النَّاقةَ: ضرَبَها» (erkək dəvə dişi dəvəni aşdı / onunla cütləşdi) sözü də bundandır; sanki o dişi dəvə onun üçün yumşaq bir döşəkdir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وثر] (və-sa-ra): Bir şeydə yumşaqlığa dəlalət edən sözdür. «فِرَشٌ وَثْرٌ ووَثِيرٌ» (vəsr və vəsir döşək) — yumşaq döşək. «المَيَاثِر» (məyasir) — əcəmlərin minik vasitələrində olan qırmızı örtüklər. Onların sözü: «وثَرَ الجملُ النَّاقةَ» (dəvə dişi dəvəni döydü) — onu döydü, sanki o dişi dəvə onun üçün yumşaq bir döşək idi.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«وثَرَ الجملُ النَّاقةَ: ضرَبَها» ifadəsində «ضربها» sözü erkək heyvanın cütləşməsi (aşması) mənasındadır, «döydü» kimi kobud tərcümə səhvinə yol verilmişdir.",
+  "Ərəbcə «فِراشٌ» sözü «فِرَشٌ» kimi səhv yazılıb."
+ ],
+ "review_ts": "2026-11-29T01:38:44.612Z"
 }

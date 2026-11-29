@@ -13,5 +13,10 @@
  "ar": "الواو والطاء والباء: كلمةٌ واحدة، هى وَطْب اللّبَن:\nسِقاؤه. ويشبَّه به المرأةُ العظيمة الثّدْى، فيقال وَطْباء. والوَطْب: الرّجُل الجافِى؛ وهذا أيضاً من التَّشبيه.",
  "az": "[وطب] (Vətəb): الواو والطاء والباء (vav, tə və ba): tək bir kəlmədir, o da وَطْب اللّبَن (vətbul-ləbən): süd tuluğudur. Böyük sinəli qadına da bundan bənzətilərək vətbə (وَطْباء) deyilir. Vətb — kobud, sərt kişi; bu da yenə bənzətmədəndir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:41.230Z"
+ "ts": "2026-10-26T01:10:41.230Z",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:59:24.902Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 132
  },
  "ar": "الواو والقاف والذال: كلمةٌ تدلُّ على ضَربٍ بخَشَب. منه الوَقْذ: الإيلام بالضَّرب. وشاةٌ موقوذة: ضُرِبت بالخشَب حتَّى ماتت.\nومما ليس من هذا القياس وُقِذَت النّاقةُ: دَرَّتْ على كَرْهٍ فقَلّ لبنُها.",
- "az": "[وقذ] (vəqəz) — الواو والقاف والذال: كلمةٌ تدلُّ على ضَربٍ بخَشَب (vav, qaf və ذal: taxta ilə vurmağa dəlalət edən bir kəlmədir). منه الوَقْذ: الإيلام بالضَّرب (vəqiz — zərbə ilə ağrıtmaq bundandır). وشاةٌ موقوذة: ضُرِبت بالخشَب حتَّى ماتت (moquz qoyun — taxta ilə vurularaq öldürülən qoyundur). ومما ليس من هذا القياس وُقِذَت النّاقةُ: دَرَّتْ على كَرْهٍ فقَلّ لبنُها (Bu qiyasdan olmayan isə vəqizətun-naqədir: dəvə istəməyərəkdən süd verdi və südü azaldı).",
+ "az": "[وقذ] (vəqəz) — الواو والقاف والذال: كلمةٌ تدلُّ على ضَربٍ بخَشَب (vav, qaf və zal: taxta ilə vurmağa dəlalət edən bir kəlmədir). منه الوَقْذ: الإيلام بالضَّرب (vəqz — zərbə ilə ağrıtmaq bundandır). وشاةٌ موقوذة: ضُرِبت بالخشَب حتَّى ماتت (moquz qoyun — taxta ilə vurularaq öldürülən qoyundur).\nومما ليس من هذا القياس وُقِذَت النّاقةُ: دَرَّتْ على كَرْهٍ فقَلّ لبنُها (Bu qiyasdan olmayan isə «vuqizət an-naqə» ifadəsidir: dəvə istəməyərəkdən süd verdi və südü azaldı).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وقذ] (vəqəz) — الواو والقاف والذال: كلمةٌ تدلُّ على ضَربٍ بخَشَب (vav, qaf və ذal: taxta ilə vurmağa dəlalət edən bir kəlmədir). منه الوَقْذ: الإيلام بالضَّرب (vəqiz — zərbə ilə ağrıtmaq bundandır). وشاةٌ موقوذة: ضُرِبت بالخشَب حتَّى ماتت (moquz qoyun — taxta ilə vurularaq öldürülən qoyundur). ومما ليس من هذا القياس وُقِذَت النّاقةُ: دَرَّتْ على كَرْهٍ فقَلّ لبنُها (Bu qiyasdan olmayan isə vəqizətun-naqədir: dəvə istəməyərəkdən süd verdi və südü azaldı).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«zal» hərfinin adı yanlış olaraq «ذal» yazılıb."
+ ],
+ "review_ts": "2026-11-29T02:01:25.960Z"
 }

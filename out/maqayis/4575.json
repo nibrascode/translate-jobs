@@ -11,7 +11,16 @@
   "page_to": 120
  },
  "ar": "الواو والطاء والفاء: أصلٌ صحيحٌ يدلُّ على طولِ شئ ورَخَاوته. من ذلك: الوَطَف: طُول الأشفار وتَهدُّلُها. والوطف: انهمالُ المطر.\nوالأوطف: البعير القصيرُ شعرِ الأذُنينِ والعينَين. وإنّما يُراد بهذا أنّه لا يبلغ به وَطَفُه أن يكونَ أزبّ، لأنَّ كلَّ أَزَبَّ نَفور. فهذا دونَ الأزبّ، وإلاَّ فهو تامُّ الشعر. ويستعار فيقال: هو فى عيشٍ أوْطَف، أى واسعٍ رخِىّ.",
- "az": "[وطف] (Vətəf): الواو والطاء والفاء (vav, tə və fa): bir şeyin uzunluğuna və yumşaqlığına dəlalət edən səhih bir kökdür. Bunlardandır: الوَطَف (əl-vətəf): kirpiklərin uzun olması və göz üstünə tökülməsi. Vətəf — yağmurun şiddətlə yağması. Və əftəf (الأوطف) — qulaqlarının və gözlərinin tükləri qısa olan dəvə. Bununla o nəzərdə tutulur ki, onun vətəfi onu qıllı (özəb) olma həddinə çatdırmır, çünki hər bir qıllı dəvə hürkək olur. Bu, qıllı olmaqdan bir az azdır, yoxsa onun tükləri tamdır. Məcazi olaraq deyilir: هو فى عيشٍ أوْطَف (huva fi 'eyşin ötvəf), yəni geniş, rahat dolanışıqdadır.",
+ "az": "[وطف]\nالواو والطاء والفاء (vav, ta və fa): bir şeyin uzunluğuna və yumşaqlığına dəlalət edən səhih bir əsasdır. Buradandır: الوَطَف: kirpiklərin uzunluğu və aşağı sallanması. والوطف: yağışın şiddətlə tökülməsi.\nوالأوطف: qulaqlarının və gözlərinin tükü qısa olan dəvədir. Bununla qəsd edilən odur ki, onun bu vətəfi çox tüklü (أزبّ) olma həddinə çatmır, çünki hər bir çox tüklü dəvə hürkək olur. Bu, çox tüklüdən bir az azdır, əks halda onun tükü tamdır. Məcazi olaraq işlədilib deyilir: هو فى عيشٍ أوْطَف, yəni geniş, firavan dolanışıqdadır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:10:41.230Z"
+ "ts": "2026-10-26T01:10:41.230Z",
+ "prev_az": "[وطف] (Vətəf): الواو والطاء والفاء (vav, tə və fa): bir şeyin uzunluğuna və yumşaqlığına dəlalət edən səhih bir kökdür. Bunlardandır: الوَطَف (əl-vətəf): kirpiklərin uzun olması və göz üstünə tökülməsi. Vətəf — yağmurun şiddətlə yağması. Və əftəf (الأوطف) — qulaqlarının və gözlərinin tükləri qısa olan dəvə. Bununla o nəzərdə tutulur ki, onun vətəfi onu qıllı (özəb) olma həddinə çatdırmır, çünki hər bir qıllı dəvə hürkək olur. Bu, qıllı olmaqdan bir az azdır, yoxsa onun tükləri tamdır. Məcazi olaraq deyilir: هو فى عيشٍ أوْطَف (huva fi 'eyşin ötvəf), yəni geniş, rahat dolanışıqdadır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الأوطف» sözü üçün «əftəf» və «ötvəf» kimi təhrif olunmuş formalar yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T01:59:24.902Z"
 }

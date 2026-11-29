@@ -11,7 +11,19 @@
   "page_to": 69
  },
  "ar": "الهاء والنون والدال ليس بقياسٍ، وفيه أسماءٌ موضوعةٌ وضعا فهِند: اسمُ امرأةٍ. وهُنَيدةُ: مائةٌ من الإبل (١). قال.\nأعطَوْا هُنيدةَ يحدوها ثمانيةٌ … ما فى عَطائِهِمُ مَنٌّ وَلَا سرفُ (٢)\nويقال للمائتين هِنْد. أمَّا قولهم: هَنَّدَتْ فلانةُ قلبى: ذهبت به، وهنَّدَتْ فلانةُ فلاناً: أورثَتْهُ عِشقاً بمغازَلةِ - فكلامٌ لا يعرَّج عليه.\nوقولهم: التَّهنيد: شَحْذُ السيف المهنَّد، إنما هو طبع على سيوف الهِند.",
- "az": "«هند» (hənd): Hə, nun və dal qisası olmayan bir sözdür, onda qəsdən qoyulmuş adlar vardır: هِند (Hind) — qadın adı. وهُنَيدةُ (hunəydə) — yüz dəvədir (١). Şair demişdir: أعطَوْا هُنيدةَ يحدوها ثمانيةٌ … ما فى عَطائِهِمُ مَنٌّ وَلَا سَرَفُ (٢) (Səkkiz nəfərin sürdüyü yüz dəvəni hədiyyə etdilər; onların bəxşişində minnət də yoxdur, israf da). İki yüz dəvəyə هِنْد (hind) deyilir. Onların فلانةُ قلبى: ذهبت به، وهنَّدَتْ فلانةُ فلاناً (Filankəs qəlbimi hənd etdi: apardı, filankəs filankəsi hənd etdi) — ona sevgi aşılamaqla aşiq etdi sözünə gəldikdə isə — bu, heç bir əsası olmayan sözdür. Onların التَّهنيد (əl-təhnid) — mühənnəd qılıncını itiləməkdir sözü isə, sadəcə Hindistan qılınclarının təbiətinə aid edilməsidir.",
+ "az": "[هند]\nالهاء والنون والدال (hə, nun və dal): müəyyən bir qiyasa əsaslanmır; burada xüsusi olaraq qoyulmuş adlar vardır: هِند (Hind): qadın adıdır. وهُنَيدةُ (Hunəydə): yüz dəvə deməkdir (١). Şair demişdir:\nأعطَوْا هُنيدةَ يحدوها ثمانيةٌ … ما فى عَطائِهِمُ مَنٌّ وَلَا سرفُ (٢)\n(«Səkkiz nəfərin qabağına qatıb sürdüyü yüz dəvəni bəxşiş verdilər; onların bu bəxşişində nə minnət var, nə də israf»).\nİki yüz dəvəyə isə هِنْد (hind) deyilir. Onların: هَنَّدَتْ فلانةُ قلبى («Filankəs qəlbimi apardı») və هَنَّدَتْ فلانةُ فلاناً («Filankəs filankəsi naz-qəmzə ilə özünə aşiq etdi») sözlərinə gəldikdə isə, bu, etibar edilməyən, əsassız bir sözdür.\nOnların: التَّهنيد (ət-təhnid): «mühənnəd (Hind qılıncı) qılıncını itiləməkdir» sözü isə sadəcə Hind qılıncları kimi döyülüb hazırlanmasıdır.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«هند» (hənd): Hə, nun və dal qisası olmayan bir sözdür, onda qəsdən qoyulmuş adlar vardır: هِند (Hind) — qadın adı. وهُنَيدةُ (hunəydə) — yüz dəvədir (١). Şair demişdir: أعطَوْا هُنيدةَ يحدوها ثمانيةٌ … ما فى عَطائِهِمُ مَنٌّ وَلَا سَرَفُ (٢) (Səkkiz nəfərin sürdüyü yüz dəvəni hədiyyə etdilər; onların bəxşişində minnət də yoxdur, israf da). İki yüz dəvəyə هِنْد (hind) deyilir. Onların فلانةُ قلبى: ذهبت به، وهنَّدَتْ فلانةُ فلاناً (Filankəs qəlbimi hənd etdi: apardı, filankəs filankəsi hənd etdi) — ona sevgi aşılamaqla aşiq etdi sözünə gəldikdə isə — bu, heç bir əsası olmayan sözdür. Onların التَّهنيد (əl-təhnid) — mühənnəd qılıncını itiləməkdir sözü isə, sadəcə Hindistan qılınclarının təbiətinə aid edilməsidir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Başlıq formatı qaydaya uyğun deyil («[هند]» ilə başlamalıdır).",
+  "«أمَّا قولهم: هَنَّدَتْ فلانةُ قلبى» cümləsindəki birinci «هَنَّدَتْ» feli tərcümədə düşmüşdür.",
+  "«إنما هو طبع على سيوف الهِند» cümləsi təhrif olunub («Hindistan qılınclarının təbiətinə aid edilməsidir» deyil, «sadəcə Hind qılıncları kimi döyülüb hazırlanmasıdır» mənasındadır).",
+  "Abzas bölgüsü pozulmuşdur."
+ ],
+ "review_ts": "2026-11-29T01:23:58.000Z"
 }

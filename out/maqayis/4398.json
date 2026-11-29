@@ -11,7 +11,18 @@
   "page_to": 60
  },
  "ar": "الهاء والكاف والعين يدلُّ على تطامُنٍ وخُضوع. وهَكَعت البقَرُ تحتَ ظلِّ الشْجر من شِدَّة الحرِّ: سكنَتْ. ويقال للعَظْم إذا انكَسَر بعد جَبْرٍ: قد هَكَع واهتكَع الرّجُل: خَشَع. وهكع اللّيلُ: أرخَى سدولَه.\nوذَهَب فما يُدْرَى أينَ هَكَع، كأنَّه استَخْفَى وتَوارَى، كما تهقع البقر.\nوالهَكْعَة (١): الرّجُل العاجز يَهْكَع لكلٍّ، أى يَخشَع. ويقولون:\nالهُكَاع: السَّعال. هَكَع يَهْكَعُ هُكاعاً: سَعَلَ.",
- "az": "[هكع] (hə-kə-ə): Hə, kaf və eyn hərfləri alçalmağa və xəcalətə, itaətə dəlalət edir. «هَكَعت البقَرُ تحتَ ظلِّ الشْجر من شِدَّة الحرِّ» (həkətil-bəqaru təhtə zilliş-şəcəri min şiddətil-hərr) — inəklər istinin şiddətindən ağacın kölgəsi altında sakitləşdilər. Sınıqdan sonra bitişən sümük haqqında deyilir: «قد هَكَع واهتكَع الرّجُل» (qəd həкә və ihtəkar-racülü) — kişi itaət etdi, boyun əydi. «وهكع اللّيلُ» (və həcəl-ləylü) — gecə pərdələrini saldı. Getdi və harada gizləndiyi bilinmədi, sanki inəklərin gizləndiyi kimi gizləndi və gözə dəymədi. «الهَكْعَة» (əl-həkcə) — hər kəsə boyun əyən, itaət edən aciz adamdır. Deyirlər: «الهُكَاع» (əl-hukac) — öskürəkdir. «هَكَع يَهْكَعُ هُكَاعاً» (həkə yəh’əu hukacən) — öskürdü.",
+ "az": "[هكع] (hə-kə-ə): Hə, kaf və eyn hərfləri alçalmağa və itaətə dəlalət edir. «هَكَعت البقَرُ تحتَ ظلِّ الشْجر من شِدَّة الحرِّ» (həkəətil-bəqaru təhtə zilliş-şəcəri min şiddətil-hərr) — inəklər istinin şiddətindən ağacın kölgəsi altında sakitləşdilər. Sümük sarınıb bitişdikdən sonra yenidən sındıqda deyilir: «قد هَكَع» (qəd həkəə — yenidən sındı). «واهتكَع الرّجُل» (vəhtəkəər-racülü) — kişi itaət etdi, boyun əydi. «وهكع اللّيلُ» (və həkəəl-ləylü) — gecə pərdələrini saldı.\\n«وذَهَب فما يُدْرَى أينَ هَكَع» (və zəhəbə fəma yüdra əynə həkəə) — getdi və harada gizləndiyi bilinmədi, sanki inəklərin gizləndiyi kimi gizləndi və gözə dəymədi.\\n«والهَكْعَة» (əl-həkətu) (١) — hər kəsə boyun əyən, yəni itaət edən aciz adamdır. Deyirlər:\\n«الهُكَاع» (əl-hüka) — öskürəkdir. «هَكَع يَهْكَعُ هُكاعاً» (həkəə yəhkəu hükaən) — öskürdü.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هكع] (hə-kə-ə): Hə, kaf və eyn hərfləri alçalmağa və xəcalətə, itaətə dəlalət edir. «هَكَعت البقَرُ تحتَ ظلِّ الشْجر من شِدَّة الحرِّ» (həkətil-bəqaru təhtə zilliş-şəcəri min şiddətil-hərr) — inəklər istinin şiddətindən ağacın kölgəsi altında sakitləşdilər. Sınıqdan sonra bitişən sümük haqqında deyilir: «قد هَكَع واهتكَع الرّجُل» (qəd həкә və ihtəkar-racülü) — kişi itaət etdi, boyun əydi. «وهكع اللّيلُ» (və həcəl-ləylü) — gecə pərdələrini saldı. Getdi və harada gizləndiyi bilinmədi, sanki inəklərin gizləndiyi kimi gizləndi və gözə dəymədi. «الهَكْعَة» (əl-həkcə) — hər kəsə boyun əyən, itaət edən aciz adamdır. Deyirlər: «الهُكَاع» (əl-hukac) — öskürəkdir. «هَكَع يَهْكَعُ هُكَاعاً» (həkə yəh’əu hukacən) — öskürdü.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«تطامُنٍ وخُضوع» ifadəsində «xəcalətə» sözü artıq və yanlışdır.",
+  "Sümüyün bitişdikdən sonra yenidən sınması ilə bağlı cümlə sonrakı cümləyə qarışdırılıb və mənası təhrif edilib.",
+  "Transliterasiyada kiril «к» hərfi və bir sıra səhv oxunuşlar («həcəl-ləylü», «əl-həkcə», «əl-hukac», «yəh’əu») var."
+ ],
+ "review_ts": "2026-11-29T01:18:58.974Z"
 }

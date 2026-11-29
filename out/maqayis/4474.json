@@ -11,7 +11,16 @@
   "page_to": 86
  },
  "ar": "الواو والجيم والحاء. كلمةٌ تدلُّ على سَتر شئٍ لشئ. وكلُّ ما استَتَرتَ به وِجاح ووَجاح (٢). ويقال الوجاح: الشَّخص (٣)، لأنَّ كلَّ شخصٍ يستُر ما وراءَه. ومنه: حفَرتُ حَتَّى أوْجَحْت، أى بلغت الصَّفا. والصَّفا يستُر ما تَحتَه ويمنعُه.",
- "az": "[وجح] (və-im-hə). Bir şeyin başqa bir şeyi örtməsinə dəlalət edən sözdür. Arxasında gizləndiyin hər şeyə «وِجاح» və «وَجاح» (vijah və vəcah) (٢) deyilir. Deyilir ki, «الوجاح» (vəcah) — cisimdir (٣), çünki hər bir cisim arxasında olanı gizlədir. Bundandır: «حَفَرتُ حَتَّى أوْجَحْت» (sərt qayaya çatana qədər qazdım) — yəni hamar qayaya çatdım. Qaya öz altındakını örtür və qoruyur.",
+ "az": "[وجح] الواو والجيم والحاء (vav, cim və ha). Bir şeyin başqa bir şeyi örtməsinə dəlalət edən sözdür. Arxasında gizləndiyin (örtündüyün) hər bir şeyə «وِجاح» və «وَجاح» (٢) deyilir. Deyilir ki, «الوجاح»: şəxsdir (qaraltı, cisimdir) (٣), çünki hər bir şəxs öz arxasında olanı örtür. Bundandır: «حفَرتُ حَتَّى أوْجَحْت» (qazdım, nəhayət sərt qayaya çatdım), yəni hamar qayaya çatdım. Hamar qaya (əs-səfa) isə öz altındakını örtür və ona mane olur.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وجح] (və-im-hə). Bir şeyin başqa bir şeyi örtməsinə dəlalət edən sözdür. Arxasında gizləndiyin hər şeyə «وِجاح» və «وَجاح» (vijah və vəcah) (٢) deyilir. Deyilir ki, «الوجاح» (vəcah) — cisimdir (٣), çünki hər bir cisim arxasında olanı gizlədir. Bundandır: «حَفَرتُ حَتَّى أوْجَحْت» (sərt qayaya çatana qədər qazdım) — yəni hamar qayaya çatdım. Qaya öz altındakını örtür və qoruyur.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adında təhrif var: «və-im-hə» («vav, cim və ha» olmalıdır)."
+ ],
+ "review_ts": "2026-11-29T01:39:09.707Z"
 }

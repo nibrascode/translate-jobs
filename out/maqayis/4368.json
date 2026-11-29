@@ -11,7 +11,18 @@
   "page_to": 51
  },
  "ar": "الهاء والزاء والقاف، كلماتٌ فى قياسٍ واحد. امرأة هزقة:\nلا تستقِرّ. وكذلك المِهْزاق. والهَزِق: الرَّعد (٣). وأهْزَقَ الرَّجُل (٤): ضحِك.\nوحِمَارٌ هَزِقٌ: كثير الاستِنان.",
- "az": "«هزق» — الهاء والزاء والقاف (hə, zay və qaf), bir qiyasda olan kəlmələrdir. امرأة هزقة (yerində qərar tutmayan qadın). Həmçinin المِهْزاق (mihzaq). والهَزِق (haziq) — ildırım. وأهْزَقَ الرّجُل (adam güldü). وحِمَارٌ هَزِقٌ (çox oynaq olan uzunqulaq).",
+ "az": "[هزق]\nالهاء والزاء والقاف (hə, zay və qaf), bir qiyasda olan kəlmələrdir. امرأة هزقة (yerində qərar tutmayan qadın). Həmçinin المِهْزاق (mihzaq). والهَزِق (həziq) — göy gurultusu (٣). وأهْزَقَ الرَّجُل (٤) (adam güldü). وحِمَارٌ هَزِقٌ (çox oynaq olan uzunqulaq).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:06:39.865Z"
+ "ts": "2026-10-26T01:06:39.865Z",
+ "prev_az": "«هزق» — الهاء والزاء والقاف (hə, zay və qaf), bir qiyasda olan kəlmələrdir. امرأة هزقة (yerində qərar tutmayan qadın). Həmçinin المِهْزاق (mihzaq). والهَزِق (haziq) — ildırım. وأهْزَقَ الرّجُل (adam güldü). وحِمَارٌ هَزِقٌ (çox oynaq olan uzunqulaq).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [هزق] formatında deyil.",
+  "Haşiyə rəqəmləri (٣) və (٤) buraxılmışdır.",
+  "«الرَّعد» (göy gurultusu) «ildırım» kimi tərcümə edilmiş, «الرَّجُل» sözünün hərəkəsi dəyişdirilmişdir."
+ ],
+ "review_ts": "2026-11-29T01:17:38.520Z"
 }

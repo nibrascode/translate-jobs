@@ -13,5 +13,10 @@
  "ar": "الهاء والميم والكاف: كلمةٌ واحدة. انهمَكَ فى الأمر:\nجَدَّ ولَجّ.",
  "az": "«همك» (həmək): Hə, mim və kaf hərfləri tək bir kəlmədir. انهمَكَ فى الأمر (işə qərq oldu): səy göstərdi və israrlı oldu.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:23:35.313Z"
 }

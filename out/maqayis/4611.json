@@ -11,7 +11,16 @@
   "page_to": 130
  },
  "ar": "الواو والفاء والزاء: كلمةٌ تدلُّ على عَجَلةٍ وقلّة استقراره وأنا على وفَزٍ وأوفازٍ، أى عجَلة. قال الشَّيبانىّ: هو على أوفازٍ، ولم يُقَلْ منه واحد. والوْفَزُ:\nالنَّشْز (٣) من الأرض. وكذلك يقال: جَلَسَ مُستوفِزاً، كأنّه غير مستقِرّ.",
- "az": "[وفز] (vəfəz) — الواو والفاء والزاء: كلمةٌ تدلُّ على عَجَلةٍ وقلّة استقراره وأنا على وفَزٍ وأوفازٍ، أى عجَلة (vav, fa və zay: tələsikliyə və qərarsızlığa dəlalət edən bir kəlmədir. Mən vəfəzin və ovfazın üzərindəyəm, yəni tələm-tələsik). قال الشَّيبانىّ: هو على أوفازٍ، ولم يُقَلْ منه واحد (Şeybani dedi: o, ovfaz üzərindədir, bunun təki deyilməmişdir). والوْفَزُ: النَّشْز (٣) من الأرض (vəfəz — yerin hündür hissəsidir). وكذلك يقال: جَلَسَ مُستوفِزاً، كأنّه غير مستقِرّ (Həmçinin deyilir: mustəvizən oturdu — elə bil ki, qərar tutmayıb).",
+ "az": "[وفز] (vəfəz) — الواو والفاء والزاء: كلمةٌ تدلُّ على عَجَلةٍ وقلّة استقراره وأنا على وفَزٍ وأوفازٍ، أى عجَلة (vav, fa və zey: tələsikliyə və qərar tutmanın azlığına dəlalət edən bir kəlmədir. «Mən vəfəz və ovfaz üzərindəyəm» deyilir, yəni tələm-tələsik). قال الشَّيبانىّ: هو على أوفازٍ، ولم يُقَلْ منه واحد (Şeybani dedi: o, ovfaz üzərindədir, bunun təki deyilməmişdir). والوْفَزُ: النَّشْز (٣) من الأرض (vəfəz — yerin hündür hissəsidir). وكذلك يقال: جَلَسَ مُستوفِزاً، كأنّه غير مستقِرّ (Həmçinin deyilir: mustəvfizən oturdu — sanki qərar tutmayıb).",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وفز] (vəfəz) — الواو والفاء والزاء: كلمةٌ تدلُّ على عَجَلةٍ وقلّة استقراره وأنا على وفَزٍ وأوفازٍ، أى عجَلة (vav, fa və zay: tələsikliyə və qərarsızlığa dəlalət edən bir kəlmədir. Mən vəfəzin və ovfazın üzərindəyəm, yəni tələm-tələsik). قال الشَّيبانىّ: هو على أوفازٍ، ولم يُقَلْ منه واحد (Şeybani dedi: o, ovfaz üzərindədir, bunun təki deyilməmişdir). والوْفَزُ: النَّشْز (٣) من الأرض (vəfəz — yerin hündür hissəsidir). وكذلك يقال: جَلَسَ مُستوفِزاً، كأنّه غير مستقِرّ (Həmçinin deyilir: mustəvizən oturdu — elə bil ki, qərar tutmayıb).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«مُستوفِزاً» sözünün transliterasiyasında «f» hərfi buraxılmışdır («mustəvizən» yazılmışdır)."
+ ],
+ "review_ts": "2026-11-29T02:00:24.318Z"
 }

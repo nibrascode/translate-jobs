@@ -11,7 +11,16 @@
   "page_to": 87
  },
  "ar": "الواو والجيم والذال. كلمةٌ صحيحة، هى الوَجْذ، نُقرة فى الصَّخرة (٢)، والجمع وِ جاذ (٣). وبلغنا أنَّه يقال، أوجَذَه على الأمر، أكْرَهَه.",
- "az": "[وجذ] (və-im-zal). Səhih bir sözdür, o da «الوَجْذ» (vəc - qayada çuxur) — qayadakı çuxurdur (٢), cəmi «وِ جاذ» (vijaz) (٣). Bizə çatmışdır ki, «أوجَذَه على الأمر» (onu işə məcbur etdi) — yəni onu o işə məcbur etdi, deyilər.",
+ "az": "[وجذ] الواو والجيم والذال (vav, cim və zal). Səhih bir sözdür, o da «الوَجْذ»: qayadakı çuxurdur (٢), cəmi «وِجاذ» (٣) gəlir. Bizə çatmışdır ki: «أوجَذَه على الأمر»: «أكْرَهَه» (onu o işə məcbur etdi), deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:08:07.749Z"
+ "ts": "2026-10-26T01:08:07.749Z",
+ "prev_az": "[وجذ] (və-im-zal). Səhih bir sözdür, o da «الوَجْذ» (vəc - qayada çuxur) — qayadakı çuxurdur (٢), cəmi «وِ جاذ» (vijaz) (٣). Bizə çatmışdır ki, «أوجَذَه على الأمر» (onu işə məcbur etdi) — yəni onu o işə məcbur etdi, deyilər.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Hərf adında təhrif var: «və-im-zal» («vav, cim və zal» olmalıdır)."
+ ],
+ "review_ts": "2026-11-29T01:39:09.707Z"
 }

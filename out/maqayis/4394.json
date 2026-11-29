@@ -11,7 +11,18 @@
   "page_to": 59
  },
  "ar": "الهاء والقاف والعين. فيه ثلاث كلمات: الهَقْعَة: نجمٌ من منازل القَمَر.\nوالكلمة الأخرى الهَقْعة: دائرة تكون بزَور الفرَس. قال:\nوقد يَركبُ المهقوعَ مَنْ لَسْتَ مثلَه … وقد يركب المهقوع زَوجُ حَصانِ (١)\nوالكلمة الأخرى: اهتُقِعَ لونُه، مثل امتُقِعَ.",
- "az": "[هقع] (hə-qə-ə): Hə, qaf və eyn. Burada üç kəlmə vardır: «الهَقْعَة» (əl-həqə ay): ay mənzillərindən bir ulduz. Digər kəlmə «الهَقْعة» (əl-həqə): atın döşündəki dairə. Şair demişdir: وقد يَركبُ المهقوعَ مَنْ لَسْتَ مثلَه … وقد يركب المهقوع زَوجُ حَصانِ (Sənin kimi olmayan kəs başıbəlalı atı minər... Və əsilzadə qadının əri də başıbəlalı atı minər). Digər kəlmə: «اهتُقِعَ لونُه» (ihtuqiə lônuhu) — «امتُقِعَ» (imtuqiə) kimi rəngi saraldı, dəyişdi.",
+ "az": "[هقع] (hə-qə-ə): Hə, qaf və eyn. Burada üç kəlmə vardır: «الهَقْعَة» (əl-həqə) — ay mənzillərindən bir ulduz.\\nDigər kəlmə «الهَقْعة» (əl-həqə): atın döşündəki dairə. Şair demişdir:\\nوقد يَركبُ المهقوعَ مَنْ لَسْتَ مثلَه … وقد يركب المهقوع زَوجُ حَصانِ (١) (Sənin kimi olmayan kəs döşündə nişanəsi olan atı minər... Və əsilzadə qadının əri də nişanəli atı minər).\\nDigər kəlmə: «اهتُقِعَ لونُه» (ihtüqiə ləvnühü) — «امتُقِعَ» (imtüqiə) kimi rəngi saraldı, dəyişdi.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "prev_az": "[هقع] (hə-qə-ə): Hə, qaf və eyn. Burada üç kəlmə vardır: «الهَقْعَة» (əl-həqə ay): ay mənzillərindən bir ulduz. Digər kəlmə «الهَقْعة» (əl-həqə): atın döşündəki dairə. Şair demişdir: وقد يَركبُ المهقوعَ مَنْ لَسْتَ مثلَه … وقد يركب المهقوع زَوجُ حَصانِ (Sənin kimi olmayan kəs başıbəlalı atı minər... Və əsilzadə qadının əri də başıbəlalı atı minər). Digər kəlmə: «اهتُقِعَ لونُه» (ihtuqiə lônuhu) — «امتُقِعَ» (imtuqiə) kimi rəngi saraldı, dəyişdi.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Mötərizədə «əl-həqə ay» şəklində yazı xətası var.",
+  "Transliterasiyada «ihtuqiə lônuhu» ifadəsi qeyri-dəqiqdir.",
+  "Beytdəki «المهقوع» sözünün mənası dəqiqləşdirilməli və haşiyə rəqəmi (١) saxlanmalıdır."
+ ],
+ "review_ts": "2026-11-29T01:18:58.973Z"
 }

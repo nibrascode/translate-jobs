@@ -11,7 +11,18 @@
   "page_to": 65
  },
  "ar": "الهاء والميم والراء: أصلٌ يدلُّ على صَبٍّ وانصباب. وهَمَر دمْعه. وهَمَرَ الدّمعُ وانهمَرَ: سالَ. وفلانٌ يُهامِر الشَّئ، إذا أخذه جَرْفا.\nوهَمَر فى كلامِهِ: أكثرَ. وهو مِهمارٌ، أى كثير الكلام. وهَمَر له من مالِه، كأنَّه صَبّه له صَبَّا.",
- "az": "«همر» (həmər): Hə, mim və ra hərfləri tökülməyə və axıb tökülməyə dəlalət edən bir əsldir. وهَمَر دمْعه (onun göz yaşı axdı). وهَمَرَ الدّمعُ وانهمَرَ (göz yaşı axdı və töküldü): aktı. Filankəs فلانٌ يُهامِر الشَّئ (filankəs şeyi hamir edər) — onu kökündən qoparıb alarsa. وهَمَر فى كلامِهِ (danışığında həmar etdi): çox danışdı. وهو مِهمارٌ (o mihmardır) — yəni çox danışandır. وهَمَر له من مالِه (ona malından həmər etdi) — sanki onu [sel kimi] tökdü.",
+ "az": "[همر] Hə, mim və ra: tökməyə və axıb tökülməyə dəlalət edən bir əsldir. وهَمَر دمْعه: göz yaşını axıtdı. وهَمَرَ الدّمعُ وانهمَرَ: göz yaşı axdı və töküldü: axdı. فلانٌ يُهامِر الشَّئ (filankəs şeyi hamir edir) — onu süpürüb apararaq (hamısını birdən) götürdükdə deyilir.\nوهَمَر فى كلامِهِ: danışığında çoxluq etdi (çox danışdı). وهو مِهمارٌ: yəni çox danışandır. وهَمَر له من مالِه: sanki ona malından sel kimi töküb verdi.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:26.299Z"
+ "ts": "2026-10-26T01:07:26.299Z",
+ "prev_az": "«همر» (həmər): Hə, mim və ra hərfləri tökülməyə və axıb tökülməyə dəlalət edən bir əsldir. وهَمَر دمْعه (onun göz yaşı axdı). وهَمَرَ الدّمعُ وانهمَرَ (göz yaşı axdı və töküldü): aktı. Filankəs فلانٌ يُهامِر الشَّئ (filankəs şeyi hamir edər) — onu kökündən qoparıb alarsa. وهَمَر فى كلامِهِ (danışığında həmar etdi): çox danışdı. وهو مِهمارٌ (o mihmardır) — yəni çox danışandır. وهَمَر له من مالِه (ona malından həmər etdi) — sanki onu [sel kimi] tökdü.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«وهَمَر دمْعه» təsirli fel olduğu halda təsirsiz («göz yaşı axdı») kimi tərcümə edilmişdir.",
+  "«جَرْفا» sözü «kökündən qoparıb» deyil, «süpürüb apararaq, hamısını birdən götürərək» mənasındadır.",
+  "«aktı» orfoqrafik xətadır («axdı» olmalıdır)."
+ ],
+ "review_ts": "2026-11-29T01:23:35.312Z"
 }

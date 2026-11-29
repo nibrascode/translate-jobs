@@ -11,7 +11,17 @@
   "page_to": 129
  },
  "ar": "الواو والفاء والحرف المعتلّ: كلمةٌ تدلُّ على إكمالٍ وإتمام.\nمنه الوَفاء: إتمام العَهْد وإكمال الشَّرط. ووَفَى: أوْفَى، فهو وفِىٌّ. ويقولون:\nأوْفَيْتُكَ الشّئَ، إذا قَضَيْتَه إيّاهُ وافياً. وتوفَّيْتُ الشَّئَ واستَوْفَيْته؛ [إذا أخذتَه كُلّه (١)] حَتَّى لم تتركْ منه شيئاً. ومنه يقال للميِّت: تَوفَّاه اللّه.",
- "az": "[وفى] (vəfa) — الواو والفاء والحرف المعتلّ: كلمةٌ تدلُّ على إكمالٍ وإتمام (vav, fa və mütəll hərf: tamamlamağa və sona çatdırmağa dəlalət edən bir kəlmədir). منه الوَفاء: إتمام العَهْد وإكمال الشَّرط (vəfa — əhdin tamamlanması və şərtin yerinə yetirilməsi bundandır). ووَفَى: أوْفَى، فهو وفِىٌّ (vəfa: öfa, o halda o, vəfidir). ويقولون: أوْفَيْتُكَ الشّئَ، إذا قَضَيْتَه إيّاهُ وافياً (Və deyirlər: ovfaytükəş-şəyə — sənə o şeyi tam şəkildə ödədiyin zaman). وتوفَّيْتُ الشَّئَ واستَوْفَيْته؛ [إذا أخذتَه كُلّه (١)] حَتَّى لم تتركْ منه شيئاً (və təvəffəytüş-şəyə və istəvfaytühü — [onu hamısını aldığın zaman] heç bir şey buraxmayana qədər). ومنه يقال للميِّت: تَوفَّاه اللّه (Bundandır ki, ölən şəxsə deyilir: təvəffəhullah — Allah onun ruhunu tam aldı).",
+ "az": "[وفى]\nvav, fa və illətli hərf: tamamlamağa və sona çatdırmağa dəlalət edən kəlmədir.\nالوَفاء: əhdin tamamlanması və şərtin yerinə yetirilməsidir. ووَفَى və أوْفَى eyni mənada işlənir, onun ismi-faili وفِىٌّ-dir. Və deyirlər: أوْفَيْتُكَ الشّئَ (bir şeyi birinə tam şəkildə ödədiyin zaman). وتوفَّيْتُ الشَّئَ və استَوْفَيْته: heç bir şey saxlamadan [onu bütünlüklə aldığın zaman (١)] işlənir. Buradandır ki, ölənlər haqqında: تَوفَّاه اللّه (Allah onun canını tam olaraq aldı) deyilir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:25.984Z"
+ "ts": "2026-10-26T01:11:25.984Z",
+ "prev_az": "[وفى] (vəfa) — الواو والفاء والحرف المعتلّ: كلمةٌ تدلُّ على إكمالٍ وإتمام (vav, fa və mütəll hərf: tamamlamağa və sona çatdırmağa dəlalət edən bir kəlmədir). منه الوَفاء: إتمام العَهْد وإكمال الشَّرط (vəfa — əhdin tamamlanması və şərtin yerinə yetirilməsi bundandır). ووَفَى: أوْفَى، فهو وفِىٌّ (vəfa: öfa, o halda o, vəfidir). ويقولون: أوْفَيْتُكَ الشّئَ، إذا قَضَيْتَه إيّاهُ وافياً (Və deyirlər: ovfaytükəş-şəyə — sənə o şeyi tam şəkildə ödədiyin zaman). وتوفَّيْتُ الشَّئَ واستَوْفَيْته؛ [إذا أخذتَه كُلّه (١)] حَتَّى لم تتركْ منه شيئاً (və təvəffəytüş-şəyə və istəvfaytühü — [onu hamısını aldığın zaman] heç bir şey buraxmayana qədər). ومنه يقال للميِّت: تَوفَّاه اللّه (Bundandır ki, ölən şəxsə deyilir: təvəffəhullah — Allah onun ruhunu tam aldı).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«الحرف المعتل» ifadəsi «mütəll hərf» kimi yazılıb (illətli hərf olmalıdır).",
+  "Bütün ərəbcə cümlələr tərcümə mətni içərisində lüzumsuz olaraq təkrar olunub və format pozulub."
+ ],
+ "review_ts": "2026-11-29T02:00:21.218Z"
 }

@@ -11,7 +11,16 @@
   "page_to": 127
  },
  "ar": "الواو والغين والميم: كلمةٌ واحدة، هى الوَغْم: الغَيْظ فى الصَّدر، والحِقْدُ. قال:\nيَقومُ على الوَغْمِ فى قومِهِ … فيَعفُو إذا شاءَ أو ينتقِمْ\nفأمَّا قولُهم: وَغَم بالخَبَر فأصلُه نَغَم.",
- "az": "[وغم] الواو والغين والميم: tək bir sözdür, o da الوَغْم (əl-vəğm): sinədəki qəzəb və kin. Demişdir: * يَقومُ على الوَغْمِ فى قومِهِ … in yəfüə iza şaa əv yəntəqim * (Öz qövmü arasında kin üstündə durar ... istəsə bağışlayar, istəsə intiqam alar). Amma onların وَغَم بالخَبَر (xəbəri yaydı və ya dedi) demələrinə gəldikdə, onun əsli نَغَم (nəğəm)-dir.",
+ "az": "[وغم]\nvav, ğayn və mim: tək bir kəlmədir, o da الوَغْم (sinədəki qəzəb və kin)-dir. [Şair] demişdir:\nيَقومُ على الوَغْمِ فى قومِهِ … فيَعفُو إذا شاءَ أو ينتقِمْ\n(Öz qövmü arasında kin üstündə durar, istəsə bağışlayar, istəsə intiqam alar).\nAmma onların وَغَم بالخَبَر (xəbəri bildirdi) demələrinə gəldikdə, onun əsli نَغَم-dir.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:11:00.842Z"
+ "ts": "2026-10-26T01:11:00.842Z",
+ "prev_az": "[وغم] الواو والغين والميم: tək bir sözdür, o da الوَغْم (əl-vəğm): sinədəki qəzəb və kin. Demişdir: * يَقومُ على الوَغْمِ فى قومِهِ … in yəfüə iza şaa əv yəntəqim * (Öz qövmü arasında kin üstündə durar ... istəsə bağışlayar, istəsə intiqam alar). Amma onların وَغَم بالخَبَر (xəbəri yaydı və ya dedi) demələrinə gəldikdə, onun əsli نَغَم (nəğəm)-dir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.6-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Şeir beytinin ikinci tayı ərəb qrafikası əvəzinə latın hərfləri ilə təhrif olunaraq verilib."
+ ],
+ "review_ts": "2026-11-29T02:00:21.216Z"
 }

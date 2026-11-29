@@ -13,5 +13,10 @@
  "ar": "الهاء والكاف والميم تدلُّ على تفحُّمٍ وتهدُّم. وهَكَم هَكْماً:\nتقَحَّمَ على النَّاس وتعرَّضَهم بشَرّ. والتهكُّم: التَّهزُّؤ: وتهكَّمَتِ البِئرُ: تهدَّمت.",
  "az": "[هكم] (hə-kə-mə): Hə, kaf və mim hərfləri kömürləşməyə və dağılmağa dəlalət edir. «هَكَم هَكْماً» (həkəm həkmən) — insanların üzərinə hücum etdi və onlara şər ilə toxundu. «التهكُّم» (ət-təhəkküm) — istehza etmək. «تهكَّمَتِ البِئرُ» (təhəkkəmətil-biirü) — quyu uçuldu, dağıldı.",
  "model": "gemini-3.5-flash-lite",
- "ts": "2026-10-26T01:07:03.082Z"
+ "ts": "2026-10-26T01:07:03.082Z",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T01:18:58.973Z"
 }
