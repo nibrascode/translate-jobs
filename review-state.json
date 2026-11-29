@@ -3,7 +3,7 @@
  "total": 4703,
  "reviewed": 4685,
  "changed": 3734,
- "failed": 17,
+ "failed": 18,
  "runs": [
   {
    "date": "2026-11-15T06:15:35.949Z",
@@ -442,6 +442,16 @@
    "models": {
     "gemini-4-hydrogen": 2,
     "gemini-3.8-flash": 1
+   },
+   "stop": "queue_empty"
+  },
+  {
+   "date": "2026-11-29T22:39:31.803Z",
+   "calls": 1,
+   "reviewed": 0,
+   "changed": 0,
+   "models": {
+    "gemini-4-hydrogen": 1
    },
    "stop": "queue_empty"
   }
