@@ -11,9 +11,18 @@
   "page_to": 143
  },
  "ar": "الواو واللام والحاء. يقولون: الوَلِيح: الْجُوالِق، الواحدة وليحة. قال:\n* جُلِّلنَ فَوقَ الولايا الوَليحا (٣) *",
- "az": "«ولح» (vələh/vələc - hə). Vəv, lam və hə. Deyirlər ki: اَلْوَلِيحُ (vəlih) — qumaş torbadır (cüvalik), təkli vəlihədir. (Şair) demişdir: «جُلِّلْنَ فَوْقَ الْوَلَايَا الْوَلِيحَا» («Onlar vəlaya üzərində cüvaliklərlə örtüldülər») (٣).",
+ "az": "[ولح]\nVav, lam və ha. Deyirlər ki: الوَلِيح (çuval/böyük torba), təki وليحة (vəlihə)dir. (Şair) demişdir:\n* جُلِّلنَ فَوقَ الولايا الوَليحا * («Palanların üstündən çuvallarla örtüldülər») (٣).",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولح» (vələh/vələc - hə). Vəv, lam və hə. Deyirlər ki: اَلْوَلِيحُ (vəlih) — qumaş torbadır (cüvalik), təkli vəlihədir. (Şair) demişdir: «جُلِّلْنَ فَوْقَ الْوَلَايَا الْوَلِيحَا» («Onlar vəlaya üzərində cüvaliklərlə örtüldülər») (٣).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [ولح] formatında deyil və mötərizədə qarışıq qeyd verilib.",
+  "Şeir beytindəki «الولايا» sözü tərcümə edilmədən «vəlaya» kimi saxlanılıb və ərəbcə sitatların hərəkələri dəyişdirilib."
+ ],
+ "review_ts": "2026-11-29T13:18:31.966Z"
 }

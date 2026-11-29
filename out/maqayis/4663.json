@@ -11,9 +11,18 @@
   "page_to": 147
  },
  "ar": "الواو والهاء والتاء. يقال: أَوهَتَ اللَّحمُ، إذا أنْتَنَ، يُوهِتُ إيهاتاً.",
- "az": "[وهت] الواو والهاء والتاء (v-h-t). Deyilir: أَوْهَتَ اللَّحمُ (Ət iyləndi), o zaman ki, üfunət verər، يُوهِتُ إيهاتاً (iylənər, üfunət verərlər).",
+ "az": "[وهت]\nVav, hə və ta. Deyilir: أَوهَتَ اللَّحمُ (ət iyləndi), yəni üfunət verdikdə [belə deyilir]; يُوهِتُ إيهاتاً (iylənir, iylənmə).",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:40.328Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "[وهت] الواو والهاء والتاء (v-h-t). Deyilir: أَوْهَتَ اللَّحمُ (Ət iyləndi), o zaman ki, üfunət verər، يُوهِتُ إيهاتاً (iylənər, üfunət verərlər).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "«يُوهِتُ إيهاتاً» ifadəsində tək şəxs əvəzinə cəm («üfunət verərlər») işlədilmişdir.",
+  "Tərcümədə ərəb vergülü («،») saxlanılmış və «أَوهَتَ» sözünə AR-da olmayan sükun əlavə edilmişdir."
+ ],
+ "review_ts": "2026-11-29T13:19:19.446Z"
 }

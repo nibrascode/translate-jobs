@@ -11,9 +11,18 @@
   "page_to": 145
  },
  "ar": "الواو واللام والغين: كلمةٌ واحدة، وهى قولُهم: وَلغَ الكَلْبُ فى الإناء يَلَغُ، ويُولَغ إذا أَوْلَغَه صاحبُه. أنشدنا علىُّ بن إبراهيمَ القَطّانُ قال:\nأنشدنا ثعلب:\nما مَرَّ يومٌ إلاَّ وعِندهُما … لَحمُ رجالٍ أو يُولَغَانِ دما (٤)\nورجلٌ مُستَولِغٌ: لا يبالى ذمّاً ولا عاراً.",
- "az": "«ولغ» (vələğ). Vəv, lam və ğın: tək bir kəlmədir, o da onların sözüdür: وَلَغَ الْكَلْبُ فَى الْإِنَاءِ يَلَغُ (vələğəl-kəlbü fil-inai yələğ) — it qaba dilini batırıb içdi, sahibinin əməli ilə أُولِغَ (ulığə) olar. Əli ibn İbrahim əl-Qəttan bizə söyləyib dedi: Səsləb bizə söylədi: «مَا مَرَّ يَوْمٌ إِلَّا وَعِنْدَهُمَا … لَحْمُ رِجَالٍ أَوْ يُولَغَانِ دَمَا» («Elə bir gün keçməz ki, onların yanında kişilərin əti olmasın, yaxud da qan içməsinlər») (٤). رَجُلٌ مُسْتَوْلِغٌ (raculün müstəvliğ) — qınama və ayıbdan qorxmayan kimsədir.",
+ "az": "[ولغ]\nVav, lam və ğayn: tək bir kəlmədir. O da onların bu sözüdür: وَلغَ الكَلْبُ فى الإناء يَلَغُ (it qaba dilini batırıb içdi / yaladı, yalayır); sahibi ona içirtdiyi zaman isə يُولَغ (ona içirdilər) deyilir. Əli ibn İbrahim əl-Qəttan bizə şeir oxuyub dedi:\nSə'ləb bizə oxudu:\nما مَرَّ يومٌ إلاَّ وعِندهُما … لَحمُ رجالٍ أو يُولَغَانِ دما (٤)\n(«Elə bir gün keçməz ki, onların yanında ya kişilərin əti olmasın, ya da onlara qan içirdilməsin»).\nورجلٌ مُستَولِغٌ: qınağa və ayıba əhəmiyyət verməyən kimsədir.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولغ» (vələğ). Vəv, lam və ğın: tək bir kəlmədir, o da onların sözüdür: وَلَغَ الْكَلْبُ فَى الْإِنَاءِ يَلَغُ (vələğəl-kəlbü fil-inai yələğ) — it qaba dilini batırıb içdi, sahibinin əməli ilə أُولِغَ (ulığə) olar. Əli ibn İbrahim əl-Qəttan bizə söyləyib dedi: Səsləb bizə söylədi: «مَا مَرَّ يَوْمٌ إِلَّا وَعِنْدَهُمَا … لَحْمُ رِجَالٍ أَوْ يُولَغَانِ دَمَا» («Elə bir gün keçməz ki, onların yanında kişilərin əti olmasın, yaxud da qan içməsinlər») (٤). رَجُلٌ مُسْتَوْلِغٌ (raculün müstəvliğ) — qınama və ayıbdan qorxmayan kimsədir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "«يُولَغ إذا أَوْلَغَه صاحبُه» cümləsində «يُولَغ» feli səhvən «أُولِغَ» kimi yazılmış və mənası təhrif edilmişdir.",
+  "Alim adı «Səsləb» deyil, «Sə'ləb» olmalıdır."
+ ],
+ "review_ts": "2026-11-29T13:34:31.203Z"
 }

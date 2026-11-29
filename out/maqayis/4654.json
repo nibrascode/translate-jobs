@@ -11,9 +11,18 @@
   "page_to": 145
  },
  "ar": "الواو واللام والقاف: كلمةٌ تدلُّ على إسراعٍ وخفّة. يقال جاءت الإبل نَلِقُ، أى تُسرِع قال:\n* جاءت به عَنْسٌ من الشَّام تَلِقْ (١) *\nوعلى هذا قراءة من قرأ: «إذ تلقونه بألسنتكم (٢)». وناقَةٌ وَلَقَى:\nسريعة. والوَلْق: أخَفُّ الطَّعن، وَلَقَهُ بالسَّيف وَلَقات. ووَلَق يَلِقُ: كَذَب؛ كلُّ هذا قياسُه واحد.\nومن الباب الأَوْلَقُ الجُنون. يقال: أخَذَه الأَوْلَق. ورجُلٌ مُؤَوْلَق على مُعَوْلقٍ: به جُنون.",
- "az": "«ولق» (vələq). Vəv, lam və qaf: sürət və yüngüllüyə dəlalət edən bir kəlmədir. Deyilir: جَاءَتِ الْإِبِلُ نَلِقُ (cəatil-ibil nəliq) — yəni dəvələr sürətlə gəlir. (Şair) demişdir: «جَاءَتْ بِهِ عَنْسٌ مِنَ الشَّآمِ تَلِقْ» («Onu Şamdan sürətlə gələn dişi dəvə gətirdi») (١). Buna əsasən (Quran-dakı) bu qiraətdir: «إِذْ تَلَقَّوْنَهُ بِأَلْسِنَتِكُمْ» («Onda ki, onu dillərinizlə qarşılayırdınız») (٢). وَلَقَى نَاقَةٌ (naqatün vələqiy) — sürətli dəvədir. اَلْوَلْقُ (vəlq) — ən yüngül zərbədir, onu qılıncla وَلَقَهُ بِالسَّيْفِ وَلَقَاتٍ (vələqəhü bis-səyfi vələqatin) vurdu. وَلَقَ يَلِقُ (vələqə yəliq) — yalan danışdı; bütün bunların qiyasları eynidir. Bu fəsildəndir: اَلْأَوْلَقُ (əvləq) — dəlilik. Deyilir: أَخَذَهُ الْأَوْلَقُ (əxəzəhul-əvləq) — onu dəlilik tutdu. رَجُلٌ مُؤَوْلَقٌ عَلَى مُعَوْلَقٍ (raculün muəvləqun alə muəvləq) — dəli olan kimsədir.",
+ "az": "[ولق]\nVav, lam və qaf: sürətə və yüngüllüyə dəlalət edən bir kəlmədir. Deyilir: جاءت الإبل نَلِقُ, yəni dəvələr sürətlə gəlir. (Şair) demişdir:\n* جاءت به عَنْسٌ من الشَّام تَلِقْ (١) *\n(«Onu Şamdan sürətlə qaçan güclü bir dişi dəvə gətirdi»).\nBuna əsasən: «إذ تلقونه بألسنتكم (٢)» («O vaxt ki, onu dillərinizlə bir-birinizə ötürür / yalanı sürətlə yayırdınız») oxuyan kimsənin qiraətidir. وناقَةٌ وَلَقَى: sürətli (dəvədir). والوَلْق: zərbənin ən yüngülüdür; وَلَقَهُ بالسَّيف وَلَقات (ona qılıncla yüngül zərbələr endirdi). ووَلَق يَلِقُ: yalan danışdı; bütün bunların qiyası birdir.\nBu babdandır: الأَوْلَقُ dəlilikdir. Deyilir: أخَذَه الأَوْلَق (onu dəlilik tutdu). ورجُلٌ مُؤَوْلَق («müovləq» vəznində): onda dəlilik olan kimsədir.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولق» (vələq). Vəv, lam və qaf: sürət və yüngüllüyə dəlalət edən bir kəlmədir. Deyilir: جَاءَتِ الْإِبِلُ نَلِقُ (cəatil-ibil nəliq) — yəni dəvələr sürətlə gəlir. (Şair) demişdir: «جَاءَتْ بِهِ عَنْسٌ مِنَ الشَّآمِ تَلِقْ» («Onu Şamdan sürətlə gələn dişi dəvə gətirdi») (١). Buna əsasən (Quran-dakı) bu qiraətdir: «إِذْ تَلَقَّوْنَهُ بِأَلْسِنَتِكُمْ» («Onda ki, onu dillərinizlə qarşılayırdınız») (٢). وَلَقَى نَاقَةٌ (naqatün vələqiy) — sürətli dəvədir. اَلْوَلْقُ (vəlq) — ən yüngül zərbədir, onu qılıncla وَلَقَهُ بِالسَّيْفِ وَلَقَاتٍ (vələqəhü bis-səyfi vələqatin) vurdu. وَلَقَ يَلِقُ (vələqə yəliq) — yalan danışdı; bütün bunların qiyasları eynidir. Bu fəsildəndir: اَلْأَوْلَقُ (əvləq) — dəlilik. Deyilir: أَخَذَهُ الْأَوْلَقُ (əxəzəhul-əvləq) — onu dəlilik tutdu. رَجُلٌ مُؤَوْلَقٌ عَلَى مُعَوْلَقٍ (raculün muəvləqun alə muəvləq) — dəli olan kimsədir.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Qiraət sitatında «تلقونه» sözünə təşdid artırılaraq məşhur qiraət kimi yazılmışdır, halbuki müəllif kökün mənasına uyğun olan fərqli qiraəti («تَلِقُونَهُ») qəsd edir.",
+  "«ناقة ولقى» ifadəsində sözlərin sırası tərsinə çevrilmişdir («وَلَقَى نَاقَةٌ»)."
+ ],
+ "review_ts": "2026-11-29T13:34:31.203Z"
 }

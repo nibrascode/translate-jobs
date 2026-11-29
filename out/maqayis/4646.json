@@ -11,9 +11,19 @@
   "page_to": 143
  },
  "ar": "الواو واللام والجيم: كلمةٌ تدلُّ على دُخول شئ. يقال وَلَج فى مَنزِلِه، ووَلَجَ البيتَ يَلِجُ وُلوجاً. والوَلِيجة: البِطانةُ والدُّخَلاء. [و] يقال رجلٌ خُرَجَةٌ وُلجَةٌ: كثيرُ الخروج والوُلوج. والوَلِجَة: وجَعٌ يَلجُ جَوفَ\nالإنسان (١). ويقولون: الوَلجَ: الطَّريق فى الرَّمْل (٢)، وهو من القياس.",
- "az": "«ولج» (vələc). Vəv, lam və cim: bir şeyin daxil olmasına dəlalət edən bir kəlmədir. Deyilir: وَلَجَ فَى مَنْزِلِهِ (vələcə fi mənzilihi) və وَلَجَ الْبَيْتَ يَلِجُ وُلُوجاً (vələcəl-bəytə yəlicu vulucən). اَلْوَلِيجَةُ (vəlicə) — sirdaş və daxili köməkçidir. [Və] deyilir: رَجُلٌ خُرَجَةٌ وُلَجَةٌ (raculün xurəcətün vuləcətün) — çox çölə çıxan və çox içəri girən. اَلْوَلِجَةُ (vəlicə) — insanın daxilinə girən bir ağrıdır (١). Deyirlər ki, اَلْوَلَجُ (vələc) — qumluqdakı yoldur (٢), bu da qiyasdandır.",
+ "az": "[ولج]\nVav, lam və cim: bir şeyin daxil olmasına dəlalət edən bir kəlmədir. Deyilir: وَلَج فى مَنزِلِه (mənzilinə daxil oldu) və وَلَجَ البيتَ يَلِجُ وُلوجاً (evə daxil oldu). الوَلِيجة (sirdaş və yaxın adamlar). [Və] deyilir: رجلٌ خُرَجَةٌ وُلجَةٌ (çox çölə çıxan və çox içəri girən kişi). الوَلِجَة (insanın içərisinə girən bir ağrıdır) (١). Deyirlər ki, الوَلجَ (qumluqdakı yoldur) (٢), bu da qiyasdandır.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.059Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولج» (vələc). Vəv, lam və cim: bir şeyin daxil olmasına dəlalət edən bir kəlmədir. Deyilir: وَلَجَ فَى مَنْزِلِهِ (vələcə fi mənzilihi) və وَلَجَ الْبَيْتَ يَلِجُ وُلُوجاً (vələcəl-bəytə yəlicu vulucən). اَلْوَلِيجَةُ (vəlicə) — sirdaş və daxili köməkçidir. [Və] deyilir: رَجُلٌ خُرَجَةٌ وُلَجَةٌ (raculün xurəcətün vuləcətün) — çox çölə çıxan və çox içəri girən. اَلْوَلِجَةُ (vəlicə) — insanın daxilinə girən bir ağrıdır (١). Deyirlər ki, اَلْوَلَجُ (vələc) — qumluqdakı yoldur (٢), bu da qiyasdandır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [ولج] formatında deyil.",
+  "«وَلَج فى مَنزِلِه» və «وَلَجَ البيتَ يَلِجُ وُلوجاً» ifadələrinin Azərbaycan dilində mənası verilməyib, yalnız transliterasiya yazılıb.",
+  "Ərəbcə sitatların hərəkələri və yazılışı AR-dakından fərqlidir."
+ ],
+ "review_ts": "2026-11-29T13:18:31.966Z"
 }

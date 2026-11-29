@@ -11,9 +11,19 @@
   "page_to": 143
  },
  "ar": "الواو واللام والدال: أصلٌ صحيح، وهو دليل النَّجْل والنسْل، ثمَّ يقاس عليه غيرُه. من ذلك الوَلَد، وهو * للواحد والجميع، ويقال للواحد وُلْدٌ أيضاً (٤). والوَليدةُ الأنثى، والجمع ولائد. وتَولَّدَ الشّئُ عن الشّئ: حَصَل عنه.\nواللِّدَة نُقصانُه الواو (٥) لأنّ أصله وِلْدَة.",
- "az": "«ولد» (vələd). Vəv, lam və dal: nəsil və törəmənin dəlili olan, sonra isə başqasının ona qiyas edildiyi səhih bir kökdür. Bunlardan biri اَلْوَلَدُ (vələd) — tək və cəm üçün işlənir, həmçinin tək üçün اِوُلْدٌ (vüld) də deyilir (٤). اَلْوَلِيدَةُ (vəlidə) — dişi övlad, cəmi اَلْوَلَائِدُ (vəlaid) dır. تَوَلَّدَ الشَّيْءُ عَنِ الشَّيْءِ (təvəllədəş-şəy-ü aniş-şəy) — bir şeydən digəri əmələ gəldi. اَللِّدَةُ (lidə) — vöv hərfinin düşməsidir (٥), çünki onun əsli وِلْدَةٌ (vildə) dır.",
+ "az": "[ولد]\nVav, lam və dal: nəsil və törəmənin dəlili olan, sonra isə başqasının ona qiyas edildiyi səhih bir kökdür. Bunlardan biri الوَلَد (övlad; tək və cəm üçün işlənir), həmçinin tək üçün وُلْدٌ (vüld) də deyilir (٤). الوَليدةُ (dişi övlad), cəmi ولائد (vəlaid)dir. تَولَّدَ الشّئُ عن الشّئ (bir şeydən digəri hasil oldu).\nاللِّدَة (onda düşən hərf vavdır) (٥), çünki onun əsli وِلْدَة (vildə)dir.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولد» (vələd). Vəv, lam və dal: nəsil və törəmənin dəlili olan, sonra isə başqasının ona qiyas edildiyi səhih bir kökdür. Bunlardan biri اَلْوَلَدُ (vələd) — tək və cəm üçün işlənir, həmçinin tək üçün اِوُلْدٌ (vüld) də deyilir (٤). اَلْوَلِيدَةُ (vəlidə) — dişi övlad, cəmi اَلْوَلَائِدُ (vəlaid) dır. تَوَلَّدَ الشَّيْءُ عَنِ الشَّيْءِ (təvəllədəş-şəy-ü aniş-şəy) — bir şeydən digəri əmələ gəldi. اَللِّدَةُ (lidə) — vöv hərfinin düşməsidir (٥), çünki onun əsli وِلْدَةٌ (vildə) dır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [ولد] formatında deyil.",
+  "«وُلْدٌ» sözü səhvən «اِوُلْدٌ» şəklində yazılıb və ərəbcə sitatların hərəkələri dəyişdirilib.",
+  "Hərf adı «vöv» kimi yazılıb və «نُقصانُه الواو» ifadəsi qeyri-dəqiq tərcümə edilib."
+ ],
+ "review_ts": "2026-11-29T13:18:31.967Z"
 }

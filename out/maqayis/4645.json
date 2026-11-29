@@ -11,9 +11,19 @@
   "page_to": 142
  },
  "ar": "الواو واللام والثاء، فيه كلمتان. يقال: بينهم وَلْثٌ (٤)، أى عهد.\nوالأخرى وَلثَه بالعصا يَلِثُه وَلْثاً. ووَلَثَت المَطَرةُ الأرضَ، إذا ضَرَبت.",
- "az": "«ولث» (vələs/vələth). Vəv, lam və sə (və ya səh - burada th/ث hərfi verilib). Burada iki kəlmə vardır. Deyilir: بَيْنَهُمْ وَلْثٌ (bəynəhüm vəlsün/vələthün) — yəni əhd. Digəri: وَلَثَهُ بِالْعَصَا يَلِثُهُ وَلْثاً (vələthühü bil-əsə yəliθühü vəlsən/vələthən). وَلَثَتِ الْمَطَرَةُ الْأَرْضَ (vələthətil-mətaratul-ard) — yağış yerə çırpıldığı zaman (deyilir).",
+ "az": "[ولث]\nVav, lam və sa: burada iki kəlmə vardır. Deyilir: بينهم وَلْثٌ (aralarında əhd var) (٤), yəni əhd.\nDigəri: وَلثَه بالعصا يَلِثُه وَلْثاً (onu əsa ilə vurdu). ووَلَثَت المَطَرةُ الأرضَ (yağış yerə vurduqda/çırpdıqda).",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.059Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولث» (vələs/vələth). Vəv, lam və sə (və ya səh - burada th/ث hərfi verilib). Burada iki kəlmə vardır. Deyilir: بَيْنَهُمْ وَلْثٌ (bəynəhüm vəlsün/vələthün) — yəni əhd. Digəri: وَلَثَهُ بِالْعَصَا يَلِثُهُ وَلْثاً (vələthühü bil-əsə yəliθühü vəlsən/vələthən). وَلَثَتِ الْمَطَرَةُ الْأَرْضَ (vələthətil-mətaratul-ard) — yağış yerə çırpıldığı zaman (deyilir).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [ولث] formatında deyil və mötərizədə artıq qeydlər var.",
+  "«وَلثَه بالعصا يَلِثُه وَلْثاً» ifadəsinin Azərbaycan dilində mənası verilməyib, yalnız təhrif olunmuş transliterasiya yazılıb.",
+  "Haşiyə rəqəmi (٤) buraxılıb və ərəbcə sitatların hərəkələri dəyişdirilib."
+ ],
+ "review_ts": "2026-11-29T13:18:31.966Z"
 }

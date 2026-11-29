@@ -11,9 +11,17 @@
   "page_to": 146
  },
  "ar": "الواو والنون والحرف المعتلّ. يدلُّ على ضَعْف. يقال: وَنَى يَنِى وَنْياً. والوانى: الضَّعيف (١). قال اللّه تعالى: ﴿وَلا تَنِيا فِي ذِكْرِي﴾.\nوالوَنَى: التَّعَب. يقال: أَوْنَيْتُه: أتْعَبتُه. وناقةٌ وانيةٌ. ولا يَنى يَفعلُ، كما يقال لا يزال. وامرأةٌ وَناةٌ، إذا كان فيها فُتورٌ عند القِيام.",
- "az": "«ونى» (vəna). Vəv, nun və zəif hərf. Zəifliyə dəlalət edir. Deyilir: وَنَى يَنِى وَنْياً (vəna yəni vənyən). اَلْوَانِى (vani) — zəifdir (١). Uca Allah buyurmuşdur: ﴿وَلا تَنِيا فِي ذِكْرِي﴾ (mənaca tərcümə: «Məni zikr etməkdə zəiflik etməyin»). اَلْوَنَى (vəna) — yorğunluqdur. Deyilir: أَوْنَيْتُهُ (əvnəytühü) — onu yorğun etdim. نَاقَةٌ وَانِيَةٌ (naqatün vaniyətün) — yorğun dəvə. وَلَا يَنَى يَفْعَلُ (və la yəni yəf'əlü) — daim edir kimi deyilir. رَجُلٌ وَنَاةٌ (raculün vanatün) — ayağa qalxarkən onda süstlük olan qadın.",
+ "az": "[ونى]\nVav, nun və zəif hərf: zəifliyə dəlalət edir. Deyilir: وَنَى يَنِى وَنْياً (zəiflədi, süstləşdi). والوانى: zəif (kimsədir) (١). Uca Allah buyurmuşdur: ﴿وَلا تَنِيا فِي ذِكْرِي﴾ (mənaca tərcümə: «Məni zikr etməkdə süstlük göstərməyin!»).\nوالوَنَى: yorğunluqdur. Deyilir: أَوْنَيْتُه: onu yordum. وناقةٌ وانيةٌ (yorğun dişi dəvə). ولا يَنى يَفعلُ (daim edir), necə ki لا يزال deyilir. وامرأةٌ وَناةٌ: ayağa qalxarkən hərəkətində süstlük/aramlıq olan qadındır.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ونى» (vəna). Vəv, nun və zəif hərf. Zəifliyə dəlalət edir. Deyilir: وَنَى يَنِى وَنْياً (vəna yəni vənyən). اَلْوَانِى (vani) — zəifdir (١). Uca Allah buyurmuşdur: ﴿وَلا تَنِيا فِي ذِكْرِي﴾ (mənaca tərcümə: «Məni zikr etməkdə zəiflik etməyin»). اَلْوَنَى (vəna) — yorğunluqdur. Deyilir: أَوْنَيْتُهُ (əvnəytühü) — onu yorğun etdim. نَاقَةٌ وَانِيَةٌ (naqatün vaniyətün) — yorğun dəvə. وَلَا يَنَى يَفْعَلُ (və la yəni yəf'əlü) — daim edir kimi deyilir. رَجُلٌ وَنَاةٌ (raculün vanatün) — ayağa qalxarkən onda süstlük olan qadın.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": false,
+ "review_issues": [
+  "Ərəbcə mətndəki «وامرأةٌ وَناةٌ» ifadəsi tərcümədə səhvən «رَجُلٌ وَنَاةٌ» kimi yazılmışdır."
+ ],
+ "review_ts": "2026-11-29T13:34:31.205Z"
 }

@@ -11,9 +11,17 @@
   "page_to": 144
  },
  "ar": "الواو واللام والسين: كلمةٌ تدلُّ على ضَربٍ من السَّير.\nالوَلَسَان: العَنَق (١) فى السَّير.",
- "az": "«ولس» (vələs). Vəv, lam və sin: bir növ gedişə dəlalət edən bir kəlmədir. اَلْوَلَسَانُ (vələsan) — gedişdə اَلْعَنَقُ (anəq - dəvənin xüsusi yerimə tərzi) dir (١).",
+ "az": "[ولس]\nVav, lam və sin: bir növ gedişə dəlalət edən bir kəlmədir.\nالوَلَسَان (gedişdə «ənəq» — dəvənin xüsusi yerimə tərzi) (١).",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "prev_az": "«ولس» (vələs). Vəv, lam və sin: bir növ gedişə dəlalət edən bir kəlmədir. اَلْوَلَسَانُ (vələsan) — gedişdə اَلْعَنَقُ (anəq - dəvənin xüsusi yerimə tərzi) dir (١).",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [ولس] formatında deyil, «الواو» «Vəv» kimi yazılıb və ərəbcə sözlərin hərəkələri dəyişdirilib."
+ ],
+ "review_ts": "2026-11-29T13:18:31.968Z"
 }

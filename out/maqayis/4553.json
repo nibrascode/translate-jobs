@@ -11,9 +11,18 @@
   "page_to": 113
  },
  "ar": "الواو والشين واللام، يدلُّ على سَيلَانِ ماءٍ قليل. فالوَشَل:\nالماء القليل، وجمعُه أوشال. وجبلٌ واشلٌ: يقطُر منه الماء. وهو واشِلُ الحظِّ:\nناقِصُه. والوُشُول: قلّة الغَناء والضَّعفُ. وناقةٌ وَشُولٌ: يسيل ضَرعُها، وذلك من كَثْرة اللَّبَن.",
- "az": "«وشل» الواو والشين واللام (vav, şin və lam), az suyun axmasına dəlalət edir. الوَشَل (əl-vəşəl) - az su, cəmi أوشال (əvşal) gələr. جبلٌ واشلٌ (cəbəlün vəşilün) - suyundan damcı axan dağ. وهو واشِلُ الحظِّ (və vāşilü əl-hazzİ) - nəsibində az olan. الوُشُول (əl-vüşül) - nemətin az olması və zəiflik. ناقةٌ وَشُولٌ (nəqatün vəşülün) - əmçəyindən süd axan dəvə, bu da südün çoxluğundandır.",
+ "az": "[وشل]\nVav, şin və lam az suyun axmasına dəlalət edir. الوَشَل (az su), cəmi أوشال (əvşal)dır. جبلٌ واشلٌ (üzərindən su damcılayan dağ). وهو واشِلُ الحظِّ (o, nəsibcə naqis/əskik olandır). الوُشُول (zənginliyin/faydanın azlığı və zəiflik). ناقةٌ وَشُولٌ (əmçəyindən süd axan dəvə), bu da südün çoxluğundandır.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:10:16.608Z",
- "review_attempts": 1,
- "review_last_error": "qısa (304 < 386)"
+ "review_last_error": "qısa (304 < 386)",
+ "prev_az": "«وشل» الواو والشين واللام (vav, şin və lam), az suyun axmasına dəlalət edir. الوَشَل (əl-vəşəl) - az su, cəmi أوشال (əvşal) gələr. جبلٌ واشلٌ (cəbəlün vəşilün) - suyundan damcı axan dağ. وهو واشِلُ الحظِّ (və vāşilü əl-hazzİ) - nəsibində az olan. الوُشُول (əl-vüşül) - nemətin az olması və zəiflik. ناقةٌ وَشُولٌ (nəqatün vəşülün) - əmçəyindən süd axan dəvə, bu da südün çoxluğundandır.",
+ "prev_model": "gemini-3.5-flash-lite",
+ "reviewed": true,
+ "review_model": "gemini-4-hydrogen",
+ "review_ok": false,
+ "review_issues": [
+  "Maddə başlığı [وشل] formatında verilməyib.",
+  "«الغَناء» sözü «nemət» kimi qeyri-dəqiq tərcümə edilib və transliterasiyada «hazzİ» kimi yazı xətası var."
+ ],
+ "review_ts": "2026-11-29T13:18:31.965Z"
 }

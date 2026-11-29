@@ -14,6 +14,10 @@
  "az": "«ومد» (vəməd). Vəv, mim və dal: iki kəlmədir. اَلْوَمَدُ (vəməd) — istinin şiddətidir. Həmçinin deyilir: وَمِدَ (vəmədə) — qəzəbləndi.",
  "model": "gemini-3.5-flash-lite",
  "ts": "2026-10-26T01:12:17.060Z",
- "review_attempts": 1,
- "review_last_error": "«[kök]» ilə başlamır"
+ "review_last_error": "«[kök]» ilə başlamır",
+ "reviewed": true,
+ "review_model": "gemini-3.8-flash",
+ "review_ok": true,
+ "review_issues": [],
+ "review_ts": "2026-11-29T13:34:31.204Z"
 }
